@@ -1,3 +1,20 @@
 ## Overview
 
-Contains the code, documentation, and PCB design files for the 16 bit I2C Analog IR line-follow devices.
+The IR Array is (will be) a self contained 16 bit analog IR device that will use a MSP430 to report the input via I2C output.
+
+## Hardware and Software
+
+* 2 x [Pololu QTR-8A Reflectance Sensor Array](http://www.pololu.com/catalog/product/960)
+* 1 x [16 bit analog mux](https://docs.google.com/file/d/0B_7IPKiQjuIZZ2t2a2V5LWNiMWs/edit?usp=sharing)
+* 1 x [MSP430G2332](https://docs.google.com/file/d/0B_7IPKiQjuIZV0FKM3llbllxbDg/edit?usp=sharing)
+* 1 x Perfboard (eventually will design a PCB board)
+* 1 or 2 (undecided) x 2*8 headed 16 bit cables
+
+The MSP430 device is programmed with TI's Launchpad Developer.
+
+The software used is TI's Code Composer Studio (CCS 5.4.0).
+
+## Documentation
+
+* [Beginning Microcontrollers with the MSP430 Tutorial](https://docs.google.com/file/d/0B_7IPKiQjuIZM0ViWUMxT1A0c0U/edit?usp=sharing)
+* [MSP-EXP430G2 LaunchPad Experimenter Board User's Guide](https://docs.google.com/file/d/0B_7IPKiQjuIZQmpDenZYcnpqUk0/edit?usp=sharing)
