@@ -14,6 +14,13 @@ The MSP430 device is programmed with TI's Launchpad Developer.
 
 The software used is TI's Code Composer Studio (CCS 5.4.0).
 
+## Current Development
+The g2332_adc_with_mux project is the current attempt with the adc and mux.
+I need to debug, and make sure the mux can switch fast enough.
+Potenetial issues are the clock source, since the current code may not be compatible with the future I2C code.
+
+Next, I2C code needs to be developed.
+
 ## Documentation
 
 * [Beginning Microcontrollers with the MSP430 Tutorial](https://docs.google.com/file/d/0B_7IPKiQjuIZM0ViWUMxT1A0c0U/edit?usp=sharing)
