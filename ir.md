@@ -13,6 +13,9 @@ The IR Array is (will be) a self contained 16 bit analog IR device that will use
 The MSP430 device is programmed with TI's Launchpad Developer.
 
 The software used is TI's Code Composer Studio (CCS 5.4.0).
+Important information about using CCStudio can be found on this wiki:
+
+http://processors.wiki.ti.com/index.php/Projects_and_Build_Handbook_for_CCS#File_specific_options
 
 ## Current Development
 The g2332_adc_with_mux project is the current attempt with the adc and mux.
