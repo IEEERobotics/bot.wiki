@@ -41,7 +41,10 @@ http://packages.debian.org/squeeze/python-smbus
 smbus commands
 http://wiki.erazor-zone.de/wiki:linux:python:smbus:doc
 
-smbus usage http://stackoverflow.com/questions/17317317/using-python-smbus-on-a-raspberry-pi-confused-with-syntax
+smbus usage 
+http://stackoverflow.com/questions/17317317/using-python-smbus-on-a-raspberry-pi-confused-with-syntax
+http://elinux.org/Interfacing_with_I2C_Devices
+
 
 i2c-tools  package for Debian
 http://packages.debian.org/sid/utils/i2c-tools
@@ -52,4 +55,3 @@ https://github.com/adafruit/Adafruit-Raspberry-Pi-Python-Code/tree/master/Adafru
 
 adafruit_I2C tutorial (not very indepth)
 http://learn.adafruit.com/setting-up-io-python-library-on-beaglebone-black/i2c
-
