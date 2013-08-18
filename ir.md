@@ -28,3 +28,19 @@ Next, I2C code needs to be developed.
 
 * [Beginning Microcontrollers with the MSP430 Tutorial](https://docs.google.com/file/d/0B_7IPKiQjuIZM0ViWUMxT1A0c0U/edit?usp=sharing)
 * [MSP-EXP430G2 LaunchPad Experimenter Board User's Guide](https://docs.google.com/file/d/0B_7IPKiQjuIZQmpDenZYcnpqUk0/edit?usp=sharing)
+
+
+##Beadlebone Black as Master
+This is definitely a work in progress, but I'm just listing some tools and whatnot used here.
+
+smbus package for Debian
+http://packages.debian.org/squeeze/python-smbus
+(if downloading directly use the armfh architecture)
+
+i2c-tools  package for Debian
+http://packages.debian.org/sid/utils/i2c-tools
+(if downloading directly use the armfh architecture)
+
+Adafruit_I2C library
+https://github.com/adafruit/Adafruit-Raspberry-Pi-Python-Code/tree/master/Adafruit_I2C
+
