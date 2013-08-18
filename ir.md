@@ -49,3 +49,7 @@ http://packages.debian.org/sid/utils/i2c-tools
 
 Adafruit_I2C library
 https://github.com/adafruit/Adafruit-Raspberry-Pi-Python-Code/tree/master/Adafruit_I2C
+
+adafruit_I2C tutorial (not very indepth)
+http://learn.adafruit.com/setting-up-io-python-library-on-beaglebone-black/i2c
+
