@@ -37,10 +37,15 @@ smbus package for Debian
 http://packages.debian.org/squeeze/python-smbus
 (if downloading directly use the armfh architecture)
 
+
+smbus commands
+http://wiki.erazor-zone.de/wiki:linux:python:smbus:doc
+
+smbus usage http://stackoverflow.com/questions/17317317/using-python-smbus-on-a-raspberry-pi-confused-with-syntax
+
 i2c-tools  package for Debian
 http://packages.debian.org/sid/utils/i2c-tools
 (if downloading directly use the armfh architecture)
 
 Adafruit_I2C library
 https://github.com/adafruit/Adafruit-Raspberry-Pi-Python-Code/tree/master/Adafruit_I2C
-
