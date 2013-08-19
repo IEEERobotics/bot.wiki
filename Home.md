@@ -6,4 +6,4 @@ The [strategies page](wiki/Strategies) and [architecture page](wiki/Architecture
 
 Subpackage wikis:
 * [Drive page](wiki/Drive-Package)
-* [IR page](wiki/IR-Package)
+* [IR page](ir)
