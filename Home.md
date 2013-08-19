@@ -4,7 +4,7 @@ Please contribute to the documentation effort - feel encouraged to edit this wik
 
 The [strategies page](wiki/Strategies) and [architecture page](wiki/Architecture) are good places to start.
 
-Keep in mind that the code itself is quite well documented. Every module, class and method has a Sphinx-style docstring, inline documentation is provided where appropriate and variable names are chosen to be easy to understand. Running [scripts/build_docs.sh] will generated HTML documentation from the Sphinx docstrings, in much the same style as the official Python documentation.
+Keep in mind that the code itself is quite well documented. Every module, class and method has a Sphinx-style docstring, inline documentation is provided where appropriate and variable names are chosen to be easy to understand. Running [scripts/build_docs.sh] will generate HTML documentation from the Sphinx docstrings, in much the same style as the official Python documentation.
 
 Subpackage wikis:
 * [Drive page](wiki/Drive-Package)
