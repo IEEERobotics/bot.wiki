@@ -12,7 +12,7 @@ The IR Array is (will be) a self contained 16 bit analog IR device that will use
 
 The MSP430 device is programmed with TI's Launchpad Developer.
 
-http://www.43oh.com/2011/11/tutorial-to-use-your-launchpad-as-a-programmer/
+
 
 The software used is TI's Code Composer Studio (CCS 5.4.0).
 Important information about using CCStudio can be found on [this wiki][1].
@@ -29,6 +29,7 @@ Next, I2C code needs to be developed.
 
 * [Beginning Microcontrollers with the MSP430 Tutorial](https://docs.google.com/file/d/0B_7IPKiQjuIZM0ViWUMxT1A0c0U/edit?usp=sharing)
 * [MSP-EXP430G2 LaunchPad Experimenter Board User's Guide](https://docs.google.com/file/d/0B_7IPKiQjuIZQmpDenZYcnpqUk0/edit?usp=sharing)
+*[Launchpad Pinout Guide]
 
 ## BeagleBone Black as Master
 
@@ -52,3 +53,4 @@ This is definitely a work in progress, but I'm just listing some tools and whatn
 [i2c-tools package for Debian]: http://packages.debian.org/sid/utils/i2c-tools
 [Adafruit_I2C library]: https://github.com/adafruit/Adafruit-Raspberry-Pi-Python-Code/tree/master/Adafruit_I2C
 [adafruit_I2C tutorial]: http://learn.adafruit.com/setting-up-io-python-library-on-beaglebone-black/i2c
+[Launchpad Pinout Guide]: http://www.43oh.com/2011/11/tutorial-to-use-your-launchpad-as-a-programmer/
