@@ -8,6 +8,6 @@ Keep in mind that the code itself is quite well documented. Every module, class 
 
 Subpackage wikis:
 * [Drive page](wiki/Drive-Package)
-* [IR page](ir)
+* [IR page](wiki/ir)
 
 [scripts/build_docs.sh]: https://github.com/NCSUhardware/bot/blob/master/scripts/build_docs.sh
