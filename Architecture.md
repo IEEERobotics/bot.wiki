@@ -1,11 +1,29 @@
 ## Sequence Diagram
 
-Basic sequence diagram of actions from start until first dart launch using always-follow-line strategy.
+The behavior of the 'bot can be expressed as a series of typed actions strung together to produce a solution to the course.
 
-![Sequence diagram][1]
+### Start-Up Sequence Diagram
+
+Sequence of events during the start-up process.
+
+![start-up diagram]
+
+### Follow Action Sequence Diagram
+
+Sequence of events during a line following action.
+
+![follow action diagram]
+
+### Fire Action Sequence Diagram
+
+Sequence of events during a firing action.
+
+![fire action diagram]
 
 ## Open Questions
 
 * How do we get data from the encoders? What does that API need to look like? [dfarrell07]
 
-[1]: http://www.websequencediagrams.com/cgi-bin/cdraw?lz=dGl0bGUgQm90IFNlcXVlbmNlIERpYWdyYW0KCnN0YXJ0LnB5LT5pcjogU3RhcnQACQtlbmNvZGVycwAIEmZvbGxvdwAgEmxvY2FsaXplADoTZ3VubgAEFGRyaXYAHBRwbGEAJQxkZXN0cm95IACBKggKABkHLT5zdHJhdGVneTogTmV4dCBtb3ZlPwoADQgtAD4LTW92ZSB0byBleGVjdXRlADgKAIFGCEYAgVEFIGxpbmUKAIFcBgCCEgZHZXQAEAUgZGF0YQppci0AgXcKTAAOCQApCACBSAhNb3ZlbWVudCBjb21tYW5kcwoAgWQGLT5tb3RvcnM6IER1dHkgY3ljbABlCQCBaws0LXdheSBpbnRlcnNlY3Rpb24gZXhjZXB0aW9uAIEdXyB0byBsZWZ0AIEDgQFCbHVlIGJsb2NrAIEeXkdldCBzcXVhcmUgb24AgnmBBlMAgQoFLXRvLQCEdAUAgyZVAIcKCEZpcmUKAIcZBgCHNQ1HZXQgcG9zaQCEbgUAh1EJAIgLDEdldCAAiB4HAIYWBgCIKggtAId-DUUAFwwAPgsAiAsIRGlzY3JldGUAZAoAgQYIc2Vydm9zAIY5FAAUBi0AiE4KQwCGYAcgY29tcGxldGVkAIFKCmF1bmNoAIFiCQAHCAAyC0ZpcgAmCgCIcQsAEwU&s=napkin
+[start-up diagram]: http://goo.gl/7WAmS1
+[follow action diagram]: http://goo.gl/ZkAjJN
+[fire action diagram]: http://goo.gl/RjMEH5
