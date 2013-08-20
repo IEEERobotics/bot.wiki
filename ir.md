@@ -19,11 +19,13 @@ Important information about using CCStudio can be found on [this wiki][1].
 
 ## Current Development
 
-The g2332_adc_with_mux project is the current attempt with the ADC and mux.
-I need to debug, and make sure the mux can switch fast enough.
-Potential issues are the clock source, since the current code may not be compatible with the future I2C code.
+The g2332_adc_with_mux project has been developed, and the mux does switch easily in the microseconds range.
+The I2C clock can easily be set up to 16MHz.
 
-Next, I2C code needs to be developed.
+Next, I2C code needs to be fleshed out.
+One current working code is the adc_mux_slave_I2C code, which works in pair with the mspg2xx2_usci_i2c_master_tx code.
+The BBB I2C code is still being developed, as is the slave code that actually parses and transmits the IR Array data.
+
 
 ## Documentation
 
