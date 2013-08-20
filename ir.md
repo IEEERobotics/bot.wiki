@@ -43,6 +43,7 @@ This is definitely a work in progress, but I'm just listing some tools and whatn
   * [StackOverfow: Using Python smbus on a Raspberry Pi - confused with syntax]
   * [Interfacing with I2C Devices]
 * [i2c-tools package for Debian] (if downloading directly use the armfh architecture)
+* [How-To i2c-tools] 
 * [Adafruit_I2C library]
 * [adafruit_I2C tutorial] (not very in-depth)
 
@@ -53,6 +54,7 @@ This is definitely a work in progress, but I'm just listing some tools and whatn
 [StackOverfow: Using Python smbus on a Raspberry Pi - confused with syntax]: http://stackoverflow.com/questions/17317317/using-python-smbus-on-a-raspberry-pi-confused-with-syntax
 [Interfacing with I2C Devices]: http://elinux.org/Interfacing_with_I2C_Devices
 [i2c-tools package for Debian]: http://packages.debian.org/sid/utils/i2c-tools
+[How-To i2c-tools]: http://www.lm-sensors.org/wiki/i2cToolsDocumentation
 [Adafruit_I2C library]: https://github.com/adafruit/Adafruit-Raspberry-Pi-Python-Code/tree/master/Adafruit_I2C
 [adafruit_I2C tutorial]: http://learn.adafruit.com/setting-up-io-python-library-on-beaglebone-black/i2c
 [Launchpad Pinout Guide]: http://www.43oh.com/2011/11/tutorial-to-use-your-launchpad-as-a-programmer/
