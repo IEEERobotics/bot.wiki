@@ -1,6 +1,6 @@
-## Sequence Diagram
+## Sequence Diagrams
 
-The behavior of the 'bot can be expressed as a series of typed actions strung together to produce a solution to the course.
+The behavior of the 'bot can be expressed as a series of actions strung together to produce a solution to the course.
 
 ### Start-Up Sequence Diagram
 
