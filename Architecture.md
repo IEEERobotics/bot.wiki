@@ -20,10 +20,6 @@ Sequence of events during a firing action.
 
 ![fire action diagram]
 
-## Open Questions
-
-* How do we get data from the encoders? What does that API need to look like? [dfarrell07]
-
 [start-up diagram]: http://goo.gl/7WAmS1
 [follow action diagram]: http://goo.gl/ZkAjJN
 [fire action diagram]: http://goo.gl/RjMEH5
