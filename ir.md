@@ -29,7 +29,7 @@ Next, I2C code needs to be developed.
 
 * [Beginning Microcontrollers with the MSP430 Tutorial](https://docs.google.com/file/d/0B_7IPKiQjuIZM0ViWUMxT1A0c0U/edit?usp=sharing)
 * [MSP-EXP430G2 LaunchPad Experimenter Board User's Guide](https://docs.google.com/file/d/0B_7IPKiQjuIZQmpDenZYcnpqUk0/edit?usp=sharing)
-*[Launchpad Pinout Guide]
+* [Launchpad Pinout Guide]
 
 ## BeagleBone Black as Master
 
