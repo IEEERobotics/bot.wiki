@@ -17,6 +17,9 @@ The MSP430 device is programmed with TI's Launchpad Developer.
 The software used is TI's Code Composer Studio (CCS 5.4.0).
 Important information about using CCStudio can be found on [this wiki][1].
 
+For Linux Systems, attempting to use mspgcc and msp430-gdbproxy.
+[mspgcc wiki]
+
 ## Current Development
 
 The g2332_adc_with_mux project has been developed, and the mux does switch easily in the microseconds range.
@@ -58,3 +61,4 @@ This is definitely a work in progress, but I'm just listing some tools and whatn
 [Adafruit_I2C library]: https://github.com/adafruit/Adafruit-Raspberry-Pi-Python-Code/tree/master/Adafruit_I2C
 [adafruit_I2C tutorial]: http://learn.adafruit.com/setting-up-io-python-library-on-beaglebone-black/i2c
 [Launchpad Pinout Guide]: http://www.43oh.com/2011/11/tutorial-to-use-your-launchpad-as-a-programmer/
+[mspgcc]: http://sourceforge.net/apps/mediawiki/mspgcc/index.php?title=MSPGCC_Wiki
