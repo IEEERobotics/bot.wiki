@@ -61,4 +61,4 @@ This is definitely a work in progress, but I'm just listing some tools and whatn
 [Adafruit_I2C library]: https://github.com/adafruit/Adafruit-Raspberry-Pi-Python-Code/tree/master/Adafruit_I2C
 [adafruit_I2C tutorial]: http://learn.adafruit.com/setting-up-io-python-library-on-beaglebone-black/i2c
 [Launchpad Pinout Guide]: http://www.43oh.com/2011/11/tutorial-to-use-your-launchpad-as-a-programmer/
-[mspgcc]: http://sourceforge.net/apps/mediawiki/mspgcc/index.php?title=MSPGCC_Wiki
+[mspgcc wiki]: http://sourceforge.net/apps/mediawiki/mspgcc/index.php?title=MSPGCC_Wiki
