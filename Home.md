@@ -9,5 +9,6 @@ Keep in mind that the code itself is quite well documented. Every module, class 
 Subpackage wikis:
 * [IR page](wiki/ir)
 * [Drive page](wiki/Drive-Package)
+* [Remote control](wiki/Remote-Control)
 
 [scripts/build_docs.sh]: https://github.com/NCSUhardware/bot/blob/master/scripts/build_docs.sh
