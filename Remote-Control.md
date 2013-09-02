@@ -19,9 +19,17 @@
 #### GUI
 
 ##### Proposal 0
-![Editable Google Drawing of proposed remote control GUI][2]
+![Editable Google Drawing of remote control GUI proposal 0][1]
 
-[Editable Google Drawing][1]
+[Editable Google Drawing][2]
 
-[1]: https://docs.google.com/drawings/d/1CJTGgO5jYPcGadAgYhOvQI19CYD2ul7D5jtFmGA-99Y/edit?usp=sharing
-[2]: https://lh5.googleusercontent.com/-OKZYkVGQZ-M/UiQ2IQ_no5I/AAAAAAAASC0/vOw7NtV-4Uo/w684-h412-no/Selection_263.png
+##### Proposal 1
+
+![Editable Google Drawing of remote control GUI proposal 1][3]
+
+[Editable Google Drawing][4]
+
+[1]: https://lh5.googleusercontent.com/-OKZYkVGQZ-M/UiQ2IQ_no5I/AAAAAAAASC0/vOw7NtV-4Uo/w684-h412-no/Selection_263.png
+[2]: https://docs.google.com/drawings/d/1CJTGgO5jYPcGadAgYhOvQI19CYD2ul7D5jtFmGA-99Y/edit?usp=sharing
+[3]: https://lh3.googleusercontent.com/-F07sQcNR7EY/UiTfOFUNW9I/AAAAAAAASDM/WFCyNxiYNLM/w704-h371-no/Selection_264.png
+[4]: https://docs.google.com/drawings/d/1wZHBY6sCA4GEulxXyf7Y3IxywueTnLU7LiOHSwNv5YE/edit?usp=sharing
