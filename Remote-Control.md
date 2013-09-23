@@ -1,3 +1,31 @@
+### Architecture Overview
+
+A server will start automatically when the BeagleBone Back boots. It will listen on a well-known port using ZMQ for JSON or YAML commands. Remote clients will connect to the server and access the functionally of the bot via the API it exposes.
+
+### API
+
+#### Macro
+* Solve course autonomouslly
+* Follow line
+
+#### Movement
+* Move at a given speed in a given direction (angle 0-360).
+* Rotate at a given speed (-100 to 100, positive is clockwise).
+* Any rote behaviors we define (jerk, oscillate...).
+
+#### Firing-related
+* Aim the turret at a given X and Y angle.
+* Set the firing wheel speed, 0-100.
+* Advance a dart into the spinning wheels
+* Execute full fire behavior (localize, aim turret, accelerate wheels and advance dart).
+
+#### Localization
+* Which block are we over?
+
+#### Sensors
+* Provide stream of IR sensor information for a given array or the full IRHub.
+* Provide stream of ultrasonic sensor information for a given sensor or all sensors.
+
 ### Controller App
 
 #### Features
