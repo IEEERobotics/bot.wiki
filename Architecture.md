@@ -1,5 +1,7 @@
 ## Sequence Diagrams
 
+__Warning: Although much of this is still correct, the current state of the codebase may not be reflected by these sequence diagrams. They will be kept as up-to-date as possible, but the highly dynamic nature of the code makes it prohibitively difficult to keep them perfectly in-sync.__
+
 The behavior of the 'bot can be expressed as a series of actions strung together to produce a solution to the course.
 
 ### Start-Up Sequence Diagram
