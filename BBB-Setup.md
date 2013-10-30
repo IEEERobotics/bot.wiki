@@ -20,7 +20,7 @@ SSH into the BBB to confirm your new image:
 `ssh root@192.168.7.2`  
 If you get a warning "Remote Host Identification Has Changed"  
 `ssh-keygen -R 192.168.7.2`  
-Confirm your linux kernel:
+Confirm your linux kernel:  
 `uname -r`  
 
 Now get ready to load the current bot code onto the BBB
