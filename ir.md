@@ -1,6 +1,6 @@
 ## Overview
 
-The IR Array is (will be) a self contained 16 bit analog IR device that will use a MSP430 to report the input via I2C output.
+<strike>The IR Array is (will be) a self contained 16 bit analog IR device that will use a MSP430 to report the input via I2C output.</strike>
 
 ## Hardware and Software
 
