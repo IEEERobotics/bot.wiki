@@ -1,16 +1,21 @@
 ## Overview
 
 <strike>The IR Array is (will be) a self contained 16 bit analog IR device that will use a MSP430 to report the input via I2C output.</strike>
+Now investigating a self-contained I2C adc chip with 8 analog inputs.
 
 ## Hardware and Software
 
+
 * 2 x [Pololu QTR-8A Reflectance Sensor Array](http://www.pololu.com/catalog/product/960)
+* 2 x [ADC128D818 ](http://www.ti.com/lit/ds/snas483e/snas483e.pdf)
+<strike>
 * 1 x [16 bit analog mux](https://docs.google.com/file/d/0B_7IPKiQjuIZZ2t2a2V5LWNiMWs/edit?usp=sharing)
 * 1 x [MSP430G2332](https://docs.google.com/file/d/0B_7IPKiQjuIZV0FKM3llbllxbDg/edit?usp=sharing)
 * 1 x Perfboard (eventually will design a PCB board)
-* 1 or 2 (undecided) x 2*8 headed 16 bit cables
+* 1 or 2 (undecided) x 2*8 headed 16 bit cables </strike>
 
-The MSP430 device is programmed with TI's Launchpad Developer.
+
+<strike> The MSP430 device is programmed with TI's Launchpad Developer.
 
 
 
@@ -18,16 +23,18 @@ The software used is TI's Code Composer Studio (CCS 5.4.0).
 Important information about using CCStudio can be found on [this wiki][1].
 
 For Linux Systems, attempting to use mspgcc and msp430-gdbproxy.
-[mspgcc wiki]
+[mspgcc wiki] </strike>
 
 ## Current Development
+Testing the I2C control of the adc chip, from either BBB or arduino.
 
+<strike>
 The g2332_adc_with_mux project has been developed, and the mux does switch easily in the microseconds range.
 The I2C clock can easily be set up to 16MHz.
 
 Next, I2C code needs to be fleshed out.
 One current working code is the adc_mux_slave_I2C code, which works in pair with the mspg2xx2_usci_i2c_master_tx code.
-The BBB I2C code is still being developed, as is the slave code that actually parses and transmits the IR Array data.
+The BBB I2C code is still being developed, as is the slave code that actually parses and transmits the IR Array data. </strike>
 
 
 ## Documentation
