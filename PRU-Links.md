@@ -14,7 +14,6 @@ https://github.com/beagleboard/am335x_pru_package/blob/master/am335xPruReference
 
 //Some Examples of Others Using PRUs
 <br>
-http://elinux.org/ECE497_BeagleBone_PRU
+[Representation of a sinusoidal wave using pulse width modulation](http://elinux.org/ECE497_BeagleBone_PRU)
 <br>
-http://www.element14.com/community/community/knode/single-board_computers/next-gen_beaglebone/blog/2013/08/18/bbb--imaging-with-a-pru-connected-camera
-
+[Imaging with a PRU connected Camera](http://www.element14.com/community/community/knode/single-board_computers/next-gen_beaglebone/blog/2013/08/18/bbb--imaging-with-a-pru-connected-camera)
