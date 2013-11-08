@@ -6,11 +6,11 @@
 
 //PRU Instruction set Wiki
 <br>
-http://processors.wiki.ti.com/index.php/Programmable_Realtime_Unit_Software_Development
+[PRU Software Development](http://processors.wiki.ti.com/index.php/Programmable_Realtime_Unit_Software_Development)
 
 //AM335x PRU-ICSS Reference Guide Download
 <br>
-https://github.com/beagleboard/am335x_pru_package/blob/master/am335xPruReferenceGuide.pdf
+[GitHub Download](https://github.com/beagleboard/am335x_pru_package/blob/master/am335xPruReferenceGuide.pdf)
 
 //Some Examples of Others Using PRUs
 <br>
