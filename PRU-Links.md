@@ -1,8 +1,8 @@
 //Setting up PRU on BBB
 <br>
-http://analogdigitallab.org/articles/beaglebone-black-introduction-pru-icss
+[BeagleBone Black: Introduction to PRU-ICSS](http://analogdigitallab.org/articles/beaglebone-black-introduction-pru-icss)
 <br>
-http://www.element14.com/community/community/knode/single-board_computers/next-gen_beaglebone/blog/2013/05/22/bbb--working-with-the-pru-icssprussv2
+[Working with the PRU-ICSS/PRUSSv2](http://www.element14.com/community/community/knode/single-board_computers/next-gen_beaglebone/blog/2013/05/22/bbb--working-with-the-pru-icssprussv2)
 
 //PRU Instruction set Wiki
 <br>
