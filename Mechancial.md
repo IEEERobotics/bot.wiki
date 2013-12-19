@@ -4,4 +4,18 @@ The purpose of this page is to provide specifications for everything mechanical 
 # Motors
 ## Drive motors
 Date updated: 12/18/13
+
 These motors currently drive the wheels on the robot.
+
+Identification Specifications:
+
+| | | 
+| ------------- |:---------:|
+| Name      | |
+| Link      | http://www.pololu.com/product/2271      |
+
+Mechanical Information
+|||
+| ------------- |:---------:|
+|Stall Torque @ 6 V|f|
+|No-Load Speed @ 6 V|f|
