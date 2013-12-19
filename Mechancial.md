@@ -15,7 +15,8 @@ Identification Specifications:
 | Link      | http://www.pololu.com/product/2271      |
 
 Mechanical Information
-|||
-| ------------- |:---------:|
-|Stall Torque @ 6 V|f|
-|No-Load Speed @ 6 V|f|
+
+| | |
+| ------------- |:---------|
+| No-Load Speed @ 6 V | 1010 RPM |
+| Stall Torque @ 6 V |17 oz-in |
