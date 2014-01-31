@@ -2,6 +2,8 @@ ZMQ is an awesome messaging library that we use for communication between client
 
 ## Install
 
+### The easy road doesn't work for us
+
 The directions currently in the README (`sudo apt-get install libzmq-dev python-zmq`) will install the following package versions on Ubuntu 12.04 as of the time of writing.
 
 ```
@@ -58,7 +60,7 @@ Original-Maintainer: Debian Python Modules Team <python-modules-team@lists.aliot
 Homepage: http://www.zeromq.org/bindings:python
 ```
 ```
-daniel@daniel-u bot$ pip freeze 2> /dev/null | grep -i zmq
+daniel@daniel-u bot$ pip freeze | grep -i zmq # Requires PIP
 pyzmq==2.1.11
 ```
 This is undesirable, as ZMQ 2.1.11 [doesn't support filtering of published topics at the publisher](http://zguide.zeromq.org/page:all).
@@ -73,6 +75,26 @@ From ØMQ v3.x, filtering happens at the publisher side when using a connected p
 pyzmq aims to support multiple versions of libzmq. pyzmq-14.0 supports
 libzmq >= 2.1.4, and has full support for libzmq's 4.0 API.
 ```
+
+### Getting rid of old libzmq/pyzmq versions
+
+If you have an old version of libzmq/pyzmq installed (like if you followed the directions, quoted above, that lived in the README for quite some time) then you'll want to remove that code. You can quickly check your pyzmq version with `pip freeze 2> | grep -i zmq`.
+
+```bash
+daniel@daniel-u bot$ sudo apt-get remove libzmq-dev python-zmq
+Reading package lists... Done
+Building dependency tree       
+Reading state information... Done
+The following packages will be REMOVED:
+  libzmq-dev python-zmq
+0 upgraded, 0 newly installed, 2 to remove and 176 not upgraded.
+After this operation, 1,758 kB disk space will be freed.
+Do you want to continue [Y/n]? y
+(Reading database ... 201626 files and directories currently installed.)
+Removing libzmq-dev ...
+Removing python-zmq ...
+Processing triggers for man-db ...
+``` 
 
 ### Building from source
 
@@ -169,4 +191,17 @@ Put that in a file, say one called install_zmq.sh, and then use the following to
 drfarrel@vi1-182:~$ vim install_zmq.sh # Drop the code above in a file
 drfarrel@vi1-182:~$ chmod ug+x install_zmq.sh # Make it as executable, for the lulz
 drfarrel@vi1-182:~$ ./install_zmq.sh # Takes a few minutes, requires user to accept package install
+```
+
+I've successfully done this on a fresh install of Ubuntu 12.04 (VCL image) as well as my dev laptop, which is also Ubuntu 12.04. I'd like to give it a shot on Debian, as that's what the bot runs on.
+
+Success:
+```
+daniel@daniel-u ~$ pip freeze 2> | grep -i zmq # Requires PIP
+pyzmq==14.0.1
+daniel@daniel-u ~$ ipython --no-banner
+
+In [1]: import zmq # Worked! :)
+
+In [2]: 
 ```
