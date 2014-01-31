@@ -57,9 +57,70 @@ Description: Python bindings for 0MQ library
 Original-Maintainer: Debian Python Modules Team <python-modules-team@lists.alioth.debian.org>
 Homepage: http://www.zeromq.org/bindings:python
 ```
-
+```
+daniel@daniel-u bot$ pip freeze 2> /dev/null | grep -i zmq
+pyzmq==2.1.11
+```
 This is undesirable, as ZMQ 2.1.11 [doesn't support filtering of published topics at the publisher](http://zguide.zeromq.org/page:all).
 
 ```
 From ØMQ v3.x, filtering happens at the publisher side when using a connected protocol (tcp: or ipc:). Using the epgm:// protocol, filtering happens at the subscriber side. In ØMQ v2.x, all filtering happened at the subscriber side.
+```
+
+[PyZMQ supports libzmq up to the 4.0 API](http://zeromq.org/bindings:python):
+
+```
+pyzmq aims to support multiple versions of libzmq. pyzmq-14.0 supports
+libzmq >= 2.1.4, and has full support for libzmq's 4.0 API.
+```
+
+### Building from source
+
+To get a version of ZMQ that supports filtering of PUB/SUB topics at the publisher, I'm currently trying to build libzmq and pyzmq from source. I found [these](http://zeromq.org/area:download) directions useful for libzmq, and [these](https://github.com/zeromq/pyzmq/wiki/Building-and-Installing-PyZMQ#building-pyzmq-from-source) useful for pyzmq.
+
+I started out by reserving a VCL image of Ubuntu 12.04, to work from a clean install.
+
+The following should get you libzmq with support for ZMQ 4.0.3.
+
+```bash
+drfarrel@vi1-182:~$ python --version # Just showing my Python version
+Python 2.7.3
+drfarrel@vi1-182:~$ wget http://download.zeromq.org/zeromq-4.0.3.tar.gz # Grab latest ZMQ source
+...
+drfarrel@vi1-182:~$ tar xzvf zeromq-4.0.3.tar.gz
+...
+drfarrel@vi1-182:~$ sudo apt-get install libtool autoconf automake # From the ZMQ guide linked above
+...
+drfarrel@vi1-182:~$ sudo apt-get install uuid-dev # Not sure if this is needed, from ZMQ guide
+drfarrel@vi1-182:~$ sudo apt-get install build-essential # Fixes: "configure: error: Unable to find a working C++ compiler" at `./configure` step
+drfarrel@vi1-182:~$ cd zeromq-4.0.3/
+drfarrel@vi1-182:~$ ./configure
+...
+drfarrel@vi1-182:~$ make
+...
+drfarrel@vi1-182:~$ sudo make install # Installs system-wide
+...
+drfarrel@vi1-182:~/zeromq-4.0.3$ sudo ldconfig # From ZMQ guide linked above
+sudo: unable to resolve host vi1-182
+```
+
+This should get you PyZMQ 14.0.1 (currently the latest version), which supports ZMQ 4.0.3.
+
+```bash
+cd # Back to home dir
+drfarrel@vi1-182:~$ wget https://pypi.python.org/packages/source/p/pyzmq/pyzmq-4.0.1.tar.gz#md5=c35fa03e58d48e6f3df2ab2c2dfa1413 # Grab latest version of pyzmq source
+...
+drfarrel@vi1-182:~$ tar xzvf pyzmq-14.0.1.tar.gz\
+...
+drfarrel@vi1-182:~$ cd pyzmq-14.0.1/
+drfarrel@vi1-182:~$ python setup.py configure --zmq=/usr/local # See PyZMQ link above
+drfarrel@vi1-182:~$ sudo apt-get install python-dev # Fixes error about Python.h you would get at the next step
+drfarrel@vi1-182:~$ sudo python setup.py install
+drfarrel@vi1-182:~$ cd ~ # Get out of PyZMQ source dir so the next line doesn't break
+drfarrel@vi1-182:~$ python
+Python 2.7.3 (default, Sep 26 2013, 20:03:06) 
+[GCC 4.6.3] on linux2
+Type "help", "copyright", "credits" or "license" for more information.
+>>> import zmq # Worked!
+>>> 
 ```
