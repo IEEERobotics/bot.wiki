@@ -78,7 +78,7 @@ libzmq >= 2.1.4, and has full support for libzmq's 4.0 API.
 
 ### Getting rid of old libzmq/pyzmq versions
 
-If you have an old version of libzmq/pyzmq installed (like if you followed the directions, quoted above, that lived in the README for quite some time) then you'll want to remove that code. You can quickly check your pyzmq version with `pip freeze 2> | grep -i zmq`.
+If you have an old version of libzmq/pyzmq installed (like if you followed the directions, quoted above, that lived in the README for quite some time) then you'll want to remove that code. You can quickly check your pyzmq version with `pip freeze | grep -i zmq`.
 
 ```bash
 daniel@daniel-u bot$ sudo apt-get remove libzmq-dev python-zmq
@@ -197,7 +197,7 @@ I've successfully done this on a fresh install of Ubuntu 12.04 (VCL image) as we
 
 Success:
 ```
-daniel@daniel-u ~$ pip freeze 2> | grep -i zmq # Requires PIP
+daniel@daniel-u ~$ pip freeze | grep -i zmq # Requires PIP
 pyzmq==14.0.1
 daniel@daniel-u ~$ ipython --no-banner
 
