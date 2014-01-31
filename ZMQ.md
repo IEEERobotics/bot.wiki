@@ -64,7 +64,7 @@ pyzmq==2.1.11
 This is undesirable, as ZMQ 2.1.11 [doesn't support filtering of published topics at the publisher](http://zguide.zeromq.org/page:all).
 
 ```
-From ØMQ v3.x, filtering happens at the publisher side when using a connected protocol (tcp: or ipc:). Using the epgm:// protocol, filtering happens at the subscriber side. **In ØMQ v2.x, all filtering happened at the subscriber side.**
+From ØMQ v3.x, filtering happens at the publisher side when using a connected protocol (tcp: or ipc:). Using the epgm:// protocol, filtering happens at the subscriber side. In ØMQ v2.x, all filtering happened at the subscriber side.
 ```
 
 [PyZMQ supports libzmq up to the 4.0 API](http://zeromq.org/bindings:python):
@@ -123,4 +123,46 @@ Python 2.7.3 (default, Sep 26 2013, 20:03:06)
 Type "help", "copyright", "credits" or "license" for more information.
 >>> import zmq # Worked!
 >>> 
+```
+
+Here's a preliminary bash script to automate this process.
+
+```bash
+#!/usr/bin/env bash
+# Builds (currently) the latest versions of libzmq and pyzmq from source
+# Where most of this came from:
+## https://github.com/zeromq/pyzmq/wiki/Building-and-Installing-PyZMQ
+## http://zeromq.org/area:download
+
+# Dependencies
+sudo apt-get install libtool autoconf automake uuid-dev build-essential python-dev
+
+# Install libzmq from source
+wget http://download.zeromq.org/zeromq-4.0.3.tar.gz # Grab latest ZMQ source
+tar xzvf zeromq-4.0.3.tar.gz
+cd zeromq-4.0.3/
+./configure
+make
+sudo make install # Installs system-wide
+sudo ldconfig
+cd .. # Back out of ZMQ source dir
+
+# Install pyzmq from source
+wget https://pypi.python.org/packages/source/p/pyzmq/pyzmq-14.0.1.tar.gz#md5=c35fa03e58d48e6f3df2ab2c2dfa1413
+tar xzvf pyzmq-14.0.1.tar.gz
+cd pyzmq-14.0.1/
+python setup.py configure --zmq=/usr/local
+sudo python setup.py install
+cd .. # Back out of pyzmq source dir
+
+# Show results
+echo "Success! Try to \`import zmq\` in a Python interpreter to test the results."
+```
+
+Put that in a file, say one called install_zmq.sh, and then use the following to execute it:
+
+```bash
+drfarrel@vi1-182:~$ vim install_zmq.sh
+drfarrel@vi1-182:~$ chmod ug+x install_zmq.sh 
+drfarrel@vi1-182:~$ ./install_zmq.sh # Takes a few minutes, requires user to accept package install
 ```
