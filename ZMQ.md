@@ -2,7 +2,7 @@ ZMQ is an awesome messaging library that we use for communication between client
 
 ## Install
 
-The directions currently in the README (`sudo apt-get install libzmq-dev python-zmq`) will install the following package version on Ubuntu as of the time of writing.
+The directions currently in the README (`sudo apt-get install libzmq-dev python-zmq`) will install the following package versions on Ubuntu 12.04 as of the time of writing.
 
 ```
 daniel@daniel-u bot$ dpkg -s libzmq-dev
@@ -14,7 +14,7 @@ Installed-Size: 873
 Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
 Architecture: amd64
 Source: zeromq
-Version: 2.1.11-1ubuntu1
+**Version: 2.1.11-1ubuntu1**
 Depends: libzmq1 (= 2.1.11-1ubuntu1)
 Description: ZeroMQ lightweight messaging kernel (development libraries and header files)
  The 0MQ lightweight messaging kernel is a library which extends the
@@ -40,7 +40,7 @@ Installed-Size: 844
 Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
 Architecture: amd64
 Source: pyzmq
-Version: 2.1.11-1
+**Version: 2.1.11-1**
 Depends: python2.7, python (>= 2.7.1-0ubuntu2), python (<< 2.8), libc6 (>= 2.14), libzmq1
 Description: Python bindings for 0MQ library
  Python bindings for 0MQ. 0MQ is a small, fast, and free
@@ -59,12 +59,12 @@ Homepage: http://www.zeromq.org/bindings:python
 ```
 ```
 daniel@daniel-u bot$ pip freeze 2> /dev/null | grep -i zmq
-pyzmq==2.1.11
+**pyzmq==2.1.11**
 ```
 This is undesirable, as ZMQ 2.1.11 [doesn't support filtering of published topics at the publisher](http://zguide.zeromq.org/page:all).
 
 ```
-From ØMQ v3.x, filtering happens at the publisher side when using a connected protocol (tcp: or ipc:). Using the epgm:// protocol, filtering happens at the subscriber side. In ØMQ v2.x, all filtering happened at the subscriber side.
+From ØMQ v3.x, filtering happens at the publisher side when using a connected protocol (tcp: or ipc:). Using the epgm:// protocol, filtering happens at the subscriber side. **In ØMQ v2.x, all filtering happened at the subscriber side.**
 ```
 
 [PyZMQ supports libzmq up to the 4.0 API](http://zeromq.org/bindings:python):
