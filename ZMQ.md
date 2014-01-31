@@ -134,7 +134,7 @@ Here's a preliminary bash script to automate this process.
 ## https://github.com/zeromq/pyzmq/wiki/Building-and-Installing-PyZMQ
 ## http://zeromq.org/area:download
 
-# Install dependencies
+# Dependencies
 sudo apt-get install libtool autoconf automake uuid-dev build-essential python-dev
 
 # Install libzmq from source
@@ -156,7 +156,11 @@ sudo python setup.py install
 cd .. # Back out of pyzmq source dir
 
 # Show results
-echo "Success! Try to \`import zmq\` in a Python interpreter to test the results."
+if [ $? -eq 0 ]; then
+  echo "Success! Try to \`import zmq\` in a Python interpreter to test the results."
+else
+  echo "Failure! Sorry this isn't helpful. Look at the errors above?"
+fi
 ```
 
 Put that in a file, say one called install_zmq.sh, and then use the following to execute it:
