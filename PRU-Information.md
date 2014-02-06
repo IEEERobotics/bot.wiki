@@ -18,3 +18,5 @@
 <br>
 * [Imaging with a PRU connected Camera](http://www.element14.com/community/community/knode/single-board_computers/next-gen_beaglebone/blog/2013/08/18/bbb--imaging-with-a-pru-connected-camera)
 
+* Start with RCN latest flasher image
+* Install device Tree compiler from 
