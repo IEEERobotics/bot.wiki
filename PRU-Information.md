@@ -72,7 +72,7 @@ $ make
 ```
 
 * PRU code (one sensor): https://github.com/Teknoman117/beaglebot/blob/master/hcsr04-demo/hcsr04_demo.p
-* 
+* Needs to be assembled into a *.bin file using Makefile from beaglebot repo
 
 * sub-centimeter should be possible
 
