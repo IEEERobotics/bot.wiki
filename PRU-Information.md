@@ -81,15 +81,19 @@ $ make
 
 <b>Code for PRUs</b>
 
-
 * PRU code (one sensor): https://github.com/Teknoman117/beaglebot/blob/master/hcsr04-demo/hcsr04_demo.p
-  * Needs to be assembled into a *.bin file usin
+  * Needs to be assembled into a *.bin file using ??? (look in makefile)
+  * example may
+
 * *.c file
   * uses prussdrv libraries
-  * initializes PRU, prepares to receive a programg Makefile from beaglebot repo
+  * initializes PRU, prepares to receive a program
   * loads bin file using prussdrv_exec_program 
   * docs for PRU functions in ???
   * python wrapper may exist
+
+
+* Consult BeagleBone Black Pin Assignments in drive, Sheet 5 for pinmux
 
 * sub-centimeter should be possible
 
