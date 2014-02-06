@@ -18,6 +18,9 @@ $ make
   * Fragment for one ultrasonic :  https://github.com/Teknoman117/beaglebot/blob/master/hcsr04-demo/hcsr04_demo.dts
   * Need to modify for 4 sensors and specific pins:
   * device tree overlay must be referenced by main device tree file (dts -> dtb)
+    * /boot/uboot/dtbs/am335x-boneblack.dts
+    * decompile am335x-boneblack.dtb to produce editable dts
+    * reference that added take from element14 example
   * compiled fragment ends /lib/firmware
 
 ```
