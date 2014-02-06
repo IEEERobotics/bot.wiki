@@ -82,8 +82,7 @@ $ make
 <b>Code for PRUs</b>
 
 * PRU code (one sensor): https://github.com/Teknoman117/beaglebot/blob/master/hcsr04-demo/hcsr04_demo.p
-  * Needs to be assembled into a *.bin file using ??? (look in makefile)
-  * example may
+  * Needs to be assembled into a *.bin file using "pasm" program (look in makefile)
 
 * *.c file
   * uses prussdrv libraries
