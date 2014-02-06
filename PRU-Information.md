@@ -71,6 +71,9 @@ $ make
 };
 ```
 
+* PRU code (one sensor): https://github.com/Teknoman117/beaglebot/blob/master/hcsr04-demo/hcsr04_demo.p
+* 
+
 * sub-centimeter should be possible
 
 A guide for using the PRU
