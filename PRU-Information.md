@@ -78,8 +78,18 @@ $ make
 };
 ```
 
+
+<b>Code for PRUs</b>
+
+
 * PRU code (one sensor): https://github.com/Teknoman117/beaglebot/blob/master/hcsr04-demo/hcsr04_demo.p
-* Needs to be assembled into a *.bin file using Makefile from beaglebot repo
+  * Needs to be assembled into a *.bin file usin
+* *.c file
+  * uses prussdrv libraries
+  * initializes PRU, prepares to receive a programg Makefile from beaglebot repo
+  * loads bin file using prussdrv_exec_program 
+  * docs for PRU functions in ???
+  * python wrapper may exist
 
 * sub-centimeter should be possible
 
