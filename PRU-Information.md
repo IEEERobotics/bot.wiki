@@ -78,7 +78,7 @@ $ make
 
 * sub-centimeter should be possible
 
-A guide for using the PRU
+Best starting point for PRU examples:
 http://www.element14.com/community/community/knode/single-board_computers/next-gen_beaglebone/blog/2013/05/22/bbb--working-with-the-pru-icssprussv2
 
 Ultrasonic Demo
