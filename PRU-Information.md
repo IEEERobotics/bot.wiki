@@ -83,6 +83,7 @@ $ make
 
 * PRU code (one sensor): https://github.com/Teknoman117/beaglebot/blob/master/hcsr04-demo/hcsr04_demo.p
   * Needs to be assembled into a *.bin file using "pasm" program (look in makefile)
+  * see AM335x PRU reference guide starting at page 36
 
 * *.c file
   * uses prussdrv libraries
