@@ -15,56 +15,10 @@ $ make
 
 * DTC used to 
   * modify device tree overlay
-  * Fragment:
+  * Fragment for one ultrasonic :  https://github.com/Teknoman117/beaglebot/blob/master/hcsr04-demo/hcsr04_demo.dts
+  * Need to modify for 4 sensors and specific pins:
 
 ```
- 
-
-/*
-* pru dts file BB-BONE-PRU-00A0.dts
-*/
-/dts-v1/;
-/plugin/;
-
-/ {
-  compatible = "ti,beaglebone", "ti,beaglebone-black";
-
-  /* identification */
-  part-number = "PRU_US";
-  version = "00A0";
-
-  fragment@0 {
-    target = <&am33xx_pinmux>;
-    __overlay__ {
-      mygpio: pinmux_mygpio{
-        pinctrl-single,pins = <
-            0x834 0x06  /* P8_11 out, MODE6 trigger */
-                        /* 0x830 0x06   P8_12 out, MODE6 trigger */
-            0x83C 0x36  /* P8_15 in,  MODE6, pullup echo */
-                        /* 0x838 0x36   P8_16 in,  MODE6, pullup echo */
-                        /* 0x99C 0x05   P9_28 out, MODE5 trigger */
-                        /* 0x994 0x05  P9_29 out, MODE5 trigger */
-                        /* 0x998 0x36  P9_30 in, MODE6, pullup echo */
-                        /* 0x990 0x36  P9_31 in, MODE6,pullup echo */
-          >;
-      };
-    };
-  };
-
-  fragment@1 {
-    target = <&ocp>;
-    __overlay__ {
-        test_helper: helper {
-        compatible = "bone-pinmux-helper";
-        pinctrl-names = "default";
-        pinctrl-0 = <&mygpio>;
-        status = "okay";
-      };
-    };
-  };
-
-  fragment@2{
-    t
 ```
 
 * sub-centimeter should be possible
