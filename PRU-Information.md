@@ -16,7 +16,8 @@ $ make
 * DTC used to 
   * modify device tree overlay
   * Fragment for one ultrasonic :  https://github.com/Teknoman117/beaglebot/blob/master/hcsr04-demo/hcsr04_demo.dts
-  * Need to modify for 4 sensors and specific pins: 
+  * Need to modify for 4 sensors and specific pins
+    * the pins selected are the guaranteed realtime access pins
   * device tree overlay must be referenced by main device tree file (dts -> dtb)
     * /boot/uboot/dtbs/am335x-boneblack.dts
     * decompile am335x-boneblack.dtb to produce editable dts
