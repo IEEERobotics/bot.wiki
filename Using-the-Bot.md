@@ -88,4 +88,15 @@ You're now connected to the bot via USB. Congrats!
 
 ### Wireless
 
+The bot's USB port runs to a USB hub, which drives two wireless network interface cards (WNICs).
+
+TODO: Photo of WNICs
+
+One WNIC is set to automatically connect to the `ncsu` network at boot. The other is set to broadcast a wireless access point, just like your home router. You can connect to that access point just like you would connect to any other wireless network. It's called `ieeebot` and is open (no wireless security). The two interfaces are bridged, which implies that while connected to the bot's `ieeebot` network, you'll still have a connection to the Internet through the `ncsu` network. See the wiki page on dedicated to this subject for more details.
+
+TODO: What IP does the bone listen on? Describe that here.
+
+You're now connected to the bot via it's wireless network. Congrats!
+
 ## Controlling the bot
+
