@@ -4,7 +4,7 @@ This page will document how to get the bot up and running, including powering it
 
 There are two sides of the bot's power systems: the logic side and the motor side. The logic side powers the BeagleBone Black, the wireless NICs, the ultrasonic sensors and the IR sensors. The motor side powers the drive motors, gun motors and turret servos. You can use the systems on the logic side without the motor side being powered, but you can't do intelligent things with the systems on the motor side without the logic side.
 
-The logic side is physically located on the right side of the bot (using the standard convention that the bone is the front). By "physically located", I'm talking about its green rectangle voltage regulators and its on/off switch.
+The logic side is physically located on the right side of the bot (using the standard convention that the bone is the front). By "physically located", I'm talking about its green, rectangular voltage regulators and its on/off switch.
 
 The motor side is physically located on the right side of the bot. It has the same style on/off switch, but uses a red voltage regulator with a prominent black and copper circle. 
 
@@ -32,7 +32,7 @@ TODO: Picture of micro USB port on the bone.
 
 If the bone is already booted (which implies that it's getting power from the bot), then you may need to reset it once you plug in the USB cable. Almost nothing on the bone is plug-and-play - plugging in anything new requires a reboot.
 
-This tiny switch labeled "reset" is located on the side of the bone with an Ethernet port, near the heartbeat lights (which flash when the bone is on and not crashed). Pressing it hard-resets the bone.
+This tiny switch labeled "reset" is located on the side of the bone with an Ethernet port, near the heartbeat lights (which flash when the bone is on and not crashed). Pressing it hard-resets the bone. There are actually two switches in that area, but the reset switch is clearly labeled "reset" and is closer to the back of the bot.
 
 TODO: Photo of reset switch
 
@@ -82,7 +82,7 @@ Last login: Wed Dec 18 01:21:40 2013 from daniel-u.local
 root@arm:~# 
 ```
 
-Root's password is `root` (robotics seems incompatible with security, as much as that pains me, lol). There's also typically a user called `ncsubot`, which uses the password `bot2014`.
+Root's password is `root` (robotics seems incompatible with security, as much as that pains me, lol). There's also typically a user called `ncsubot`, which uses the password `bot2014`. Note that you'll need to be root when doing most actions on the bot (like running setup_all.sh or starting a Control Server, see below).
 
 You're now connected to the bot via USB. Congrats!
 
@@ -92,7 +92,7 @@ The bot's USB port runs to a USB hub, which drives two wireless network interfac
 
 TODO: Photo of WNICs
 
-One WNIC is set to automatically connect to the `ncsu` network at boot. The other is set to broadcast a wireless access point, just like your home router. You can connect to that access point just like you would connect to any other wireless network. It's called `ieeebot` and is open (no wireless security). The two interfaces are bridged, which implies that while connected to the bot's `ieeebot` network, you'll still have a connection to the Internet through the `ncsu` network. See the wiki page on dedicated to this subject for more details.
+One WNIC is set to automatically connect to the `ncsu` network at boot. The other is set to broadcast a wireless access point, just like your home router. You can connect to that access point just like you would connect to any other wireless network. It's called `ieeebot` and is open (no wireless security). The two interfaces are bridged, which implies that while connected to the bot's `ieeebot` network, you'll still have a connection to the Internet through the `ncsu` network. See the wiki page dedicated to this subject for more details (TODO: Make this page).
 
 TODO: What IP does the bone listen on? Describe that here.
 
@@ -100,3 +100,117 @@ You're now connected to the bot via it's wireless network. Congrats!
 
 ## Controlling the bot
 
+Once you've connected to the bot via one of the methods above, you have a shell and the power is yours.
+
+### setup_all.sh
+
+We may eventually automate this, but as of 2.7.14 is's necessary to run a bash script called setup_all.sh to export the bone's various GPIOs, PWMs and ADCs. The script is at `bot/os/fs/bot/setup/setup_all.sh`. You can run the script with `./setup_all.sh`.
+
+TODO: Example of running setup_all.sh on the bone
+
+From my limited testing so far, it doesn't seem to be necessary to re-run setup_all.sh unless you reboot.
+
+### start.py
+
+The start.py script in the root of the project repo is your entry point to everything in the codebase. All important actions, like starting a server, a client, an interface or running unit tests should be done from start.py. If at any time you need help with start.py, see it's built-in help by using `./start.py -h`:
+
+```
+daniel@daniel-u bot$ ./start.py -h
+ImportError: smbus module not found; I2C communication disabled
+usage: start clients, servers, interfaces or tests [-h] [-T] [-8] [-t] [-s]
+                                                   [-a | -c]
+
+optional arguments:
+  -h, --help       show this help message and exit
+  -T, --test-mode  use simulated hardware, to allow running off the bone
+  -8, --pep8       run script to check PEP8 style conformance
+  -t, --tests      run all unit tests
+  -s, --server     start server to provide for controlling the bot
+  -a, --auto       autonomously solve the course
+  -c, --cli        CLI interface for controlling the bot
+```
+
+### Staring a Control Server
+
+If you want to do much of anything with the bot, you'll want to start by launching the Control Server.
+
+The Control Server (CtrlServer, `server/ctrl_server.py`) is the instantiater of all of the bot's systems. For example, it builds the line follower and the gunner, which in turn build and own systems like the driver, the IR hub, the gun and the turret.
+
+Once a CtrlServer is running, it will listen for connections via ZMQ from Control Client (CtrlClient, `client/ctrl_client.py`). Clients are owned by interfaces, like the CLI and Android app. They offer a service to the interface, which is to arbitrate communication with CtrlServer, thereby controlling the bot.
+
+You can and should start a CtrlServer process on the bone by using `./start.py -s`:
+
+TODO: Update this to be an example from an on-bot run
+```
+daniel@daniel-u bot$ ./start.py -Ts  # The -T flag is because I'm off the bot
+ImportError: smbus module not found; I2C communication disabled  # As is this error
+Using simulated hardware  # As is this note
+Starting server
+ImportError: smbus module not found; I2C communication disabled  # As is this error
+ctrl_server.py | __init__ | 84 | INFO | CtrlServer running in test mode  # And this
+us.py | __init__ | 60 | WARNING | US abstraction not implemented, range will be 0.
+us.py | __init__ | 60 | WARNING | US abstraction not implemented, range will be 0.
+us.py | __init__ | 60 | WARNING | US abstraction not implemented, range will be 0.
+us.py | __init__ | 60 | WARNING | US abstraction not implemented, range will be 0.
+ctrl_server.py | __init__ | 109 | INFO | Control server initialized
+ctrl_server.py | listen | 137 | INFO | Control server: tcp://*:60000
+```
+
+#### CLI
+
+The bot's Command Line Interface (CLI, `interface/cli.py`) is the canonical interface for interacting with the bot. Any functionally that is exposed by the bot will be accessible from the CLI. Other interfaces may be better at some tasks (like the Android app for driving), but none of them will expose a behavior of the bot that isn't accessible from the CLI. It's like a Swiss Army Knife - not the best at some things, but it has all the options.
+
+The CLI can be run on or off the bot. If you run it off of the bot, you'll need to update the bot's IP address in `bot/config.yaml` (TODO: Directions).
+
+You can start the CLI by using `./start.py -c`:
+
+```
+daniel@daniel-u bot$ ./start.py -c
+ImportError: smbus module not found; I2C communication disabled
+Starting CLI
+CtrlClient connected to CtrlServer at tcp://127.0.0.1:60000
+SubClient subscribed to PubServer at tcp://127.0.0.1:60001
+bot$ 
+```
+
+Get familiar with the CLI by exploring some of its built-in documentation:
+
+```
+bot$ help
+
+Documented commands (type help <topic>):
+========================================
+EOF  die  exit_ctrl  help  list  ping  shell  sub  sub_add  sub_del
+
+bot$ help ping
+ping
+	Ping the control server on the bot.
+bot$ help list
+list
+	List on-bot objects and methods exposed by the API.
+bot$ help sub_add
+sub_add <topic>
+	Subscribe to a published topic.
+bot$ help sub_del
+sub_del <topic>
+	Unsubscribe from a published topic.
+bot$ help sub
+sub
+	Print messages subscribed to. Ctrl+c to exit.
+bot$ help exit_ctrl
+exit_ctrl
+	Ask the CtrlServer to exit.
+bot$ help die
+die
+	Disconnect from servers and close CLI.
+bot$ help shell
+!|shell [command]
+	Send command to underlying system shell (like Bash).
+bot$ help EOF
+ctrl+d
+	Disconnect from servers and close CLI with ctrl+d.
+bot$ help help
+help [command]
+	Provide help on given command. If no argument, list commands.
+bot$ 
+```
