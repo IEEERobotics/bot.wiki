@@ -10,9 +10,7 @@ The motor side is physically located on the right side of the bot. It has the sa
 
 ### External power
 
-When using the bot on the bench, it's best to power it from a bench power supply, in order to preserve the batteries. The video below describes how to start with a fresh-from-the-locker bot and get it powered from a bench PSU.
-
-TODO: Video link
+When using the bot on the bench, it's best to power it from a bench power supply, in order to preserve the batteries. [This very helpful video](https://plus.google.com/+DanielFarrell/posts/ZB8AcP2Erk9) describes how to start with a fresh-from-the-locker bot and get it powered from a bench PSU.
 
 ### Battery power
 
@@ -26,15 +24,15 @@ TODO: Video link
 
 Using the wired USB connection is easy and reliable, but has some major drawbacks. It's only suited for bench work do to your wired tether. Also, you'll lose your connection to the Internet unless you do some additional work. Unless the wireless setup is flaking out, it's best to use that method.
 
-From the cables box, which typically lives in locker 43, you'll need a USB to micro USB cable. Plug the USB end into your laptop and the micro USB end into the bone, as pictured below.
+From the cables box, which typically lives in locker 43, you'll need a USB to Mini-USB cable. Plug the USB end into your laptop and the Mini-USB end into the bone, as pictured below.
 
-TODO: Picture of micro USB port on the bone.
+![BeagleBone Black Mini-USB port](https://lh5.googleusercontent.com/-DEBvc6d9Ri4/UvQ-W2t9G8I/AAAAAAAAUtQ/bFxU6UD25HY/w1018-h764-no/IMG_20140206_194523.jpg)
 
 If the bone is already booted (which implies that it's getting power from the bot), then you may need to reset it once you plug in the USB cable. Almost nothing on the bone is plug-and-play - plugging in anything new requires a reboot.
 
 This tiny switch labeled "reset" is located on the side of the bone with an Ethernet port, near the heartbeat lights (which flash when the bone is on and not crashed). Pressing it hard-resets the bone. There are actually two switches in that area, but the reset switch is clearly labeled "reset" and is closer to the back of the bot.
 
-TODO: Photo of reset switch
+![BeagleBone Black reset button](https://lh4.googleusercontent.com/-rp5Sw6jFnrw/UvQ-cJDJRRI/AAAAAAAAUtc/BTCZBB7Ge5M/w1018-h764-no/IMG_20140206_202912.jpg)
 
 On your laptop, once the bone comes up (which typically takes 30-45 seconds, but could take longer if the WNICs have trouble) you should see a new network interface:
 
@@ -90,7 +88,7 @@ You're now connected to the bot via USB. Congrats!
 
 The bot's USB port runs to a USB hub, which drives two wireless network interface cards (WNICs).
 
-TODO: Photo of WNICs
+![Photo of WNICs](https://lh6.googleusercontent.com/-1-fF1a7O3gY/UvQ-5CUFK4I/AAAAAAAAUuU/evdxO3rW9dA/w1018-h764-no/IMG_20140206_210226.jpg)
 
 One WNIC is set to automatically connect to the `ncsu` network at boot. The other is set to broadcast a wireless access point, just like your home router. You can connect to that access point just like you would connect to any other wireless network. It's called `ieeebot` and is open (no wireless security). The two interfaces are bridged, which implies that while connected to the bot's `ieeebot` network, you'll still have a connection to the Internet through the `ncsu` network. See the wiki page dedicated to this subject for more details (TODO: Make this page).
 
