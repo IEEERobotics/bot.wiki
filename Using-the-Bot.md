@@ -6,7 +6,11 @@ There are two sides of the bot's power systems: the logic side and the motor sid
 
 The logic side is physically located on the right side of the bot (using the standard convention that the bone is the front). By "physically located", I'm talking about its green, rectangular voltage regulators and its on/off switch.
 
+![Logic side of bot's power system](https://lh4.googleusercontent.com/-ROix2eG2nXo/UvQ-I9dkNCI/AAAAAAAAUss/9b57X3Q34Mg/w1018-h764-no/IMG_20140206_194236.jpg)
+
 The motor side is physically located on the right side of the bot. It has the same style on/off switch, but uses a red voltage regulator with a prominent black and copper circle. 
+
+![Motor side of bot's power system](https://lh4.googleusercontent.com/-QchKZV17t-k/UvQ-RBi5uYI/AAAAAAAAUtE/EHnxKquvO6g/w1018-h764-no/IMG_20140206_194332.jpg)
 
 ### External power
 
