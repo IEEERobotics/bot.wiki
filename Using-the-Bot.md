@@ -212,5 +212,64 @@ ctrl+d
 bot$ help help
 help [command]
 	Provide help on given command. If no argument, list commands.
+```
+
+The functionally that has been exposed by the API can be viewed with the `list` command:
+
+```
+bot$ list
+
+Available bot objects and methods
+
+ctrl:
+    - echo
+    - exception
+    - spawn_pub_server
+driver:
+    - compound_move
+    - drive
+    - jerk
+    - move
+    - move_forward_strafe
+    - rotate
+follower:
+gun:
+    - fire
+    - fire_burst
+    - get_laser
+    - get_spin
+    - get_wheel_speed
+    - set_laser
+    - set_spin
+    - set_wheel_speed
+gunner:
+    - aim_turret
+    - auto_fire
+ir_hub:
+turret:
+```
+
+To issue a command exported by the API, use the format `obj method key:value`, where `obj` is selected from the first level of `list`'s output, `method` is selected from the second level, and zero or more `key:value` pairs provide any arguments required by the given method. It's not currently possible to see the required params from the CLI, so you'll have to either guess (they are frequently what you'd expect), check the error messages returned or look at the code (never be afraid to dig into the code - it's extremely well documented and friendly to understand!).
+
+```
+bot$ ctrl echo msg:blah
+--> {'msg': 'Called ctrl.echo', 'type': 'call_reply', 'call_return': 'blah'}
+bot$ gun fire
+--> {'msg': 'Called gun.fire', 'type': 'call_reply', 'call_return': True}
+bot$ driver move speed:100 angle:0
+--> {'msg': 'Called driver.move', 'type': 'call_reply', 'call_return': None}
+bot$ ctrl spawn_pub_server
+ctrl_server.py | spawn_pub_server | 283 | INFO | Spawned pub server
+--> {'msg': 'Called ctrl.spawn_pub_server', 'type': 'call_reply', 'call_return': 'Spawned pub server'}
+bot$ gunner aim_turret pitch:90 yaw:90
+--> {'msg': 'Called gunner.aim_turret', 'type': 'call_reply', 'call_return': None}
+bot$ driver jerk
+--> {'msg': 'Called driver.jerk', 'type': 'call_reply', 'call_return': None}
+bot$ gun get_laser
+--> {'msg': 'Called gun.get_laser', 'type': 'call_reply', 'call_return': 0}
+bot$ gun set_laser state:1
+--> {'msg': 'Called gun.set_laser', 'type': 'call_reply', 'call_return': None}
+bot$ gun get_laser
+--> {'msg': 'Called gun.get_laser', 'type': 'call_reply', 'call_return': 1}
 bot$ 
 ```
