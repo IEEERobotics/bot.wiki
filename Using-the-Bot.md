@@ -216,6 +216,40 @@ help [command]
 	Provide help on given command. If no argument, list commands.
 ```
 
+Here are some examples of running these commands:
+
+```
+bot$ ping
+CtrlServer response time: 2.02798843384ms
+bot$ sub_add ir_cached
+bot$ sub
+Printing messages, ctrl+c to quit loop...
+"ir_cached {'fresh': True, 'time': 1391759371.383329, 'readings': {'front': [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], 'right': [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], 'back': [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], 'left': [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}}"
+"ir_cached {'fresh': True, 'time': 1391759372.768573, 'readings': {'front': [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], 'right': [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], 'back': [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], 'left': [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}}"
+"ir_cached {'fresh': True, 'time': 1391759374.153081, 'readings': {'front': [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], 'right': [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], 'back': [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], 'left': [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}}"
+^C
+bot$ sub_del ir_cached
+bot$ sub
+Printing messages, ctrl+c to quit loop...
+^C
+bot$ shell ls
+client	     follower	  interface    logs	README.md  start.py
+config.yaml  gunner	  lib	       os	scripts    start.pyc
+doc	     hardware	  LICENSE.txt  planner	server	   tests
+driver	     __init__.py  localizer    pybbb	simulator
+bot$ !ls
+client	     follower	  interface    logs	README.md  start.py
+config.yaml  gunner	  lib	       os	scripts    start.pyc
+doc	     hardware	  LICENSE.txt  planner	server	   tests
+driver	     __init__.py  localizer    pybbb	simulator
+bot$ exit_ctrl
+ctrl_server.py | handle_msg | 181 | INFO | Received message to die. Bye!
+bot$ die
+Disconnecting...
+Bye!
+daniel@daniel-u bot$ 
+```
+
 The functionally that has been exposed by the API can be viewed with the `list` command:
 
 ```
