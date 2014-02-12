@@ -1,6 +1,6 @@
 ## Installing Debian
 
-The BBB comes with an image installed, but you'll want to flash a Debian image customized by RCN.
+The BBB comes with an image installed, but you'll want to flash a Debian image customized by Robert C. Nelson.
 
 1) Download the [latest flasher image](http://rcn-ee.net/deb/flasher/wheezy/). From that link, choose the most recent image.
 
@@ -20,16 +20,16 @@ Saving to: `BBB-eMMC-flasher-debian-7.3-2014-01-24-2gb.img.xz.1'
 
 2) Plug a MicroSD card into your computer.
 
-![MicroSD card and SD adapter](https://lh5.googleusercontent.com/-FInSwvFEg7w/UvrIwD5drLI/AAAAAAAAUx0/wE7R_lrApVY/w826-h620-no/IMG_20140211_200445.jpg)
+![MicroSD card and SD adapter](https://lh3.googleusercontent.com/--KOh3ueAiss/UvrioE8-n4I/AAAAAAAAU0E/5VJqIDwVjZ4/w1018-h764-no/IMG_20140211_215445.jpg)
 
-3) Decompress the image:
+3) Decompress the image.
 ```
 daniel@daniel-u $ unxz -k BBB-eMMC-flasher-debian-7.3-2014-01-24-2gb.img.xz # Name may change
 daniel@daniel-u $ ls -rclh | tail -n 1
 -rw-rw-r-- 1 daniel daniel 1.7G Feb 11 20:09 BBB-eMMC-flasher-debian-7.3-2014-01-24-2gb.img
 ```
 
-4) Find the SD card:
+4) Find the SD card.
 ```
 daniel@daniel-u $ sudo fdisk -l
 <...snip'd my other disks...>
@@ -46,7 +46,7 @@ Disk identifier: 0x00000000
 
 Note that you're looking for the _disk_, not the partition. So, in our case, the disk is `/dev/mmcblk0` and the partition is `/dev/mmcblk0p1`. You can use the size given by fdisk to be sure that you're not choosing one of your drives (like the one that stores your OS!).
 
-5) Copy the image bitwise onto the SD Card. Be careful with the output file name. _This can wipe out your hard drive._
+5) Copy the image bitwise onto the SD card. Be careful with the output file name. _This can wipe out your hard drive._
 
 Note that `BBB-eMMC-flasher-debian-7.3-2014-01-24-2gb.img` is in my current working directory.
 
@@ -194,14 +194,14 @@ ECDSA host key for 192.168.7.2 has changed and you have requested strict checkin
 Host key verification failed.
 ```
 
-Fix it with the command given in the warning message:
+Fix it with the command given in the warning message.
 ```
 daniel@daniel-u $ ssh-keygen -f "/home/daniel/.ssh/known_hosts" -R 192.168.7.2
 /home/daniel/.ssh/known_hosts updated.
 Original contents retained as /home/daniel/.ssh/known_hosts.old
 ```
 
-Now that you're SSH'd in, confirm your linux kernel:
+Now that you're SSH'd in, confirm your Linux kernel.
 ```
 root@arm:~# uname -r
 3.8.13-bone37
