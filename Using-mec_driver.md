@@ -3,7 +3,7 @@ I think this conversation comes up almost every meeting, so I think it's a good 
 For now, we have only 3 functions: move, rotate, and compound_move.
 Each time you call these functions, it's a completely fresh start. It will start doing exactly what you called it to do.
 
-mec_driver knows absolutely nothing about what it's current state i , but I am working on that functionality now.
+mec_driver knows absolutely nothing about what it's current state is.
 
 THE FUNCTIONS.
 
