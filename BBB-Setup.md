@@ -24,14 +24,14 @@ Saving to: `BBB-eMMC-flasher-debian-7.3-2014-01-24-2gb.img.xz.1'
 
 3) Decompress the image.
 ```
-daniel@daniel-u $ unxz -k BBB-eMMC-flasher-debian-7.3-2014-01-24-2gb.img.xz # Name may change
-daniel@daniel-u $ ls -rclh | tail -n 1
+daniel@daniel-u ~$ unxz -k BBB-eMMC-flasher-debian-7.3-2014-01-24-2gb.img.xz # Name may change
+daniel@daniel-u ~$ ls -rclh | tail -n 1
 -rw-rw-r-- 1 daniel daniel 1.7G Feb 11 20:09 BBB-eMMC-flasher-debian-7.3-2014-01-24-2gb.img
 ```
 
 4) Find the SD card.
 ```
-daniel@daniel-u $ sudo fdisk -l
+daniel@daniel-u ~$ sudo fdisk -l
 <...snip'd my other disks...>
 Disk /dev/mmcblk0: 15.9 GB, 15931539456 bytes
 255 heads, 63 sectors/track, 1936 cylinders, total 31116288 sectors
@@ -51,7 +51,7 @@ Note that you're looking for the _disk_, not the partition. So, in our case, the
 Note that `BBB-eMMC-flasher-debian-7.3-2014-01-24-2gb.img` is in my current working directory.
 
 ```
-daniel@daniel-u $ sudo dd bs=1M if=BBB-eMMC-flasher-debian-7.3-2014-01-24-2gb.img of=/dev/mmcbl 
+daniel@daniel-u ~$ sudo dd bs=1M if=BBB-eMMC-flasher-debian-7.3-2014-01-24-2gb.img of=/dev/mmcbl 
 1700+0 records in
 1700+0 records out
 1782579200 bytes (1.8 GB) copied, 248.878 s, 7.2 MB/s
@@ -74,7 +74,7 @@ Now plug the BBB into your laptop using a MiniUSB cable, which will power the BB
 The bone should should accept SSH connections after a few minutes of boot time (even while the image is being copied from the SD to the BBB). It will appear as a network interface with network IP address 192.168.7.1.
 
 ```
-daniel@daniel-u $ ifconfig
+daniel@daniel-u ~$ ifconfig
 <...snip'd other interfaces...>
 eth5      Link encap:Ethernet  HWaddr 90:59:af:56:d2:b3  
           inet addr:192.168.7.1  Bcast:192.168.7.3  Mask:255.255.255.252
@@ -90,7 +90,7 @@ eth5      Link encap:Ethernet  HWaddr 90:59:af:56:d2:b3
 Once this interface shows up, you can SSH into the bone and actually see the rsync process running (which is what's copying the SD image onto the Bone's storage). The root user's default password is `root`.
 
 ```
-daniel@daniel-u $ ssh root@192.168.7.2
+daniel@daniel-u ~$ ssh root@192.168.7.2
 The authenticity of host '192.168.7.2 (192.168.7.2)' can't be established.
 ECDSA key fingerprint is 75:82:ae:4f:44:37:e5:bb:c6:0f:8d:a8:cd:f3:7c:d7.
 +--[ECDSA  256]---+
@@ -131,7 +131,7 @@ Broadcast message from root@arm (pts/0) (Fri Jan 24 22:33:06 2014):
 The system is going down for system halt NOW!
 root@arm:~# Connection to 192.168.7.2 closed by remote host.
 Connection to 192.168.7.2 closed.
-daniel@daniel-u $ 
+daniel@daniel-u ~$ 
 ```
 
 9) At this point, you have Debian installed on the BBB's internal storage. Congrats! 
@@ -149,7 +149,7 @@ Note that during one setup, after doing this I had only a power light and no hea
 10) SSH into the BBB to confirm your new image: 
 
 ```
-daniel@daniel-u $ ssh root@192.168.7.2
+daniel@daniel-u ~$ ssh root@192.168.7.2
 Host key fingerprint is 75:82:ae:4f:44:37:e5:bb:c6:0f:8d:a8:cd:f3:7c:d7
 +--[ECDSA  256]---+
 |            .    |
@@ -177,7 +177,7 @@ Last login: Fri Jan 24 22:24:52 2014 from daniel-u.local
 
 You may get this crazy-looking but no-big-deal warning:
 ```
-daniel@daniel-u $ ssh root@192.168.7.2
+daniel@daniel-u ~$ ssh root@192.168.7.2
 @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
 @    WARNING: REMOTE HOST IDENTIFICATION HAS CHANGED!     @
 @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
@@ -196,7 +196,7 @@ Host key verification failed.
 
 Fix it with the command given in the warning message.
 ```
-daniel@daniel-u $ ssh-keygen -f "/home/daniel/.ssh/known_hosts" -R 192.168.7.2
+daniel@daniel-u ~$ ssh-keygen -f "/home/daniel/.ssh/known_hosts" -R 192.168.7.2
 /home/daniel/.ssh/known_hosts updated.
 Original contents retained as /home/daniel/.ssh/known_hosts.old
 ```
