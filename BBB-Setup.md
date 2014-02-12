@@ -321,3 +321,53 @@ Saving to: `setup_bone.sh'
 root@arm:~# chmod ug+x setup_bone.sh 
 root@arm:~# ./setup_bone.sh 
 ```
+
+You'll be guided through the code/package install process by this script. The following selections are recommended, if you have time.
+
+```
+root@arm:~# ./setup_bone.sh 
+[l]ight will install packages necessary for basic functionally:
+git python-yaml libzmq-dev python-zmq python-simplejson
+[m]edium will add numpy (large) and a few very-helpful tools:
+ipython vim python-numpy
+[f]ull will install everything:
+tmux screen nmap tree build-essential python-pip python-dev python-smbus i2c-tools wireless-tools
+Note: Full implies medium and light, medium implies light.
+      Doing one then later doing another is fine.
+[l]ight, [m]edium or [f]ull setup? [l/M/f] f
+<...snip large install...>
+Configuring git...
+SSH keys don't exist.
+Add SSH keys? [Y/n] 
+y
+Adding SSH keys...
+<...snip wget of SSH keys...>
+/root/bot doesn't exist.
+Clone the code? [Y/n] 
+y
+Cloning into 'bot'...
+<...snip Git clone of bot repo pybbb submodule...>
+/root/DMCC_Library doesn't exist.
+Clone DMCC code? [Y/n] 
+y
+Cloning into 'DMCC_Library'...
+<...snip clone of DMCC_Library...>
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: No module named DMCC
+DMCC library is not installed.
+(Re)install DMCC library? [Y/n] 
+y
+<...snip install of DMCC library...>
+root@arm:~# 
+```
+
+This should leave you with the required packages installed, SSH keys configured and the following repos.
+
+```
+root@arm:~# ls -l
+total 12
+drwxr-xr-x 20 root root 4096 Jan 25 00:25 bot
+drwxr-xr-x  4 root root 4096 Jan 25 00:28 DMCC_Library
+-rwxr-xr--  1 root root 4078 Jan 25 00:21 setup_bone.sh
+```
