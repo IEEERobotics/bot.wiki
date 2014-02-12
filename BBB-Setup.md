@@ -227,3 +227,13 @@ root@daniel-u ~$ iptables -A FORWARD -i eth1 -o eth0 -j ACCEPT
 ### Using a WNIC
 
 TODO
+
+## Getting necessary packages and code
+
+When connected to the bone, with internet access, run the following and follow the prompts:
+
+```
+root@arm:~# wget -O setup_bone.sh https://raw.github.com/NCSUhardware/bot/master/scripts/setup_bone.sh?token=2446394__eyJzY29wZSI6IlJhd0Jsb2I6TkNTVWhhcmR3YXJlL2JvdC9tYXN0ZXIvc2NyaXB0cy9zZXR1cF9ib25lLnNoIiwiZXhwaXJlcyI6MTM5Mjc3Nzg5NH0%3D--24270da67692a1525225c9be72080084b31fe089
+root@arm:~# chmod +x setup_bone.sh
+root@arm:~# ./setup_bone.sh
+```
