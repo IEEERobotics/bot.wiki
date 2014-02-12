@@ -20,7 +20,7 @@ Saving to: `BBB-eMMC-flasher-debian-7.3-2014-01-24-2gb.img.xz.1'
 
 2) Plug a MicroSD card into your computer.
 
-TODO: Photo
+![MicroSD card and SD adapter](https://lh5.googleusercontent.com/-FInSwvFEg7w/UvrIwD5drLI/AAAAAAAAUx0/wE7R_lrApVY/w826-h620-no/IMG_20140211_200445.jpg)
 
 3) Decompress the image:
 ```
@@ -31,6 +31,7 @@ daniel@daniel-u bot$ ls -rclh | tail -n 1
 
 4) Find the SD card:
 ```
+daniel@daniel-u bot$ sudo fdisk -l
 <...snip'd my other disks...>
 Disk /dev/mmcblk0: 15.9 GB, 15931539456 bytes
 255 heads, 63 sectors/track, 1936 cylinders, total 31116288 sectors
@@ -49,11 +50,20 @@ Note that you're looking for the _disk_, not the partition. So, in our case, the
 
 Note that `BBB-eMMC-flasher-debian-7.3-2014-01-24-2gb.img` is in my current working directory.
 
-`sudo dd bs=1M if=BBB-eMMC-flasher-debian-7.3-2014-01-24-2gb.img of=/dev/mmcblk0`  
+```
+daniel@daniel-u bot$ sudo dd bs=1M if=BBB-eMMC-flasher-debian-7.3-2014-01-24-2gb.img of=/dev/mmcbl 
+1700+0 records in
+1700+0 records out
+1782579200 bytes (1.8 GB) copied, 248.878 s, 7.2 MB/s
+``` 
 
 6) Wait 10 minutes or so until the image is copied onto the SD card.
 
-7) Once you have the image on the SD card, remove the MicroSD card from it's SD adapter and plug it into the BBB. Now plug the BBB into your laptop using a MiniUSB cable, which will power the BBB.
+7) Once you have the image on the SD card, remove the MicroSD card from it's SD adapter and plug it into the BBB.
+
+TODO: Image
+
+Now plug the BBB into your laptop using a MiniUSB cable, which will power the BBB.
 
 TODO: Image
 
