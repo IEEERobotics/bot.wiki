@@ -213,15 +213,84 @@ At this point, you need to get network access.
 
 ### Using IP forwarding
 
-Run the following on your laptop:
+You'll need to adjust these steps for the names of the network interfaces on your laptop. The two interfaces you care about are the one that's giving you Internet access and the USB one that's connected to the BBB. In my case, `wlan0` is connected to the Internet and `eth5` is the USB interface that's connected to the BBB.
 
 ```
-daniel@daniel-u ~$ sudo -i
+daniel@daniel-u ~$ ifconfig
+eth0      Link encap:Ethernet  HWaddr f0:de:f1:4f:c6:cf  
+          UP BROADCAST MULTICAST  MTU:1500  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:1000 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+          Interrupt:20 Memory:f4b00000-f4b20000 
+
+eth5      Link encap:Ethernet  HWaddr 90:59:af:56:d2:b3  
+          inet addr:192.168.7.1  Bcast:192.168.7.3  Mask:255.255.255.252
+          inet6 addr: fe80::9259:afff:fe56:d2b3/64 Scope:Link
+          UP BROADCAST RUNNING MULTICAST  MTU:1500  Metric:1
+          RX packets:129 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:164 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:1000 
+          RX bytes:17248 (17.2 KB)  TX bytes:28515 (28.5 KB)
+
+lo        Link encap:Local Loopback  
+          inet addr:127.0.0.1  Mask:255.0.0.0
+          inet6 addr: ::1/128 Scope:Host
+          UP LOOPBACK RUNNING  MTU:65536  Metric:1
+          RX packets:6453 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:6453 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:0 
+          RX bytes:899133 (899.1 KB)  TX bytes:899133 (899.1 KB)
+
+wlan0     Link encap:Ethernet  HWaddr 00:24:d7:a6:89:b4  
+          inet addr:10.139.65.167  Bcast:10.139.71.255  Mask:255.255.248.0
+          inet6 addr: fe80::224:d7ff:fea6:89b4/64 Scope:Link
+          UP BROADCAST RUNNING MULTICAST  MTU:1500  Metric:1
+          RX packets:2581896 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:1124068 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:1000 
+          RX bytes:3500943560 (3.5 GB)  TX bytes:236877086 (236.8 MB)
+```
+
+In the following commands, replace wlan0 with the interface on your system that's connected to the Internet and eth5 with the interface that's connected to the bone.
+
+```
+daniel@daniel-u ~$ sudo -i # You need to be root for all of these commands
 [sudo] password for daniel: 
 root@daniel-u ~$ echo 1 > /proc/sys/net/ipv4/ip_forward
-root@daniel-u ~$ iptables -t nat -A POSTROUTING -o eth0 -j MASQUERADE
-root@daniel-u ~$ iptables -A FORWARD -i eth0 -o eth1 -m state --state RELATED,ESTABLISHED -j ACCEPT
-root@daniel-u ~$ iptables -A FORWARD -i eth1 -o eth0 -j ACCEPT
+root@daniel-u ~$ iptables -t nat -A POSTROUTING -o wlan0 -j MASQUERADE
+root@daniel-u ~$ iptables -A FORWARD -i wlan0 -o eth5 -m state --state RELATED,ESTABLISHED -j ACCEPT
+root@daniel-u ~$ iptables -A FORWARD -i eth5 -o wlan0 -j ACCEPT
+```
+
+Now on the bone, issue the following commands. I'm not sure if they are all needed, but additional ones shouldn't break anything.
+
+```
+root@arm:~# route add default gw 192.168.7.1
+root@arm:~# echo "nameserver 192.168.7.1" > /etc/resolv.conf
+root@arm:~# echo "nameserver 8.8.8.8" >> /etc/resolv.conf
+```
+
+You should now be able to ping IP addresses as well as domain names that require resolving from the bone.
+
+```
+root@arm:~# ping 8.8.8.8
+PING 8.8.8.8 (8.8.8.8) 56(84) bytes of data.
+64 bytes from 8.8.8.8: icmp_req=1 ttl=45 time=24.6 ms
+64 bytes from 8.8.8.8: icmp_req=2 ttl=45 time=23.4 ms
+^C
+--- 8.8.8.8 ping statistics ---
+2 packets transmitted, 2 received, 0% packet loss, time 1002ms
+rtt min/avg/max/mdev = 23.474/24.082/24.690/0.608 ms
+root@arm:~# ping www.google.com
+PING www.google.com (74.125.196.103) 56(84) bytes of data.
+64 bytes from yk-in-f103.1e100.net (74.125.196.103): icmp_req=1 ttl=41 time=24.4 ms
+64 bytes from yk-in-f103.1e100.net (74.125.196.103): icmp_req=2 ttl=41 time=23.6 ms
+^C
+--- www.google.com ping statistics ---
+2 packets transmitted, 2 received, 0% packet loss, time 1001ms
+rtt min/avg/max/mdev = 23.670/24.066/24.462/0.396 ms
 ```
 
 ### Using a WNIC
