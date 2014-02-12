@@ -134,13 +134,17 @@ Connection to 192.168.7.2 closed.
 daniel@daniel-u bot$ 
 ```
 
-9) At this point, you have Debian installed on the BBB's internal storage. Remove the MicroSD card from the bone and then re-plug it into your laptop, to power it and start it booting. Note that during one setup, after doing this I had only a power light and no heartbeat lights. Unplugging the bone and plugging it back in yet again solved the problem.
+9) At this point, you have Debian installed on the BBB's internal storage. Congrats! 
+
+Remove the MicroSD card from the bone.
 
 ![MicroSD card removed from BBB](https://lh6.googleusercontent.com/-mP_hI7kA0K0/UvrUV6y9N2I/AAAAAAAAUzA/VWPDG4-gCkg/w826-h620-no/IMG_20140211_205425.jpg)
 
-![MiniUSB cable unplugged from bone](https://lh5.googleusercontent.com/-x5ineyDKMhw/UvrUcK7z1hI/AAAAAAAAUzk/1lzqvuXvR5M/w826-h620-no/IMG_20140211_205441_1.jpg)
+Unplug the bone and the plug it back into your laptop, to power it and start it booting.
 
 ![MiniUSB cable plugged back into bone with MicroSD card removed in background](https://lh4.googleusercontent.com/-SU_D9GuLviI/UvrVE1XLITI/AAAAAAAAUzw/Q1hvDX57pzo/w826-h620-no/IMG_20140211_205556.jpg)
+
+Note that during one setup, after doing this I had only a power light and no heartbeat lights. Unplugging the bone and plugging it back in yet again solved the problem.
 
 10) SSH into the BBB to confirm your new image: 
 
