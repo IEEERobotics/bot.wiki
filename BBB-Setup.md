@@ -299,10 +299,25 @@ TODO
 
 ## Getting necessary packages and code
 
-When connected to the bone, with internet access, run the following and follow the prompts:
+We're now assuming that you're on the bone and connected to the Internet.
+
+The following will download and run a setup script from our GitHub repo. The long URL provides a token that allows you to grab private code without having to authenticate.
 
 ```
-root@arm:~# wget -O setup_bone.sh https://raw.github.com/NCSUhardware/bot/master/scripts/setup_bone.sh?token=2446394__eyJzY29wZSI6IlJhd0Jsb2I6TkNTVWhhcmR3YXJlL2JvdC9tYXN0ZXIvc2NyaXB0cy9zZXR1cF9ib25lLnNoIiwiZXhwaXJlcyI6MTM5Mjc3Nzg5NH0%3D--24270da67692a1525225c9be72080084b31fe089
-root@arm:~# chmod +x setup_bone.sh
-root@arm:~# ./setup_bone.sh
+root@arm:~# wget --no-check-certificate -O setup_bone.sh https://raw.github.com/NCSUhardware/bot/master/scripts/setup_bone.sh?token=2446394__eyJzY29wZSI6IlJhd0Jsb2I6TkNTVWhhcmR3YXJlL2JvdC9tYXN0ZXIvc2NyaXB0cy9zZXR1cF9ib25lLnNoIiwiZXhwaXJlcyI6MTM5Mjc3Nzg5NH0%3D--24270da67692a1525225c9be72080084b31fe089
+--2014-01-24 23:49:20--  https://raw.github.com/NCSUhardware/bot/master/scripts/setup_bone.sh?token=2446394__eyJzY29wZSI6IlJhd0Jsb2I6TkNTVWhhcmR3YXJlL2JvdC9tYXN0ZXIvc2NyaXB0cy9zZXR1cF9ib25lLnNoIiwiZXhwaXJlcyI6MTM5Mjc3Nzg5NH0%3D--24270da67692a1525225c9be72080084b31fe089
+Resolving raw.github.com (raw.github.com)... 199.27.78.133
+Connecting to raw.github.com (raw.github.com)|199.27.78.133|:443... connected.
+WARNING: The certificate of `raw.github.com' is not trusted.
+The certificate has not yet been activated
+HTTP request sent, awaiting response... 200 OK
+Length: 3997 (3.9K) [text/plain]
+Saving to: `setup_bone.sh'
+
+100%[==============================================================================================>] 3,997       --.-K/s   in 0.001s  
+
+2014-01-24 23:49:28 (2.64 MB/s) - `setup_bone.sh' saved [3997/3997]
+
+root@arm:~# chmod ug+x setup_bone.sh 
+root@arm:~# ./setup_bone.sh 
 ```
