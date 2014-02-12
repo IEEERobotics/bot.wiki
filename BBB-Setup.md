@@ -11,7 +11,7 @@ Resolving rcn-ee.net (rcn-ee.net)... 69.163.128.251
 Connecting to rcn-ee.net (rcn-ee.net)|69.163.128.251|:80... connected.
 HTTP request sent, awaiting response... 200 OK
 Length: 172707532 (165M) [text/plain]
-Saving to: `BBB-eMMC-flasher-debian-7.3-2014-01-24-2gb.img.xz.1'
+Saving to: `BBB-eMMC-flasher-debian-7.3-2014-01-24-2gb.img.xz'
 
 100%[==============================================================================================>] 172,707,532 5.85M/s   in 64s     
 
