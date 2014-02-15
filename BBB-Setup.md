@@ -59,7 +59,7 @@ daniel@daniel-u ~$ sudo dd bs=1M if=BBB-eMMC-flasher-debian-7.3-2014-01-24-2gb.i
 
 6) Wait 10 minutes or so until the image is copied onto the SD card.
 
-7) Once you have the image on the SD card, remove the MicroSD card from it's SD adapter and plug it into the BBB.
+7) Once you have the image on the SD card, remove the MicroSD card from its SD adapter and plug it into the BBB.
 
 ![MicroSD card in BBB](https://lh6.googleusercontent.com/-J212dwKDhks/UvrQoVf14AI/AAAAAAAAUyI/53FtNHXvr9s/w826-h620-no/IMG_20140211_203829.jpg)
 
@@ -67,7 +67,7 @@ Now plug the BBB into your laptop using a MiniUSB cable, which will power the BB
 
 ![BBB connected via MiniUSB](https://lh4.googleusercontent.com/-_6gVtNVRqkY/UvrQ38Rz9iI/AAAAAAAAUyU/oeEey-Udv3w/w826-h620-no/IMG_20140211_203915.jpg)
 
-8) Wait 10 minutes or so until all 4 LEDs turn on and stay on. The Debian image has now been flashed to the bone.
+8) Wait 10 minutes or so until all 4 LEDs turn on and stay solid-on. The Debian image has now been flashed to the bone.
 
 ![BBB flashed with 4 solid lights](https://lh5.googleusercontent.com/-qsZHJr94Bw8/UvrTNdamGxI/AAAAAAAAUyw/TmMS_wJxq7Y/w826-h620-no/IMG_20140211_204933.jpg)
 
@@ -87,7 +87,7 @@ eth5      Link encap:Ethernet  HWaddr 90:59:af:56:d2:b3
 <...snip'd other interfaces...>
 ```
 
-Once this interface shows up, you can SSH into the bone and actually see the rsync process running (which is what's copying the SD image onto the Bone's storage). The root user's default password is `root`.
+Once this interface shows up, you can SSH into the bone and actually see the rsync process running (which is what's copying the SD image onto the bone's storage). The root user's default password is `root`.
 
 ```
 daniel@daniel-u ~$ ssh root@192.168.7.2
@@ -213,7 +213,7 @@ At this point, you need to get network access.
 
 ### Using IP forwarding
 
-You'll need to adjust these steps for the names of the network interfaces on your laptop. The two interfaces you care about are the one that's giving you Internet access and the USB one that's connected to the BBB. In my case, `wlan0` is connected to the Internet and `eth5` is the USB interface that's connected to the BBB.
+You'll need to adjust these steps for the names of the network interfaces on your laptop. The two interfaces you care about are the one that's giving you Internet access and the USB one that's connected to the BBB. In my case, `wlan0` is connected to the Internet and `eth5` is the USB interface that's connected to the BBB. You can tell by the IP addresses of the interfaces - the BBB always uses the network 192.168.7.0/24 (eth5), and NCSU's wireless currently uses a subset of 10.0.0.0/8 (wlan0).
 
 ```
 daniel@daniel-u ~$ ifconfig
