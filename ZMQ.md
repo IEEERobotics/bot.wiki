@@ -1,4 +1,4 @@
-Update: Until [this issue](https://github.com/NCSUhardware/bot/issues/88) is resolved, there's no need to use the ZMQ versions described in this guide.
+_**Update: Until [this issue](https://github.com/NCSUhardware/bot/issues/88) is resolved, there's no need to use the ZMQ versions described in this guide.**_
 
 ZMQ is an awesome messaging library that we use for communication between clients and servers.
 
