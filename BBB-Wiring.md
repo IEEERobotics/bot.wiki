@@ -1,11 +1,23 @@
 ## Pin Assignments
 
-Connected Device | Physical Location | Mode # | Mode
------------------|-------------------|--------|-----
-IR Select Line 0 | P9_12 | 7 | GPIO_44
-IR Select Line 1 | P9_14 | 7 | GPIO_26
-IR Select Line 2 | P9_16 | 7 | GPIO_46
-IR Select Line 3 | P9_18 | 7 | GPIO_65
+Connected Device | Physical Location | Mux Mode | Kernel# | µController#  | Notes
+-----------------|-------------------|------------|----------|----------------|------
+IR Select Line 0 | P9_12 | 7 | GPIO_44 | | Either the lowest or highest order bit
+IR Select Line 1 | P9_14 | 7 | GPIO_26 | |
+IR Select Line 2 | P9_16 | 7 | GPIO_46 | |
+IR Select Line 3 | P9_18 | 7 | GPIO_65 | | Either the lowest or highest order bit
+IR Read Front | P8_04 | 7 | GPIO_39 | |
+IR Read Back | P8_06 | 7 | GPIO_35 | |
+IR Read Left | P8_08 | 7 | GPIO_67 | |
+IR Read Right | P8_10 | 7 | GPIO_68 | |
+Gun Motor Left | P8_37 | 7 | GPIO_78 | |
+Gun Motor Right | P8_39 | 7 | GPIO_76 | |
+Gun Laser | P8_35 | 7 | GPIO_8 | |
+Gun Trigger Advance | P8_43 | 7 | GPIO_72 | |
+Gun Trigger Retract | P8_41 | 7 | GPIO_74 | |
+Turret [Pitch] Servo | P9_28 | ? | PWM7 | ECAP2 |
+Turret [Yaw] Servo | P9_42 | ? | PWM2 | ECAP0 |
+
 
 ## Explanation
 
@@ -19,10 +31,17 @@ Physical address of the pin on the BBB. The physical address schema has two comp
 
 TODO: Pictures
 
-### Mode #
+### Mux Mode
 
 The mux modes determine what each physical pin is actually configured to do. So, for example, most pins that are put into mode 7 act as GPIOs. Putting the same pin into mode 6 may reconfigure it to act as a PWM pin, for example.
 
-### Mode
+### Kernel Number
 
-TODO: What is this?
+TODO
+
+### Microcontroller Number
+
+TODO
+
+[Pitch]: http://www-rohan.sdsu.edu/~stewart/cs583/LearningXNA3_figs/Fig11-5_YawPitchRoll_usingCameraUpDir.png
+[Yaw]: http://www-rohan.sdsu.edu/~stewart/cs583/LearningXNA3_figs/Fig11-5_YawPitchRoll_usingCameraUpDir.png
