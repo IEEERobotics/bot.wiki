@@ -17,7 +17,13 @@ Gun Trigger Advance | P8_43 | 7 | GPIO_72 | |
 Gun Trigger Retract | P8_41 | 7 | GPIO_74 | |
 Turret [Pitch] Servo | P9_28 | ? | PWM7 | ECAP2 |
 Turret [Yaw] Servo | P9_42 | ? | PWM2 | ECAP0 |
-
+Ultrasonic Front Trigger (PRU) | P9_25 | ? | GPIO_117 | |
+Ultrasonic Front Echo (PRU) | P9_27 | ? | GPIO_115 | |
+Ultrasonic Back Trigger (PRU) | P8_11 | ? | GPIO_45 | |
+Ultrasonic Back Echo (PRU) | P8_15 | ? | GPIO_47 | |
+Ultrasonic Left Trigger (PRU) | P9_30 | ? | GPIO_112 | |
+Ultrasonic Left Echo (PRU) | P9_24 | ? | GPIO_15 | |
+Ultrasonic Right Trigger (PRU) | P9_30 | ? | GPIO_112 | |
 
 ## Explanation
 
