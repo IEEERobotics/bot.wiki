@@ -9,6 +9,7 @@ Keep in mind that the code itself is quite well documented. Every module, class 
 ## Quick Index
 * [Using the Bot](wiki/Using-the-Bot)
 * [BBB Setup](wiki/BBB-Setup)
+* [BBB Wiring](wiki/BBB-Wiring)
 * [ZMQ Version Guide](wiki/ZMQ-Version-Guide)
 * [Strategies](wiki/Strategies)
 * [PRU Information](PRU-Information)
