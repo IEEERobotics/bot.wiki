@@ -36,7 +36,8 @@ Description of the robot system connected to this pin.
 
 Physical address of the pin on the BBB. The physical address schema has two components. The first, given by P8/P9, tells which of the two large banks on the bone the pin is located on. The second tells where on the bank the pin is located. One side of each bank is even and the other side is odd. The small numbers start in the end of the bone closest to the 5V barrel jack.
 
-TODO: Pictures
+This shows P8, at the high-numbered end.
+![P8 bank on high end](https://lh6.googleusercontent.com/-ACPY8qqFWg8/Uv_KOYu88FI/AAAAAAAAU0w/JaCXiWZfFuo/w1185-h889-no/IMG_20140215_150911.jpg)
 
 ### Mux Mode
 
