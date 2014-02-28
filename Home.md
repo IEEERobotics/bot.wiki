@@ -10,6 +10,7 @@ Keep in mind that the code itself is quite well documented. Every module, class 
 * [Using the Bot](wiki/Using-the-Bot)
 * [BBB Setup](wiki/BBB-Setup)
 * [BBB Wiring](wiki/BBB-Wiring)
+* [Charging Batteries](wiki/Charging-Batteries)
 * [ZMQ Version Guide](wiki/ZMQ-Version-Guide)
 * [Strategies](wiki/Strategies)
 * [PRU Information](PRU-Information)
