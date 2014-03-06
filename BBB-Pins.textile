@@ -26,7 +26,7 @@ Ultrasonic Left Echo (PRU) | P9_24 | ? | GPIO_15 | | TODO Confirm Mux
 Ultrasonic Right Trigger (PRU) | P9_29 | 5 | GPIO_111 | | TODO Confirm Mux
 Ultrasonic Right Echo (PRU) | P9_31 | 6 | GPIO_110 | |TODO Confirm Mux
 
-## Explanation
+## Pin Assignments Explanation
 
 ### Connected Device
 
@@ -45,7 +45,7 @@ The mux modes determine what each physical pin is actually configured to do. So,
 
 ### Kernel Number
 
-TODO
+These are the pin numbers as they are presented by the kernel to user space programs (like our code, [more info](https://www.kernel.org/pub/linux/kernel/people/mochel/doc/papers/ols-2005/mochel.pdf)). __If you're writing code to interface with the hardware, this is likely the number you're looking for__. You can interact with GPIO pins by writing values to the files in `/sys/class/gpio`. Same for PWM pins, using the files in `/sys/class/pwm`.
 
 ### Microcontroller Number
 
