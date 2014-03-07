@@ -10,7 +10,7 @@ We currently use a number of repos to version control our code. Each repo contai
 
 ### NCSUhardware/bot-control-android
 
-This repo is our [Android interface](https://github.com/NCSUhardware/bot-control-android). This code is in Java, as is typical for Android apps.
+This repo is our [Android interface](https://github.com/NCSUhardware/bot-control-android). Its code is in Java, as is typical for Android apps.
 
 ### Exadler/DMCC_Library
 
@@ -86,7 +86,7 @@ git submodule update
 
 ### Clone NCSUhardware/DMCC_Library
 
-To clone the DMCC library, navigate to the directory above the main codebase clone it in the normal way:
+To clone the DMCC library, navigate to the directory above the main codebase and clone it in the normal way:
 
 ```
 [~bot]$ cd ..
@@ -104,7 +104,7 @@ Checking connectivity... done.
 
 ### Clone jschornick/i2c_device
 
-From the repo above the main codebase (same one that contains `DMCC_Library` and `bot` dirs):
+From the dir above the main codebase (same one that contains `DMCC_Library` and `bot` dirs):
 
 ```
 [~/robot/current]$ git clone git@github.com:jschornick/i2c_device.git
@@ -154,12 +154,12 @@ You can now source the `./venv/bin/activate` script to load the virtual environm
 
 Notice that it modified my $PROMPT environment variable to add the name of the virtualenv that's active.
 
-Prompt without virtualenv
+Prompt without virtualenv:
 ```
 [~]$ echo $PROMPT
 %{$fg[cyan]%}[%~% ]%(?.%{$fg[green]%}.%{$fg[red]%})%B$%b 
 ```
-Prompt with virtualenv
+Prompt with virtualenv:
 ```
 (venv)[~/robot/current]$ echo $PROMPT
 (venv)%{$fg[cyan]%}[%~% ]%(?.%{$fg[green]%}.%{$fg[red]%})%B$%b 
@@ -167,13 +167,12 @@ Prompt with virtualenv
 
 More importantly, notice that the path to the virtualenv is now the first entry in my $PATH (so it will be searched first when looking for things like the Python binary).
 
-
-Path without virtualenv
+Path without virtualenv:
 ```
 [~]$ echo $PATH
 /home/daniel/bin:/usr/local/bin:/usr/lib64/qt-3.3/bin:/usr/local/bin:/usr/bin:/bin:/home/daniel/bin:/usr/local/sbin:/usr/sbin
 ```
-Path with virtualenv
+Path with virtualenv:
 ```
 (venv)[~/robot/current]$ echo $PATH
 /home/daniel/robot/current/venv/bin:/home/daniel/bin:/usr/local/bin:/usr/lib64/qt-3.3/bin:/usr/local/bin:/usr/bin:/bin:/home/daniel/bin:/usr/local/sbin:/usr/sbin
@@ -181,9 +180,9 @@ Path with virtualenv
 
 ### Install Libraries
 
-You can now install jschornick/i2c_device and  to the virtualenv. Be sure that your virtualenv is active, as described above.
+You can now install jschornick/i2c_device and NCSUhardware/DMCC_Library to the virtualenv. Be sure that your virtualenv is active, as described above.
 
-Install jschornick/i2c_device
+Install jschornick/i2c_device:
 ```
 (venv)[~/robot/current]$ ls
 bot  DMCC_Library  i2c_device  venv
@@ -193,7 +192,7 @@ running install
 <snip>
 ```
 
-Install NCSUhardware/DMCC_Library
+Install NCSUhardware/DMCC_Library:
 ```
 (venv)[~/robot/current]$ ls
 bot  DMCC_Library  i2c_device  venv
