@@ -83,3 +83,50 @@ git pull # Always a good idea
 git submodule init
 git submodule update
 ```
+
+### Clone NCSUhardware/DMCC_Library
+
+To clone the DMCC library, navigate to the directory above the main codebase clone it in the normal way:
+
+```
+[~bot]$ cd ..                                                                                         [master] 2:30:16
+[~/robot/current]$ ls
+bot
+[~/robot/current]$ git clone git@github.com:NCSUhardware/DMCC_Library.git 
+Cloning into 'DMCC_Library'...
+Warning: Permanently added the RSA host key for IP address '192.30.252.128' to the list of known hosts.
+remote: Reusing existing pack: 165, done.
+remote: Total 165 (delta 0), reused 0 (delta 0)
+Receiving objects: 100% (165/165), 54.42 KiB | 0 bytes/s, done.
+Resolving deltas: 100% (75/75), done.
+Checking connectivity... done.
+```
+
+### Clone jschornick/i2c_device
+
+From the repo above the main codebase (same one that contains `DMCC_Library` and `bot` dirs):
+
+```
+[~/robot/current]$ git clone git@github.com:jschornick/i2c_device.git
+Cloning into 'i2c_device'...
+Host key fingerprint is 16:27:ac:a5:76:28:2d:36:63:1b:56:4d:eb:df:a6:48
++--[ RSA 2048]----+
+|        .        |
+|       + .       |
+|      . B .      |
+|     o * +       |
+|    X * S        |
+|   + O o . .     |
+|    .   E . o    |
+|       . . o     |
+|        . .      |
++-----------------+
+
+remote: Reusing existing pack: 142, done.
+remote: Counting objects: 3, done.
+remote: Compressing objects: 100% (3/3), done.
+remote: Total 145 (delta 0), reused 0 (delta 0)
+Receiving objects: 100% (145/145), 30.70 KiB | 0 bytes/s, done.
+Resolving deltas: 100% (69/69), done.
+Checking connectivity... done.
+```
