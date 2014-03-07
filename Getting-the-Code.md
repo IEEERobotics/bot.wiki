@@ -181,4 +181,24 @@ Path with virtualenv
 
 ### Install Libraries
 
-TODO
+You can now install jschornick/i2c_device and  to the virtualenv. Be sure that your virtualenv is active, as described above.
+
+Install jschornick/i2c_device
+```
+(venv)[~/robot/current]$ ls
+bot  DMCC_Library  i2c_device  venv
+(venv)[~/robot/current]$ cd i2c_device
+(venv)[~/robot/current/i2c_device]$ python setup.py install
+running install
+<snip>
+```
+
+Install NCSUhardware/DMCC_Library
+```
+(venv)[~/robot/current]$ ls                                                                                   13:19:07
+bot  DMCC_Library  i2c_device  venv
+(venv)[~/robot/current]$ cd DMCC_Library                                                                      13:19:07
+(venv)[~/robot/current/DMCC_Library]$ python setup.py install                                        [master] 13:19:19
+running install
+<snip>
+```
