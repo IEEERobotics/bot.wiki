@@ -96,7 +96,7 @@ The bot's USB port runs to a USB hub, which drives two wireless network interfac
 
 One WNIC is set to automatically connect to the `ncsu` network at boot. The other is set to broadcast a wireless access point, just like your home router. You can connect to that access point just like you would connect to any other wireless network. It's called `ieeebot` and is open (no wireless security). The two interfaces are bridged, which implies that while connected to the bot's `ieeebot` network, you'll still have a connection to the Internet through the `ncsu` network. See the wiki page dedicated to this subject for more details (TODO: Make this page).
 
-TODO: What IP does the bone listen on? Describe that here.
+The bone listens for SSH connections on the IP address `10.2.1.1` by default. After you're connected to the `ieeebot` wireless network, you can SSH into the bone with `ssh root@10.2.1.1`. The password is `root`.
 
 You're now connected to the bot via it's wireless network. Congrats!
 
