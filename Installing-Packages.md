@@ -92,3 +92,7 @@ Install NumPy with:
 ```
 sudo apt-get install python-numpy
 ```
+
+# Suggested Packages
+
+TODO
