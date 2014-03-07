@@ -4,6 +4,10 @@ _Note that this wiki currently only supports Linux dev environments. It will eve
 
 I'm going to assume you're on a system that uses APT as its package manager (like Debian and derivatives like Ubuntu). The bot runs on a [version of Debian](http://rcn-ee.net/deb/flasher/wheezy/) modified to better support the BeagleBone Black, which is what drives this convention.
 
+# Required Packages
+
+These packages are required for the codebase to function.
+
 ## Git
 
 Install Git with:
@@ -35,3 +39,56 @@ git config --global user.email "youremail@blah.com"
 ```
 
 For more info about customizing git, see [this](http://git-scm.com/book/en/Customizing-Git) very helpful resource.
+
+## Python
+
+We're currently using Python 2.7.X for this project. We'll likely want to convert to Python 3.X fairly soon, but this isn't on our shortterm roadmap.
+
+You almost certainly already have Python installed. Check your version:
+
+```
+[~]$ python --version
+Python 2.7.5
+```
+
+## YAML
+
+YAML ("YAML Ain't Markup Language", recursive lol), is a very readable data serialization format. We use it for various configuration files (for example, `config.yaml`).
+
+To parse YAML files from Python, you'll need to install `python-yaml`:
+
+```
+sudo apt-get install python-yaml
+```
+
+## SimpleJSON
+
+The SimpleJSON decoder is required for throwing some errors related to JSON parsing of messages passed by ZMQ over the wire.
+
+Install SimpleJSON with:
+
+```
+sudo apt-get install python-simplejson
+```
+
+## ZeroMQ
+
+ZMQ is an __awesome__ messaging library that you'll come to love if you've worked with sockets much previously. It basically makes messaging _just work_ as you'd expect. We currently use it to pass messages between the CtrlClient and CtrlServer, as well as between SubClient and PubServer.
+
+Install ZMQ with:
+
+```
+sudo apt-get install libzmq-dev python-zmq
+```
+
+For reasons I'm not going to detail here, we may eventually want to upgrade to very new versions of ZMQ (basically, very cool PUB/SUB features). See [this wiki](https://github.com/NCSUhardware/bot/wiki/ZMQ-Version-Guide) for details.
+
+## NumPy
+
+NumPy is a large collection of very efficient math-related libraries for Python.
+
+Install NumPy with:
+
+```
+sudo apt-get install python-numpy
+```
