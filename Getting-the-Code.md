@@ -38,21 +38,7 @@ Enter passphrase (empty for no passphrase):
 Enter same passphrase again: 
 Your identification has been saved in /home/daniel/.ssh/id_rsa.
 Your public key has been saved in /home/daniel/.ssh/id_rsa.pub.
-The key fingerprint is:
-fe:a3:73:af:d8:62:82:a9:63:39:7a:39:41:44:95:fa daniel@localhost.localdomain
-The key's randomart image is:
-+--[ RSA 2048]----+
-| .....           |
-|  . .            |
-| . .             |
-|  o              |
-| . .    S        |
-|  . E  .         |
-|   + o  .        |
-|  O o . ++o      |
-|.+.=   oo=++.    |
-+-----------------+
-[~/robot/current]$
+<snip>
 ```
 
 You now have a public key pair, composed of a public and private RSA key, in `~/.ssh`.
