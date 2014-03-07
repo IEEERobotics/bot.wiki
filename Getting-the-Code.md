@@ -130,3 +130,7 @@ Receiving objects: 100% (145/145), 30.70 KiB | 0 bytes/s, done.
 Resolving deltas: 100% (69/69), done.
 Checking connectivity... done.
 ```
+
+## Setup a Virtual Environment
+
+TODO
