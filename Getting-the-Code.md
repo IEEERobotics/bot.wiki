@@ -20,6 +20,10 @@ This is the repo for [DMCC code](https://github.com/Exadler/DMCC_Library). We're
 
 The main [pybbb](https://github.com/jschornick/pybbb) project provides easy to understand, pure Python support for interacting with the BeagleBone Black's hardware, such as its GPIO and PWM pins. We're currently working from an unmerged [fork](https://github.com/NCSUhardware/pybbb), which we intend to merge back into Jeff's codebase after SoutheastCon.
 
+### jschornick/i2c_device
+
+[This project](https://github.com/jschornick/i2c_device) provides a very cool way of building a generic I2C device that can support diverse hardware, given a YAML description of the hardware's I2C configuration.
+
 ## Cloning Repositories
 
 _If you're not familiar with Git, I suggest taking a detour and learning the basics. See our [Git wiki](https://github.com/NCSUhardware/bot/wiki/Git) for resources._
