@@ -89,7 +89,7 @@ git submodule update
 To clone the DMCC library, navigate to the directory above the main codebase clone it in the normal way:
 
 ```
-[~bot]$ cd ..                                                                                         [master] 2:30:16
+[~bot]$ cd ..
 [~/robot/current]$ ls
 bot
 [~/robot/current]$ git clone git@github.com:NCSUhardware/DMCC_Library.git 
@@ -195,10 +195,30 @@ running install
 
 Install NCSUhardware/DMCC_Library
 ```
-(venv)[~/robot/current]$ ls                                                                                   13:19:07
+(venv)[~/robot/current]$ ls
 bot  DMCC_Library  i2c_device  venv
-(venv)[~/robot/current]$ cd DMCC_Library                                                                      13:19:07
-(venv)[~/robot/current/DMCC_Library]$ python setup.py install                                        [master] 13:19:19
+(venv)[~/robot/current]$ cd DMCC_Library
+(venv)[~/robot/current/DMCC_Library]$ python setup.py install
 running install
 <snip>
+```
+
+## Testing Your Setup
+
+If you've completed all of the above steps, and installed the required third party packages, you should be ready to contribute to the codebase. Congrats!
+
+```
+(venv)[~bot]$ ./start.py -Tsc
+Using simulated hardware
+Starting server
+ctrl_server.py | __init__ | 84 | INFO | CtrlServer running in test mode
+<snip>
+ctrl_server.py | __init__ | 109 | INFO | Control server initialized
+ctrl_server.py | listen | 137 | INFO | Control server: tcp://*:60000
+Starting CLI
+CtrlClient connected to CtrlServer at tcp://127.0.0.1:60000
+SubClient subscribed to PubServer at tcp://127.0.0.1:60001
+bot$ ping
+CtrlServer response time: 1.29008293152ms
+bot$ 
 ```
