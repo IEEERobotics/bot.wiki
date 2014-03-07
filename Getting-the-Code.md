@@ -131,6 +131,54 @@ Resolving deltas: 100% (69/69), done.
 Checking connectivity... done.
 ```
 
-## Setup a Virtual Environment
+## Installing Libraries to a Virtual Environment
+
+For easier development, we suggest installing jschornick/i2c_device and NCSUhardware/DMCC_Library to a virtual environment. This is basically just a directory that contains a copy of the Python binary and a bunch of other Python-relevant files. When you source the virtualenv, that new Python binary is added to the front of your path, and future searches for code are relative to the location of that binary. If you don't have virtualenv installed, you'll need to go ahead and do that.
+
+### Setup a Virtual Environment
+
+```
+[~/robot/current]$ virtualenv --clear --system-site-packages venv
+Not deleting venv/bin
+New python executable in venv/bin/python
+Installing Setuptools..............................................................................................................................................................................................................................done.
+Installing Pip.....................................................................................................................................................................................................................................................................................................................................done.
+```
+
+You can now source the `./venv/bin/activate` script to load the virtual environment.
+
+```
+[~/robot/current]$ source venv/bin/activate
+(venv)[~/robot/current]$
+```
+
+Notice that it modified my $PROMPT environment variable to add the name of the virtualenv that's active.
+
+Prompt without virtualenv
+```
+[~]$ echo $PROMPT
+%{$fg[cyan]%}[%~% ]%(?.%{$fg[green]%}.%{$fg[red]%})%B$%b 
+```
+Prompt with virtualenv
+```
+(venv)[~/robot/current]$ echo $PROMPT
+(venv)%{$fg[cyan]%}[%~% ]%(?.%{$fg[green]%}.%{$fg[red]%})%B$%b 
+```
+
+More importantly, notice that the path to the virtualenv is now the first entry in my $PATH (so it will be searched first when looking for things like the Python binary).
+
+
+Path without virtualenv
+```
+[~]$ echo $PATH
+/home/daniel/bin:/usr/local/bin:/usr/lib64/qt-3.3/bin:/usr/local/bin:/usr/bin:/bin:/home/daniel/bin:/usr/local/sbin:/usr/sbin
+```
+Path with virtualenv
+```
+(venv)[~/robot/current]$ echo $PATH
+/home/daniel/robot/current/venv/bin:/home/daniel/bin:/usr/local/bin:/usr/lib64/qt-3.3/bin:/usr/local/bin:/usr/bin:/bin:/home/daniel/bin:/usr/local/sbin:/usr/sbin
+```
+
+### Install Libraries
 
 TODO
