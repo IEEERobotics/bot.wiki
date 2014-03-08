@@ -2,21 +2,21 @@
 
 Connected Device | Physical Location | Mux Mode | Kernel# | µController#  | Notes
 -----------------|-------------------|------------|----------|----------------|------
-IR Select Line 0 | P9_12 | 7 | GPIO_44 | | Either the lowest or highest order bit
-IR Select Line 1 | P9_14 | 7 | GPIO_26 | |
-IR Select Line 2 | P9_16 | 7 | GPIO_46 | |
-IR Select Line 3 | P9_18 | 7 | GPIO_65 | | Either the lowest or highest order bit
-IR Read Front | P8_04 | 7 | GPIO_39 | |
-IR Read Back | P8_06 | 7 | GPIO_35 | |
-IR Read Left | P8_08 | 7 | GPIO_67 | |
-IR Read Right | P8_10 | 7 | GPIO_68 | |
-Gun Motor Left | P8_37 | 7 | GPIO_78 | |
-Gun Motor Right | P8_39 | 7 | GPIO_76 | |
-Gun Laser | P8_35 | 7 | GPIO_8 | |
-Gun Trigger Advance | P8_43 | 7 | GPIO_72 | |
-Gun Trigger Retract | P8_41 | 7 | GPIO_74 | |
-Turret [Pitch] Servo | P9_16 | ? | PWM4 | EHR1B |
-Turret [Yaw] Servo | P9_42 | ? | PWM2 | ECAP0 |
+IR Select Line 0 | P9_12 | 7 | gpio44 | | Either the lowest or highest order bit
+IR Select Line 1 | P9_14 | 7 | gpio26 | |
+IR Select Line 2 | P9_16 | 7 | gpio46 | |
+IR Select Line 3 | P9_18 | 7 | gpio65 | | Either the lowest or highest order bit
+IR Read Front | P8_04 | 7 | gpio39 | |
+IR Read Back | P8_06 | 7 | gpio35 | |
+IR Read Left | P8_08 | 7 | gpio67 | |
+IR Read Right | P8_10 | 7 | gpio68 | |
+Gun Motor Left | P8_37 | 7 | gpio78 | |
+Gun Motor Right | P8_39 | 7 | gpio76 | |
+Gun Laser | P8_35 | 7 | gpio8 | |
+Gun Trigger Advance | P8_43 | 7 | gpio72 | |
+Gun Trigger Retract | P8_41 | 7 | gpio74 | |
+Turret [Pitch] Servo | P9_16 | ? | pwm4 | EHR1B |
+Turret [Yaw] Servo | P9_42 | ? | pwm2 | ECAP0 |
 Ultrasonic Front Trigger (PRU) | P9_25 | 7 | gpio117 | GPIO3_21 | 
 Ultrasonic Front Echo (PRU) | P9_23 | 7 | gpio49 | GPIO1_17 | 
 Ultrasonic Back Trigger (PRU) | P8_11 | 7 | gpio45 | GPIO1_13 | 
