@@ -17,14 +17,14 @@ Gun Trigger Advance | P8_43 | 7 | GPIO_72 | |
 Gun Trigger Retract | P8_41 | 7 | GPIO_74 | |
 Turret [Pitch] Servo | P9_16 | ? | PWM4 | EHR1B |
 Turret [Yaw] Servo | P9_42 | ? | PWM2 | ECAP0 |
-Ultrasonic Front Trigger (PRU) | P9_25 | 7 | GPIO_117 | | 
-Ultrasonic Front Echo (PRU) | P9_23 | 7 | GPIO_115 | | 
-Ultrasonic Back Trigger (PRU) | P8_11 | 7 | GPIO_45 | | 
-Ultrasonic Back Echo (PRU) | P8_15 | 7 | GPIO_47 | | 
-Ultrasonic Left Trigger (PRU) | P9_30 | 7 | GPIO_112 | | 
-Ultrasonic Left Echo (PRU) | P9_24 | 7 | GPIO_15 | | 
-Ultrasonic Right Trigger (PRU) | P9_29 | 7 | GPIO_111 | | 
-Ultrasonic Right Echo (PRU) | P9_31 | 7 | GPIO_110 | |
+Ultrasonic Front Trigger (PRU) | P9_25 | 7 | gpio117 | GPIO3_21 | 
+Ultrasonic Front Echo (PRU) | P9_23 | 7 | gpio49 | GPIO1_17 | 
+Ultrasonic Back Trigger (PRU) | P8_11 | 7 | gpio45 | GPIO1_13 | 
+Ultrasonic Back Echo (PRU) | P8_15 | 7 | gpio47 | GPIO1_15 | 
+Ultrasonic Left Trigger (PRU) | P9_30 | 7 | gpio112 | GPIO3_16 | 
+Ultrasonic Left Echo (PRU) | P9_24 | 7 | gpio15 | GPIO0_15 | 
+Ultrasonic Right Trigger (PRU) | P9_29 | 7 | gpio111 | GPIO3_15 | 
+Ultrasonic Right Echo (PRU) | P9_31 | 7 | gpio110 | GPIO3_14 |
 
 ## Pin Assignments Explanation
 
