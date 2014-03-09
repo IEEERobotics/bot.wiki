@@ -93,6 +93,16 @@ Install NumPy with:
 sudo apt-get install python-numpy
 ```
 
+## SMBus
+
+SMBus is required for communication with the ADCs consumed by the analog IR arrays. It's also required for other repos, like PyDMCC.
+
+Install it with:
+
+```
+sudo apt-get install python-smbus
+```
+
 # Suggested Packages
 
 TODO
