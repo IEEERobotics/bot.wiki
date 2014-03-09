@@ -22,7 +22,7 @@ Ultrasonic Front Echo (PRU) | P9_23 | 7 | gpio49 | GPIO1_17 |
 Ultrasonic Back Trigger (PRU) | P8_11 | 7 | gpio45 | GPIO1_13 | 
 Ultrasonic Back Echo (PRU) | P8_15 | 7 | gpio47 | GPIO1_15 | 
 Ultrasonic Left Trigger (PRU) | P9_30 | 7 | gpio112 | GPIO3_16 | 
-Ultrasonic Left Echo (PRU) | P9_24 | 7 | gpio15 | GPIO0_15 | 
+Ultrasonic Left Echo (PRU) | P9_28 | 7 | gpio113 | GPIO3_17| 
 Ultrasonic Right Trigger (PRU) | P9_29 | 7 | gpio111 | GPIO3_15 | 
 Ultrasonic Right Echo (PRU) | P9_31 | 7 | gpio110 | GPIO3_14 |
 
