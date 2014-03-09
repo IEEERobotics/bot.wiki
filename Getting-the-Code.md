@@ -135,7 +135,7 @@ Checking connectivity... done.
 
 ## Installing Libraries to a Virtual Environment
 
-For easier development, we suggest installing jschornick/i2c_device and NCSUhardware/DMCC_Library to a virtual environment. This is basically just a directory that contains a copy of the Python binary and a bunch of other Python-relevant files. When you source the virtualenv, that new Python binary is added to the front of your path, and future searches for code are relative to the location of that binary. If you don't have virtualenv installed, you'll need to go ahead and do that.
+For easier development, we suggest installing jschornick/i2c_device and NCSUhardware/DMCC_Library to a virtual environment. This is basically just a directory that contains a copy of the Python binary and a bunch of other Python-relevant files. When you source the virtualenv, that new Python binary is added to the front of your path, and future searches for code are relative to the location of that binary. If you don't have virtualenv installed, you'll need to [go ahead and do that](https://github.com/NCSUhardware/bot/wiki/Installing-Packages#wiki-virtualenv).
 
 ### Setup a Virtual Environment
 
