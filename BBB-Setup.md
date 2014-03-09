@@ -295,8 +295,22 @@ rtt min/avg/max/mdev = 23.670/24.066/24.462/0.396 ms
 
 ### Using a WNIC
 
-TODO
+TODO. Also, do we really care about this? USB seems to work fine.
 
 ## Getting necessary packages and code
 
-TODO: The documentation here was deprecated, so I removed it, as it's better to have no docs than wrong docs. I'll try to come back and add more info after SECon.
+Jeff scripted this _amazingly_ well, so it's now remarkably easy.
+
+To get the necessary files, pull the NCSUhardware/bot repo to your local system. See this the [Getting the Code](https://github.com/NCSUhardware/bot/wiki/Getting-the-Code) wiki details.
+
+Navigate to `bot/setup/`. There's a script there called `setup_bone.sh`, which basically sets up everything on a bone. The bone should have network access, as described in the previous section.
+
+If the bone is connected to your laptop via USB, as is likely the case if you followed the above guide, you can run `./setup_bone.sh -u`. To install additional packages, add the `-a` flag. If this bone is going to actually run the bot, add the `-b` flag.
+
+```
+[~bot/setup]$ ./setup_bone.sh -h
+Help
+  -a  Install additional packages: vim-nox ipython tmux screen nmap tree build-essential python-dev i2c-tools wireless-tools grc
+  -u  Initiate install over USB
+  -b  Perform bot-specific setup (networking, etc)
+```
