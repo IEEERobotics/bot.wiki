@@ -1,5 +1,7 @@
 This wiki will describe the repos our code lives in and how to clone them into a coherent codebase, suitable for development.
 
+If you don't have the required packages installed, I suggest going ahead and doing that first. Here's a [wiki](https://github.com/NCSUhardware/bot/wiki/Installing-Packages) that describes how to do so.
+
 ## Repositories
 
 We currently use a number of repos to version control our code. Each repo contains a more or less distinct project. Our main codebase is a repo called [bot](https://github.com/NCSUhardware/bot), or [NCSUhardware/bot](https://github.com/NCSUhardware/bot). Our other repos are dependencies of bot, which have been broken out to allow reuse by other projects and a cleaner architecture.
