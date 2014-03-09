@@ -265,7 +265,7 @@ root@daniel-u ~$ iptables -A FORWARD -i wlan0 -o eth5 -m state --state RELATED,E
 root@daniel-u ~$ iptables -A FORWARD -i eth5 -o wlan0 -j ACCEPT
 ```
 
-Now on the bone, issue the following commands. I'm not sure if they are all needed, but additional ones shouldn't break anything.
+Now on the bone, issue the following commands.
 
 ```
 root@arm:~# route add default gw 192.168.7.1
