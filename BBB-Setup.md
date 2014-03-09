@@ -214,7 +214,7 @@ At this point, you need to get network access.
 
 ### Using IP forwarding
 
-You'll need to adjust these steps for the names of the network interfaces on your laptop. The two interfaces you care about are the one that's giving you Internet access and the USB one that's connected to the BBB. In my case, `wlan0` is connected to the Internet and `eth5` is the USB interface that's connected to the BBB. You can tell by the IP addresses of the interfaces - the BBB always uses the network 192.168.7.0/24 (eth5), and NCSU's wireless currently uses a subset of 10.0.0.0/8 (wlan0).
+__You'll need to adjust these steps for the names of the network interfaces on your laptop.__ The two interfaces you care about are the one that's giving you Internet access and the USB one that's connected to the BBB. In my case, `wlan0` is connected to the Internet and `eth5` is the USB interface that's connected to the BBB. You can tell by the IP addresses of the interfaces - the BBB always uses the network 192.168.7.0/24 (eth5), and NCSU's wireless currently uses a subset of 10.0.0.0/8 (wlan0).
 
 ```
 daniel@daniel-u ~$ ifconfig
@@ -254,7 +254,7 @@ wlan0     Link encap:Ethernet  HWaddr 00:24:d7:a6:89:b4
           RX bytes:3500943560 (3.5 GB)  TX bytes:236877086 (236.8 MB)
 ```
 
-In the following commands, replace wlan0 with the interface on your system that's connected to the Internet and eth5 with the interface that's connected to the bone.
+In the following commands, replace wlan0 with the interface on your system that's connected to the Internet and eth5 with the interface that's connected to the bone. _Again, make sure you adjust the names of the following interfaces to match your system, as described above._
 
 ```
 daniel@daniel-u ~$ sudo -i # You need to be root for all of these commands
