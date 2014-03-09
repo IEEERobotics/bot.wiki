@@ -51,7 +51,7 @@ Note that you're looking for the _disk_, not the partition. So, in our case, the
 Note that `BBB-eMMC-flasher-debian-7.3-2014-01-24-2gb.img` is in my current working directory.
 
 ```
-daniel@daniel-u ~$ sudo dd bs=1M if=BBB-eMMC-flasher-debian-7.3-2014-01-24-2gb.img of=/dev/mmcbl 
+daniel@daniel-u ~$ sudo dd bs=1M if=BBB-eMMC-flasher-debian-7.3-2014-01-24-2gb.img of=/dev/mmcblk0
 1700+0 records in
 1700+0 records out
 1782579200 bytes (1.8 GB) copied, 248.878 s, 7.2 MB/s
