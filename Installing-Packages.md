@@ -103,6 +103,15 @@ Install it with:
 sudo apt-get install python-smbus
 ```
 
+## virtualenv
+
+Virtual Environment is used to install required libs to, like jschornick/i2c_device and NCSUhardware/DMCC_Library. See [this](https://github.com/NCSUhardware/bot/wiki/Getting-the-Code#wiki-installing-libraries-to-a-virtual-environment) wiki section for more details. 
+
+Install virtualenv with:
+```
+sudo apt-get install python-virtualenv
+```
+
 # Suggested Packages
 
 TODO
