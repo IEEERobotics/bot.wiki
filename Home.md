@@ -9,6 +9,7 @@ Keep in mind that the code itself is quite well documented. Every module, class 
 ## Quick Index
 * [Using the Bot](wiki/Using-the-Bot)
 * [Getting the Code](wiki/Getting-the-Code)
+* [Installing Packages](wiki/Installing-Packages)
 * [BBB Setup](wiki/BBB-Setup)
 * [BBB Wiring](wiki/BBB-Wiring)
 * [Charging Batteries](wiki/Charging-Batteries)
