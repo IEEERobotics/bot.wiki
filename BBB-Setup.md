@@ -122,7 +122,7 @@ S     0  3261  3260  0  80   0   748  1445 -      ?        00:00:00 rsync
 D     0  3262  3261  8  80   0   996  1609 -      ?        00:00:21 rsync
 ```
 
-Once the four lights stay solid-on, use your SSH connection to properly shutdown the bone (we don't know if this is necessary, but it seems like a reasonable idea).
+Once the four lights stay solid-on, use your SSH connection to properly shutdown the bone (we don't know if this is necessary, but it seems like a reasonable idea). _Note that on the bone that's currently attached to the bot, the second LED from the outside (or second from the reset button, if that makes more sense), is burned out._
 
 ```
 root@arm:~# shutdown -hP now
