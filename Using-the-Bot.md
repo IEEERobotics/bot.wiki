@@ -106,9 +106,12 @@ Once you've connected to the bot via one of the methods above, you have a shell 
 
 ### setup_all.sh
 
-We may eventually automate this, but as of 2.7.14 is's necessary to run a bash script called setup_all.sh to export the bone's various GPIOs, PWMs and ADCs. The script is at `bot/os/fs/bot/setup/setup_all.sh`. You can run the script with `./setup_all.sh`.
+To export the various pins used by the robot (PWMs, GPIOs), you'll need to run `/bot/setup/fs-common/root/startup/setup_all.sh`.
 
-TODO: Example of running setup_all.sh on the bone
+```
+root@bot:~/bot/setup/fs-common/root/startup# ./setup_all.sh 
+Module am33xx_pwm already loaded
+```
 
 From my limited testing so far, it doesn't seem to be necessary to re-run setup_all.sh unless you reboot.
 
