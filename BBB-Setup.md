@@ -254,7 +254,7 @@ wlan0     Link encap:Ethernet  HWaddr 00:24:d7:a6:89:b4
           RX bytes:3500943560 (3.5 GB)  TX bytes:236877086 (236.8 MB)
 ```
 
-__In the following commands, replace wlan0 with the interface on your system that's connected to the Internet and eth5 with the interface that's connected to the bone.__
+__In the following commands, replace wlan0 with the interface on your system that's connected to the Internet and eth5 with the interface that's connected to the bone.__ Note that in one install, these didn't work with a fairly standard Fedora 20 install, but did after booting back into Ubuntu 12.04. There's likely a little more work that needs to be done to these rules for them work in Fedora, but no one has looked into it.
 
 ```
 daniel@daniel-u ~$ sudo -i # You need to be root for all of these commands
