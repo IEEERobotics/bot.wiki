@@ -269,8 +269,7 @@ Now on the bone, issue the following commands. I'm not sure if they are all need
 
 ```
 root@arm:~# route add default gw 192.168.7.1
-root@arm:~# echo "nameserver 192.168.7.1" > /etc/resolv.conf
-root@arm:~# echo "nameserver 8.8.8.8" >> /etc/resolv.conf
+root@arm:~# echo "nameserver 8.8.8.8" > /etc/resolv.conf
 ```
 
 You should now be able to ping IP addresses as well as domain names that require resolving from the bone.
