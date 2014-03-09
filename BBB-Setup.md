@@ -195,7 +195,7 @@ ECDSA host key for 192.168.7.2 has changed and you have requested strict checkin
 Host key verification failed.
 ```
 
-Fix it with the following command, which may even be helpfully provided in in the warning message.
+Fix it with the following command, which may even be helpfully provided in the warning message.
 ```
 daniel@daniel-u ~$ ssh-keygen -f "/home/daniel/.ssh/known_hosts" -R 192.168.7.2
 /home/daniel/.ssh/known_hosts updated.
