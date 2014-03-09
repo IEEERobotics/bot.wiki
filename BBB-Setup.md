@@ -46,11 +46,12 @@ Disk identifier: 0x00000000
 
 Note that you're looking for the _disk_, not the partition. So, in our case, the disk is `/dev/mmcblk0` and the partition is `/dev/mmcblk0p1`. You can use the size given by fdisk to be sure that you're not choosing one of your drives (like the one that stores your OS!).
 
-5) Copy the image bitwise onto the SD card. Be careful with the output file name. _This can wipe out your hard drive._
+5) Copy the image bitwise onto the SD card. Be careful with the output file name. __This can wipe out your hard drive.__
 
 Note that `BBB-eMMC-flasher-debian-7.3-2014-01-24-2gb.img` is in my current working directory.
 
 ```
+# Don't fuck this up. It can wipe out your HDD.
 daniel@daniel-u ~$ sudo dd bs=1M if=BBB-eMMC-flasher-debian-7.3-2014-01-24-2gb.img of=/dev/mmcblk0
 1700+0 records in
 1700+0 records out
