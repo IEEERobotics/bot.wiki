@@ -68,7 +68,7 @@ Now plug the BBB into your laptop using a MiniUSB cable, which will power the BB
 
 ![BBB connected via MiniUSB](https://lh4.googleusercontent.com/-_6gVtNVRqkY/UvrQ38Rz9iI/AAAAAAAAUyU/oeEey-Udv3w/w826-h620-no/IMG_20140211_203915.jpg)
 
-8) Wait 10 minutes or so until all 4 LEDs turn on and stay solid-on. The Debian image has now been flashed to the bone.
+8) Wait 10 minutes or so until all 4 LEDs turn on and stay solid-on. The Debian image has now been flashed to the bone. _Note that on the bone that's currently attached to the bot, the second LED from the outside (or second from the reset button, if that makes more sense), is burned out._
 
 ![BBB flashed with 4 solid lights](https://lh5.googleusercontent.com/-qsZHJr94Bw8/UvrTNdamGxI/AAAAAAAAUyw/TmMS_wJxq7Y/w826-h620-no/IMG_20140211_204933.jpg)
 
@@ -122,7 +122,7 @@ S     0  3261  3260  0  80   0   748  1445 -      ?        00:00:00 rsync
 D     0  3262  3261  8  80   0   996  1609 -      ?        00:00:21 rsync
 ```
 
-Once the four lights stay solid-on, use your SSH connection to properly shutdown the bone (we don't know if this is necessary, but it seems like a reasonable idea). _Note that on the bone that's currently attached to the bot, the second LED from the outside (or second from the reset button, if that makes more sense), is burned out._
+Once the four lights stay solid-on, use your SSH connection to properly shutdown the bone (we don't know if this is necessary, but it seems like a reasonable idea).
 
 ```
 root@arm:~# shutdown -hP now
