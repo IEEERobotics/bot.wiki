@@ -117,7 +117,7 @@ From my limited testing so far, it doesn't seem to be necessary to re-run setup_
 
 ### start.py
 
-The start.py script in the root of the project repo is your entry point to everything in the codebase. All important actions, like starting a server, a client, an interface or running unit tests should be done from start.py. If at any time you need help with start.py, see it's built-in help by using `./start.py -h`:
+The start.py script in the root of the project repo (`/root/bot/`) is your entry point to everything in the codebase. All important actions, like starting a server, a client, an interface or running unit tests should be done from start.py. If at any time you need help with start.py, see it's built-in help by using `./start.py -h`:
 
 ```
 daniel@daniel-u bot$ ./start.py -h
