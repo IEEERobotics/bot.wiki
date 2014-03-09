@@ -202,7 +202,7 @@ daniel@daniel-u ~$ ssh-keygen -f "/home/daniel/.ssh/known_hosts" -R 192.168.7.2
 Original contents retained as /home/daniel/.ssh/known_hosts.old
 ```
 
-Now that you're SSH'd in, confirm your Linux kernel.
+Now that you're SSH'd in, confirm your Linux kernel. You'll see a newer version here, but the `boneXX` part should be similar.
 ```
 root@arm:~# uname -r
 3.8.13-bone37
