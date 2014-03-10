@@ -208,6 +208,8 @@ running install
 
 If you've completed all of the above steps, and installed the required third party packages, you should be ready to contribute to the codebase. Congrats!
 
+__Note that it's currently required to run the unittests with `./start.py -t` to create the simulated hardware files before issuing commands like the example below. See issue #112 for details.__
+
 ```
 (venv)[~bot]$ ./start.py -Tsc
 Using simulated hardware
