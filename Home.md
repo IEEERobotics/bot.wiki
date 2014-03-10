@@ -11,7 +11,7 @@ Keep in mind that the code itself is quite well documented. Every module, class 
 * [Dev Environment Setup](wiki/Dev-Environment-Setup)
 * [Installing Packages](wiki/Installing-Packages)
 * [BBB Setup](wiki/BBB-Setup)
-* [BBB Wiring](wiki/BBB-Wiring)
+* [BBB Wiring](wiki/BBB-Pins)
 * [Charging Batteries](wiki/Charging-Batteries)
 * [ZMQ Version Guide](wiki/ZMQ-Version-Guide)
 * [Strategies](wiki/Strategies)
