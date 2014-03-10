@@ -106,14 +106,14 @@ Once you've connected to the bot via one of the methods above, you have a shell 
 
 ### setup_all.sh
 
-To export the various pins used by the robot (PWMs, GPIOs), you'll need to run `/bot/setup/fs-common/root/startup/setup_all.sh`.
+To export the various pins used by the robot (PWMs, GPIOs), you'll need to run `setup_all.sh`, which is located in `/root/startup/`.
 
 ```
-root@bot:~/bot/setup/fs-common/root/startup# ./setup_all.sh 
+root@bot:~# ./startup/setup_all.sh 
 Module am33xx_pwm already loaded
 ```
 
-From my limited testing so far, it doesn't seem to be necessary to re-run setup_all.sh unless you reboot.
+It doesn't seem to be necessary to re-run setup_all.sh unless you reboot.
 
 ### start.py
 
