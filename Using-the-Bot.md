@@ -135,7 +135,7 @@ optional arguments:
   -c, --cli        CLI interface for controlling the bot
 ```
 
-### Staring a Control Server
+### Starting a Control Server
 
 If you want to do much of anything with the bot, you'll want to start by launching the Control Server.
 
