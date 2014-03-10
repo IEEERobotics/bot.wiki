@@ -88,7 +88,7 @@ eth5      Link encap:Ethernet  HWaddr 90:59:af:56:d2:b3
 <...snip'd other interfaces...>
 ```
 
-Once this interface shows up, you can SSH into the bone and actually see the rsync process running (which is what's copying the SD image onto the bone's storage). If you get a scary looking warning about a man in the middle attack, run `ssh-keygen -f "~/.ssh/known_hosts" -R 192.168.7.2` to clear it up. __The root user's default password is `root`.__
+Once this interface shows up, you can SSH into the bone and actually see the rsync process running (which is what's copying the SD image onto the bone's storage). If you get a scary looking warning about a man in the middle attack, run `ssh-keygen -R 192.168.7.2` to clear it up. __The root user's default password is `root`.__
 
 ```
 daniel@daniel-u ~$ ssh root@192.168.7.2
