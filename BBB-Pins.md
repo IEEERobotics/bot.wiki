@@ -27,6 +27,7 @@ Ultrasonic Right Trigger (PRU) | P9_29 | 7 | gpio111 | GPIO3_15 |
 Ultrasonic Right Echo (PRU) | P9_31 | 7 | gpio110 | GPIO3_14 |
 I2C-2_SCL(3) | P9_19 | 
 I2C-2_SDA | P9_20 |
+color_sensor LED | P8_19 |    |  |
 
 
 ## Pin Assignments Explanation
@@ -44,7 +45,8 @@ This shows P8, at the high-numbered end.
 
 ### Mux Mode
 
-The mux modes determine what each physical pin is actually configured to do. So, for example, most pins that are put into mode 7 act as GPIOs. Putting the same pin into mode 6 may reconfigure it to act as a PWM pin, for example.
+The mux modes determine what each physical pin is actually configured to do. So, for example, most pins that are put into mode 7 act as GPIOs. Putting the same pin into mode 6 may reconfigure it to act as a PWM pin, for example. 
+
 
 ### Kernel Number
 
