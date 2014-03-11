@@ -25,6 +25,9 @@ Ultrasonic Left Trigger (PRU) | P9_30 | 7 | gpio112 | GPIO3_16 |
 Ultrasonic Left Echo (PRU) | P9_28 | 7 | gpio113 | GPIO3_17| 
 Ultrasonic Right Trigger (PRU) | P9_29 | 7 | gpio111 | GPIO3_15 | 
 Ultrasonic Right Echo (PRU) | P9_31 | 7 | gpio110 | GPIO3_14 |
+I2C-2_SCL(3) | P9_19 | 
+I2C-2_SDA | P9_20 |
+
 
 ## Pin Assignments Explanation
 
