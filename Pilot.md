@@ -5,4 +5,9 @@ This does make the control flow less extensible than before, but hopefully it wi
 ### State Machine
 The following diagram illustrates the state machine embodied by Pilot.
 
-[TODO include state machine diagram]
+![Pilot state machine diagram][1]
+
+View/edit/comment on G-Drive: [Pilot state machine][2]
+
+[1]: https://docs.google.com/drawings/d/1r1TiQpHcbQ9XvNR9iWSpZklbuVDr3fX6vuGXdrEjuq8/pub?w=960&h=720
+[2]: https://docs.google.com/drawings/d/1r1TiQpHcbQ9XvNR9iWSpZklbuVDr3fX6vuGXdrEjuq8/edit
