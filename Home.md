@@ -15,6 +15,7 @@ Keep in mind that the code itself is quite well documented. Every module, class 
 * [Charging Batteries](wiki/Charging-Batteries)
 * [ZMQ Version Guide](wiki/ZMQ-Version-Guide)
 * [Strategies](wiki/Strategies)
+* [Pilot](wiki/Pilot)
 
 See the Pages tab for a full index of all pages, including ones that are historical and/or sparse.
 
