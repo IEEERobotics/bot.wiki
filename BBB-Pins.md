@@ -13,8 +13,8 @@ IR Read Right | P8_10 | 7 | gpio68 | |
 Gun Motor Left | P8_37 | 7 | gpio78 | |
 Gun Motor Right | P8_39 | 7 | gpio76 | |
 Gun Laser | P8_35 | 7 | gpio8 | |
-Gun Trigger Advance | P8_43 | 7 | gpio72 | |
-Gun Trigger Retract | P8_41 | 7 | gpio74 | |
+Gun Trigger Advance | P8_43 | 7 | gpio72 | | Connects to I1 (motor board on gun)
+Gun Trigger Retract | P8_41 | 7 | gpio74 | | Connects to I2 (motor board on gun)
 Turret [Pitch] Servo | P9_16 | ? | pwm4 | EHR1B |
 Turret [Yaw] Servo | P9_42 | ? | pwm2 | ECAP0 |
 Ultrasonic Front Trigger (PRU) | P9_25 | 7 | gpio117 | GPIO3_21 | 
