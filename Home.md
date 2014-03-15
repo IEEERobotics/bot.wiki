@@ -12,6 +12,7 @@ Keep in mind that the code itself is quite well documented. Every module, class 
 * [Installing Packages](wiki/Installing-Packages)
 * [BBB Setup](wiki/BBB-Setup)
 * [BBB Wiring](wiki/BBB-Pins)
+* [3.3V Voltage Regulator](3.3V-Voltage-Regulator)
 * [Charging Batteries](wiki/Charging-Batteries)
 * [ZMQ Version Guide](wiki/ZMQ-Version-Guide)
 * [Strategies](wiki/Strategies)
