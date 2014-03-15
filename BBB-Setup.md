@@ -301,7 +301,7 @@ TODO. Also, do we really care about this? USB seems to work fine.
 
 Jeff scripted this _amazingly_ well, so it's now remarkably easy.
 
-To get the necessary files, pull the NCSUhardware/bot repo to your local system. See this the [Getting the Code](https://github.com/NCSUhardware/bot/wiki/Getting-the-Code) wiki details.
+To get the necessary files, [pull the NCSUhardware/bot repo to your local system](https://github.com/NCSUhardware/bot/wiki/Dev-Environment-Setup#clone-ncsuhardwarebot-and-pybbb-submodule).
 
 Navigate to `bot/setup/`. There's a script there called `setup_bone.sh`, which basically sets up everything on a bone. The bone should have network access, as described in the previous section.
 
