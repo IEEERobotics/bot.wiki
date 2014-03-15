@@ -48,11 +48,11 @@ sudo apt-get install libgtk2.0-0 libv4l-0 libavcodec53 libavformat53 libswscale2
 
 Plug in the USB webcam, check that it shows up under `lsusb`.  Reboot if necessary.
 
-``
+```
 cd bot
 python vision/targeting.py --no_gui
 
-``
+```
 
 ## Old
 
