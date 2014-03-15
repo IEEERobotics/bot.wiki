@@ -212,7 +212,7 @@ root@arm:~# uname -r
 
 At this point, you need to get network access.
 
-### Using IP forwarding
+### IP Forwarding over USB
 
 __You'll need to adjust these steps for the names of the network interfaces on your laptop.__ The two interfaces you care about are the one that's giving you Internet access and the USB one that's connected to the BBB. In my case, `wlan0` is connected to the Internet and `eth5` is the USB interface that's connected to the BBB. You can tell by the IP addresses of the interfaces - the BBB always uses the network 192.168.7.0/24 (eth5), and NCSU's wireless currently uses a subset of 10.0.0.0/8 (wlan0).
 
@@ -292,10 +292,6 @@ PING www.google.com (74.125.196.103) 56(84) bytes of data.
 2 packets transmitted, 2 received, 0% packet loss, time 1001ms
 rtt min/avg/max/mdev = 23.670/24.066/24.462/0.396 ms
 ```
-
-### Using a WNIC
-
-TODO. Also, do we really care about this? USB seems to work fine.
 
 ## Getting necessary packages and code
 
