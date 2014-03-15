@@ -2,10 +2,10 @@
 
 Connected Device | Physical Location | Mux Mode | Kernel# | µController#  | Notes
 -----------------|-------------------|------------|----------|----------------|------
-IR Select Line 0 | P9_12 | 7 | gpio44 | | Either the lowest or highest order bit
-IR Select Line 1 | P9_14 | 7 | gpio26 | |
-IR Select Line 2 | P9_16 | 7 | gpio46 | |
-IR Select Line 3 | P9_18 | 7 | gpio65 | | Either the lowest or highest order bit
+IR Select Line 0 | P8_12 | 7 | gpio44 | | Either the lowest or highest order bit
+IR Select Line 1 | P8_14 | 7 | gpio26 | |
+IR Select Line 2 | P8_16 | 7 | gpio46 | |
+IR Select Line 3 | P8_18 | 7 | gpio65 | | Either the lowest or highest order bit
 IR Read Front | P8_04 | 7 | gpio39 | |
 IR Read Back | P8_06 | 7 | gpio35 | |
 IR Read Left | P8_08 | 7 | gpio67 | |
