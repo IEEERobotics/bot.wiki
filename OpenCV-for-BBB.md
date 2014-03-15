@@ -6,11 +6,11 @@ Complete the [BBB Setup](https://github.com/NCSUhardware/bot/wiki/BBB-Setup) pro
 
 ## Installing
 
-```
 Download a tarball of our previous OpenCV build for armhf:
 
 https://drive.google.com/a/ncsu.edu/file/d/0B2hE1bM2VB6JQkk3UDE5UXVPQjg/edit?usp=sharing
 
+```
 Untar and copy the required files...
 
 cd OpenCV*
