@@ -310,3 +310,36 @@ Help
   -u  Initiate install over USB
   -b  Perform bot-specific setup (networking, etc)
 ```
+
+## Setup no-password login
+
+This step isn't required, but it's nice to do as it speeds up future logins.
+
+If you don't already have an SSH key (public key `~/.ssh/id_rsa.pub` and private key `~/.ssh/id_rsa`), generate one with `ssh-keygen`. For this use, I suggest not using a password, as security really isn't a factor.
+
+Once you have a key, use `ssh-copy-id` to add your public key info to the bot's `~/.ssh/authorized_keys` file:
+
+```
+[~]$ ssh-copy-id root@192.168.7.2
+Host key fingerprint is 90:88:f5:89:70:58:fe:82:48:a2:17:31:68:7a:55:2c
++--[ECDSA  256]---+
+| .+o+o.          |
+|...OE+.o         |
+|+.o.+.=          |
+|=..o . .         |
+|o.o . . S        |
+| .   .           |
+|                 |
+|                 |
+|                 |
++-----------------+
+
+root@192.168.7.2's password: 
+Now try logging into the machine, with "ssh 'root@192.168.7.2'", and check in:
+
+  ~/.ssh/authorized_keys
+
+to make sure we haven't added extra keys that you weren't expecting.
+```
+
+You can now login without a password.
