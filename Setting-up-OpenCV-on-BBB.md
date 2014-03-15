@@ -6,6 +6,56 @@ Complete the [BBB Setup](https://github.com/NCSUhardware/bot/wiki/BBB-Setup) pro
 
 ## Installing
 
+```
+wget https://drive.google.com/a/ncsu.edu/file/d/0B2hE1bM2VB6JQkk3UDE5UXVPQjg/edit?usp=sharing) that's compatible with the bone's architecture.
+
+cd OpenCV*
+cp release/lib/opencv_core.so.2.4.2 /usr/local/lib
+cp release/lib/cv2.so /usr/local/lib/python2.7/dist-packages/
+cp modules/python/src2/cv.py /usr/local/lib/python2.7/dist-packages/
+cp release/lib/libopencv_flann.so.2.4.2 /usr/local/lib/
+cp release/lib/libopencv_imgproc.so.2.4.2 /usr/local/lib/
+cp release/lib/libopencv_video.so.2.4.2 /usr/local/lib/
+cp release/lib/libopencv_ml.so.2.4.2 /usr/local/lib/
+cp release/lib/libopencv_highgui.so.2.4.2 /usr/local/lib/
+cp release/lib/libopencv_features2d.so.2.4.2 /usr/local/lib/
+cp release/lib/libopencv_calib3d.so.2.4.2 /usr/local/lib/
+cp release/lib/libopencv_photo.so.2.4.2 /usr/local/lib/
+cp release/lib/libopencv_objdetect.so.2.4.2 /usr/local/lib/
+cp release/lib/libopencv_legacy.so.2.4.2 /usr/local/lib/
+cp release/lib/libopencv_nonfree.so.2.4.2 /usr/local/lib/
+
+cd /usr/local/lib
+ln -s opencv_core.so.2.4.2 opencv_core.so.2.4
+ln -s opencv_core.so.2.4.2 opencv_core.so
+ln -s opencv_flann.so.2.4.2 ...
+ln -s opencv_imgproc.so.2.4.2 ...
+ln -s opencv_video.so.2.4.2 ...
+ln -s opencv_ml.so.2.4.2 ...
+ln -s opencv_highgui.so.2.4.2 ...
+ln -s opencv_features2d.so.2.4.2 ...
+ln -s opencv_calib3d.so.2.4.2 ...
+ln -s opencv_photo.so.2.4.2 ...
+ln -s opencv_objdetect.so.2.4.2 ...
+ln -s opencv_legacy.so.2.4.2 ...
+ln -s opencv_nonfree.so.2.4.2 ...
+
+sudo apt-get install libgtk2.0-0 libv4l-0 libavcodec53 libavformat53 libswscale2
+
+```
+
+## Run
+
+Plug in the USB webcam, check that it shows up under `lsusb`.  Reboot if necessary.
+
+``
+cd bot
+python vision/targeting.py --no_gui
+
+``
+
+## Old
+
 Compiling OpenCV from source on a bone takes a ridiculously long time, and at least once never completed (swapping due to lack of RAM, error'd out). Somehow (how?), we have [this already compiled install](https://drive.google.com/a/ncsu.edu/file/d/0B2hE1bM2VB6JQkk3UDE5UXVPQjg/edit?usp=sharing) that's compatible with the bone's architecture.
 
 I would tell you to wget the tar to the bot directly, but I can't figure out a URL from Drive that allows a direct download. For now, download it to your system and then SFTP/SCP/rsync it over with `rsync opencv.tar root@192.168.7.2:/root/` or similar (assumes file in CDW).
@@ -32,3 +82,9 @@ root@arm:~# ntpdate ntp.ubuntu.com
 ```
 
 There's a directory `opencv/OpenCV-2.4.2/release/`. Go there and run `make install`.
+
+
+
+
+
+
