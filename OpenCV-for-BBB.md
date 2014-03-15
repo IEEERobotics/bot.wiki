@@ -10,9 +10,9 @@ Download a tarball of our previous OpenCV build for armhf:
 
 https://drive.google.com/a/ncsu.edu/file/d/0B2hE1bM2VB6JQkk3UDE5UXVPQjg/edit?usp=sharing
 
-```
-Untar and copy the required files...
+Untar on the bone, copy the required files to the right places, and install packages for supporting libraries...
 
+```
 cd OpenCV*
 cp release/lib/opencv_core.so.2.4.2 /usr/local/lib
 cp release/lib/cv2.so /usr/local/lib/python2.7/dist-packages/
