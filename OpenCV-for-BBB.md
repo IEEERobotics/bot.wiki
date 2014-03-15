@@ -1,4 +1,4 @@
-This page will describe how to configure OpenCV on a BeagleBone Black.
+This page will describe how to configure OpenCV on a BeagleBone Black for use with a USB webcam.
 
 ## Prerequisites
 
@@ -7,7 +7,11 @@ Complete the [BBB Setup](https://github.com/NCSUhardware/bot/wiki/BBB-Setup) pro
 ## Installing
 
 ```
-wget https://drive.google.com/a/ncsu.edu/file/d/0B2hE1bM2VB6JQkk3UDE5UXVPQjg/edit?usp=sharing) that's compatible with the bone's architecture.
+Download a tarball of our previous OpenCV build for armhf:
+
+https://drive.google.com/a/ncsu.edu/file/d/0B2hE1bM2VB6JQkk3UDE5UXVPQjg/edit?usp=sharing
+
+Untar and copy the required files...
 
 cd OpenCV*
 cp release/lib/opencv_core.so.2.4.2 /usr/local/lib
@@ -54,7 +58,7 @@ python vision/targeting.py --no_gui
 
 ```
 
-## Old
+## Other notes
 
 Compiling OpenCV from source on a bone takes a ridiculously long time, and at least once never completed (swapping due to lack of RAM, error'd out). Somehow (how?), we have [this already compiled install](https://drive.google.com/a/ncsu.edu/file/d/0B2hE1bM2VB6JQkk3UDE5UXVPQjg/edit?usp=sharing) that's compatible with the bone's architecture.
 
