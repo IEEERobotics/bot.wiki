@@ -1,6 +1,6 @@
 This page will describe the packages required to run our code and how to install them.
 
-_Note that this wiki currently only supports Linux dev environments. It will eventually be extended to support Macs. We [don't intend to support Windows](https://github.com/NCSUhardware/bot/issues/47), as it's just too much of a pain._
+_Note that this wiki currently only supports Linux dev environments. It will eventually be extended to support Macs. We [don't intend to support Windows](https://github.com/NCSUhardware/bot2014/issues/47), as it's just too much of a pain._
 
 I'm going to assume you're on a system that uses APT as its package manager (like Debian and derivatives like Ubuntu). The bot runs on a [version of Debian](http://rcn-ee.net/deb/flasher/wheezy/) modified to better support the BeagleBone Black, which is what drives this convention.
 
@@ -81,7 +81,7 @@ Install ZMQ with:
 sudo apt-get install libzmq-dev python-zmq
 ```
 
-For reasons I'm not going to detail here, we may eventually want to upgrade to very new versions of ZMQ (basically, very cool PUB/SUB features). See [this wiki](https://github.com/NCSUhardware/bot/wiki/ZMQ-Version-Guide) for details.
+For reasons I'm not going to detail here, we may eventually want to upgrade to very new versions of ZMQ (basically, very cool PUB/SUB features). See [this wiki](https://github.com/NCSUhardware/bot2014/wiki/ZMQ-Version-Guide) for details.
 
 ## NumPy
 
@@ -105,7 +105,7 @@ sudo apt-get install python-smbus
 
 ## virtualenv
 
-Virtual Environment is used to install required libs to, like jschornick/i2c_device and NCSUhardware/DMCC_Library. See [this](https://github.com/NCSUhardware/bot/wiki/Getting-the-Code#wiki-installing-libraries-to-a-virtual-environment) wiki section for more details. 
+Virtual Environment is used to install required libs to, like jschornick/i2c_device and NCSUhardware/DMCC_Library. See [this](https://github.com/NCSUhardware/bot2014/wiki/Getting-the-Code#wiki-installing-libraries-to-a-virtual-environment) wiki section for more details.
 
 Install virtualenv with:
 ```
