@@ -1,4 +1,4 @@
-_**Update: Until [this issue](https://github.com/NCSUhardware/bot/issues/88) is resolved, there's no need to use the ZMQ versions described in this guide.**_
+_**Update: Until [this issue](https://github.com/IEEERobotics/bot2014/issues/88) is resolved, there's no need to use the ZMQ versions described in this guide.**_
 
 ZMQ is an awesome messaging library that we use for communication between clients and servers.
 
