@@ -297,9 +297,9 @@ rtt min/avg/max/mdev = 23.670/24.066/24.462/0.396 ms
 
 Jeff scripted this _amazingly_ well, so it's now remarkably easy.
 
-To get the necessary files, [pull the NCSUhardware/bot repo to your local system](https://github.com/NCSUhardware/bot/wiki/Dev-Environment-Setup#clone-ncsuhardwarebot-and-pybbb-submodule).
+To get the necessary files, [pull the IEEERobotics/bot2014 repo to your local system](https://github.com/IEEERobotics/bot2014/wiki/Dev-Environment-Setup#clone-IEEERoboticsbot2014-and-pybbb-submodule).
 
-Navigate to `bot/setup/`. There's a script there called `setup_bone.sh`, which basically sets up everything on a bone. The bone should have network access, as described in the previous section.
+Navigate to `bot2014/setup/`. There's a script there called `setup_bone.sh`, which basically sets up everything on a bone. The bone should have network access, as described in the previous section.
 
 If the bone is connected to your laptop via USB, as is likely the case if you followed the above guide, you can run `./setup_bone.sh -u`. To install additional packages, add the `-a` flag. If this bone is going to actually run the bot, add the `-b` flag.
 
