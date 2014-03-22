@@ -1,26 +1,26 @@
 This wiki will describe the repos our code lives in and how to clone them into a coherent codebase, suitable for development.
 
-If you don't have the required packages installed, I suggest going ahead and doing that first. Here's a [wiki](https://github.com/NCSUhardware/bot/wiki/Installing-Packages) that describes how to do so.
+If you don't have the required packages installed, I suggest going ahead and doing that first. Here's a [wiki](https://github.com/IEEERobotics/bot2014/wiki/Installing-Packages) that describes how to do so.
 
 ## Repositories
 
-We currently use a number of repos to version control our code. Each repo contains a more or less distinct project. Our main codebase is a repo called [bot](https://github.com/NCSUhardware/bot), or [NCSUhardware/bot](https://github.com/NCSUhardware/bot). Our other repos are dependencies of bot, which have been broken out to allow reuse by other projects and a cleaner architecture.
+We currently use a number of repos to version control our code. Each repo contains a more or less distinct project. Our main codebase is a repo called [bot](https://github.com/IEEERobotics/bot2014), or [IEEERobotics/bot](https://github.com/IEEERobotics/bot2014). Our other repos are dependencies of bot, which have been broken out to allow reuse by other projects and a cleaner architecture.
 
-### NCSUhardware/bot
+### IEEERobotics/bot
 
-[Bot](https://github.com/NCSUhardware/bot) is our main repo, with our main codebase.
+[Bot](https://github.com/IEEERobotics/bot) is our main repo, with our main codebase.
 
-### NCSUhardware/bot-control-android
+### IEEERobotics/bot-control-android
 
-This repo is our [Android interface](https://github.com/NCSUhardware/bot-control-android). Its code is in Java, as is typical for Android apps.
+This repo is our [Android interface](https://github.com/IEEERobotics/bot-control-android). Its code is in Java, as is typical for Android apps.
 
 ### Exadler/DMCC_Library
 
-This is the repo for [DMCC code](https://github.com/Exadler/DMCC_Library). We're currently working from an unmerged [fork](https://github.com/NCSUhardware/DMCC_Library), which we intend to merge back into Exadler's codebase after SoutheastCon.
+This is the repo for [DMCC code](https://github.com/Exadler/DMCC_Library). We're currently working from an unmerged [fork](https://github.com/IEEERobotics/DMCC_Library), which we intend to merge back into Exadler's codebase after SoutheastCon.
 
 ### jschornick/pybbb
 
-The main [pybbb](https://github.com/jschornick/pybbb) project provides easy to understand, pure Python support for interacting with the BeagleBone Black's hardware, such as its GPIO and PWM pins. We're currently working from an unmerged [fork](https://github.com/NCSUhardware/pybbb), which we intend to merge back into Jeff's codebase after SoutheastCon.
+The main [pybbb](https://github.com/jschornick/pybbb) project provides easy to understand, pure Python support for interacting with the BeagleBone Black's hardware, such as its GPIO and PWM pins. We're currently working from an unmerged [fork](https://github.com/IEEERobotics/pybbb), which we intend to merge back into Jeff's codebase after SoutheastCon.
 
 ### jschornick/i2c_device
 
@@ -28,7 +28,7 @@ The main [pybbb](https://github.com/jschornick/pybbb) project provides easy to u
 
 ## Cloning Repositories
 
-_If you're not familiar with Git, I suggest taking a detour and learning the basics. See our [Git wiki](https://github.com/NCSUhardware/bot/wiki/Git) for resources._
+_If you're not familiar with Git, I suggest taking a detour and learning the basics. See our [Git wiki](https://github.com/IEEERobotics/bot2014/wiki/Git) for resources._
 
 Devs will need to clone the various projects onto their local machines for development. The rest of this section will assume that you're in the directory in which you wish to store our code.
 
@@ -64,21 +64,21 @@ Click the green "Add Key" button to submit the key.
 
 You'll now be able to authenticate to GitHub from this machine, using your new keypair.
 
-### Clone NCSUhardware/bot and PyBBB Submodule
+### Clone IEEERobotics/bot and PyBBB Submodule
 
-Start by cloning our main repo and the NCSUhardware/pybbb repo, as a submodule:
+Start by cloning our main repo and the IEEERobotics/pybbb repo, as a submodule:
 
 ```
-[~/robot/current]$ git clone --recursive git@github.com:NCSUhardware/bot.git
-Cloning into 'bot'...
+[~/robot/current]$ git clone --recursive git@github.IEEERobotics/bot2014.git
+Cloning into 'bot2014'...
 <snip>
-Submodule 'pybbb' (git@github.com:NCSUhardware/pybbb.git) registered for path 'pybbb'
+Submodule 'pybbb' (git@github.com:IEEERobotics/pybbb.git) registered for path 'pybbb'
 Cloning into 'pybbb'...
 <snip>
 Submodule path 'pybbb': checked out 'c43a62d47729afd918d6771da880de5887373142'
 ```
 
-Note that the `--recursive` flag pulls the pybbb [submodule](http://git-scm.com/book/en/Git-Tools-Submodules#Cloning-a-Project-with-Submodules) in a single, easy step. If for some reason you already have NCSUhardware/bot and just need the submodule (`bot/pybbb` is empty), then run the following from the root of the repo:
+Note that the `--recursive` flag pulls the pybbb [submodule](http://git-scm.com/book/en/Git-Tools-Submodules#Cloning-a-Project-with-Submodules) in a single, easy step. If for some reason you already have IEEERobotics/bot and just need the submodule (`bot2014/pybbb` is empty), then run the following from the root of the repo:
 
 ```
 git pull # Always a good idea
@@ -86,7 +86,7 @@ git submodule init
 git submodule update
 ```
 
-### Clone NCSUhardware/DMCC_Library
+### Clone IEEERobotics/DMCC_Library
 
 To clone the DMCC library, navigate to the directory above the main codebase and clone it in the normal way:
 
@@ -94,7 +94,7 @@ To clone the DMCC library, navigate to the directory above the main codebase and
 [~bot]$ cd ..
 [~/robot/current]$ ls
 bot
-[~/robot/current]$ git clone git@github.com:NCSUhardware/DMCC_Library.git 
+[~/robot/current]$ git clone git@github.com:IEEERobotics/DMCC_Library.git 
 Cloning into 'DMCC_Library'...
 Warning: Permanently added the RSA host key for IP address '192.30.252.128' to the list of known hosts.
 remote: Reusing existing pack: 165, done.
@@ -135,7 +135,7 @@ Checking connectivity... done.
 
 ## Installing Libraries to a Virtual Environment
 
-For easier development, we suggest installing jschornick/i2c_device and NCSUhardware/DMCC_Library to a virtual environment. This is basically just a directory that contains a copy of the Python binary and a bunch of other Python-relevant files. When you source the virtualenv, that new Python binary is added to the front of your path, and future searches for code are relative to the location of that binary. If you don't have virtualenv installed, you'll need to [go ahead and do that](https://github.com/NCSUhardware/bot/wiki/Installing-Packages#wiki-virtualenv).
+For easier development, we suggest installing jschornick/i2c_device and IEEERobotics/DMCC_Library to a virtual environment. This is basically just a directory that contains a copy of the Python binary and a bunch of other Python-relevant files. When you source the virtualenv, that new Python binary is added to the front of your path, and future searches for code are relative to the location of that binary. If you don't have virtualenv installed, you'll need to [go ahead and do that](https://github.com/IEEERobotics/bot2014/wiki/Installing-Packages#wiki-virtualenv).
 
 ### Setup a Virtual Environment
 
@@ -182,7 +182,7 @@ Path with virtualenv:
 
 ### Install Libraries
 
-You can now install jschornick/i2c_device and NCSUhardware/DMCC_Library to the virtualenv. Be sure that your virtualenv is active, as described above.
+You can now install jschornick/i2c_device and IEEERobotics/DMCC_Library to the virtualenv. Be sure that your virtualenv is active, as described above.
 
 Install jschornick/i2c_device:
 ```
@@ -194,7 +194,7 @@ running install
 <snip>
 ```
 
-Install NCSUhardware/DMCC_Library:
+Install IEEERobotics/DMCC_Library:
 ```
 (venv)[~/robot/current]$ ls
 bot  DMCC_Library  i2c_device  venv
