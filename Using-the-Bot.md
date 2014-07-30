@@ -4,6 +4,8 @@ This page will document how to get the bot up and running, including powering it
 
 There are two sides of the bot's power systems: the logic side and the motor side. The logic side powers the BeagleBone Black, the wireless NICs, the ultrasonic sensors and the IR sensors. The motor side powers the drive motors, gun motors and turret servos. You can use the systems on the logic side without the motor side being powered, but you can't do intelligent things with the systems on the motor side without the logic side.
 
+When turning on the bot, be sure to turn on the logic side first (switch 1) and turn the motor side (switch 2) off first when turning it off.
+
 The logic side is physically located on the right side of the bot (using the standard convention that the bone is the front). By "physically located", I'm talking about its green, rectangular voltage regulators and its on/off switch.
 
 ![Logic side of bot's power system](https://lh4.googleusercontent.com/-ROix2eG2nXo/UvQ-I9dkNCI/AAAAAAAAUss/9b57X3Q34Mg/w1018-h764-no/IMG_20140206_194236.jpg)
