@@ -11,7 +11,9 @@ Once connected, from terminal type in:
 ```
 ssh root@10.2.1.1
 ```
-the password is root.
+the name and password is root.
+
+If you are on windows, you can connect with an ssh client such as putty. Just enter the IP, `192.168.7.2`, Port `22` and select `SSSH`.
 
 ## Connecting to the bot
 
