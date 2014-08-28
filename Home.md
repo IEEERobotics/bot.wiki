@@ -7,6 +7,7 @@ Please contribute to the documentation effort! Everyone is encouraged to edit th
 Keep in mind that the code itself is quite well documented. Every module, class and method has a Sphinx-style docstring, inline documentation is provided where appropriate and variable names are chosen to be easy to understand. Running [scripts/build_docs.sh] will generate HTML documentation from the Sphinx docstrings, in much the same style as the official Python documentation.
 
 ## Quick Index
+* [quick-start guide to using the bot](wiki/quick-start)
 * [Using the Bot](wiki/Using-the-Bot)
 * [Dev Environment Setup](wiki/Dev-Environment-Setup)
 * [Installing Packages](wiki/Installing-Packages)
