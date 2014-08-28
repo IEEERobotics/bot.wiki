@@ -56,7 +56,7 @@ eth4      Link encap:Ethernet  HWaddr c8:a0:30:b5:4d:52
 <snip>
 ```
 
-You can recognize the new interface by the `192.168.7.1` IP network address. You can now use SSH to connect to the bone:
+You can recognize the new interface by the `192.168.7.1` IP network address. You can now use SSH (or on windows, an ssh client such as putty) to connect to the bone:
 
 ```
 daniel@daniel-u ~$ ssh root@192.168.7.2
