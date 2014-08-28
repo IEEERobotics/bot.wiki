@@ -37,7 +37,7 @@ From your computer, in the root/bot/ directory, start a control server.
 
 Next, open the android client and open the menu in the top right corner and select `connect to server`.
 
-You are now connected to the bot, and should be able to control it.
+You are now connected to the bot, and should be able to control it. If hardware doesn't seem to work, use `ping` to verify that you at least have a connection.
 
 ### Controlling from a CLI client
 
