@@ -90,13 +90,16 @@ Root's password is `root` (robotics seems incompatible with security, as much as
 
 You're now connected to the bot via USB. Congrats!
 
-### Wireless
+### Wireless (CLI and Android client users start here)
 
 The bot's USB port runs to a USB hub, which drives two wireless network interface cards (WNICs).
 
 ![Photo of WNICs](https://lh6.googleusercontent.com/-1-fF1a7O3gY/UvQ-5CUFK4I/AAAAAAAAUuU/evdxO3rW9dA/w1018-h764-no/IMG_20140206_210226.jpg)
 
-One WNIC is set to automatically connect to the `ncsu` network at boot. The other is set to broadcast a wireless access point, just like your home router. You can connect to that access point just like you would connect to any other wireless network. It's called `ieeebot` and is open (no wireless security). The two interfaces are bridged, which implies that while connected to the bot's `ieeebot` network, you'll still have a connection to the Internet through the `ncsu` network. See the wiki page dedicated to this subject for more details (TODO: Make this page).
+One WNIC is set to automatically connect to the `ncsu` network at boot. The other is set to broadcast a wireless access point, just like your home router. 
+Once the 'ieeebot' network pops up, connect to it as you would any other network. 
+
+The two interfaces are bridged, which implies that while connected to the bot's `ieeebot` network, you'll still have a connection to the Internet through the `ncsu` network. See the wiki page dedicated to this subject for more details (TODO: Make this page).
 
 The bone listens for SSH connections on the IP address `10.2.1.1` by default. After you're connected to the `ieeebot` wireless network, you can SSH into the bone with `ssh root@10.2.1.1`. The password is `root`.
 
