@@ -77,9 +77,9 @@ optional arguments:
   -c, --cli        CLI interface for controlling the bot
 ```
 
-### Starting a Control Server
+### Starting a Control Server 
 
-If you want to do much of anything with the bot, you'll want to start by launching the Control Server.
+Before you can connect to the bot with any client, the CLI or the android client, you will need to start a control server.
 
 The Control Server (CtrlServer, `server/ctrl_server.py`) is the instantiater of all of the bot's systems. For example, it builds the line follower and the gunner, which in turn build and own systems like the driver, the IR hub, the gun and the turret.
 
