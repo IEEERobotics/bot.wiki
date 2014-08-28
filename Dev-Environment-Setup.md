@@ -69,7 +69,7 @@ You'll now be able to authenticate to GitHub from this machine, using your new k
 Start by cloning our main repo and the IEEERobotics/pybbb repo, as a submodule:
 
 ```
-[~/robot/current]$ git clone --recursive git@github.IEEERobotics/bot2014.git
+[~/robot/current]$ git clone --recursive git@github.com:IEEERobotics/bot2014.git
 Cloning into 'bot2014'...
 <snip>
 Submodule 'pybbb' (git@github.com:IEEERobotics/pybbb.git) registered for path 'pybbb'
