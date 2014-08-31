@@ -29,4 +29,21 @@ on ubuntu:
 sudo apt-get install tmux
 ```
 
+# RSYNC
+
+Fedora:
+```
+sudo yum install rsync
+```
+
+There's a lot that can be done with this, but for our purposes, it'll be used to put code onto the bot.
+Once you have your dev environment set up, you can use the following command format to to put the code onto the bot.
+```
+rsync file_to_be_edited.ext root@10.2.1.1:/path/to/file
+```
+for example:
+```
+rsync follower.py root@10.2.1.1:/root/bot/follower/
+```
+
 
