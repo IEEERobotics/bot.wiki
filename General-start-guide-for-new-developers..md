@@ -11,39 +11,5 @@ Feel free to ask any of the other members for help on this part.
 
 ## Step 2 - Install recommended software.
 
-Not all of these are required, but they will come in handy.
-
-# Git
-[Installation and Introduction to git](http://git-scm.com/book/en/Getting-Started.)
-This is our version control system (you already know that since you're reading this from github) and you'll need to learn how to use this to work on code in any capacity.
-
-# tmux
-This isn't required, but it allows you to work with multiple terminal panes (amongst other things) which comes in handy.
-
-On fedora enter:
-```
-sudo yum install tmux
-``` 
-on ubuntu:
-```
-sudo apt-get install tmux
-```
-
-# RSYNC
-
-Fedora:
-```
-sudo yum install rsync
-```
-
-There's a lot that can be done with this, but for our purposes, it'll be used to put code onto the bot.
-Once you have your dev environment set up, you can use the following command format to to put the code onto the bot.
-```
-rsync file_to_be_edited.ext root@10.2.1.1:/path/to/file
-```
-for example:
-```
-rsync follower.py root@10.2.1.1:/root/bot/follower/
-```
 
 
