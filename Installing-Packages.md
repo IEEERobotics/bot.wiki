@@ -103,7 +103,7 @@ Install it with:
 sudo apt-get install python-smbus
 ```
 
-## virtualenv
+### virtualenv
 
 Virtual Environment is used to install required libs to, like jschornick/i2c_device and IEEERobotics/DMCC_Library. See [this](https://github.com/IEEERobotics/bot2014/wiki/Getting-the-Code#wiki-installing-libraries-to-a-virtual-environment) wiki section for more details.
 
@@ -114,7 +114,7 @@ sudo apt-get install python-virtualenv
 
 # Suggested Packages
 
-# tmux
+## tmux
 This isn't required, but it allows you to work with multiple terminal panes (amongst other things) which comes in handy.
 
 On fedora enter:
@@ -126,7 +126,7 @@ on ubuntu:
 sudo apt-get install tmux
 ```
 
-# RSYNC
+## RSYNC
 
 Fedora:
 ```
@@ -143,5 +143,23 @@ for example:
 rsync follower.py root@10.2.1.1:/root/bot/follower/
 ```
 
-# Sphinx 
+## Sphinx 
+[Sphinx](http://sphinx-doc.org/) is a program used to automatically generate clean and readable documentation. 
+
+To install:
+fedora:
+```
+sudo yum install sphinx
+```
+Ubuntu:
+```
+sudo apt-get install sphinx
+```
+
+This is what was used to create the official Python documentation website. Once installed, you can run the following command from the root directory to generate the documentation. Read through it to get familiar with the codebase.
+
+```
+./scripts/build_docs.sh
+```
+ 
 
