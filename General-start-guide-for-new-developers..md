@@ -12,7 +12,7 @@ Feel free to ask any of the other members for help on this part.
 
 [Refer to the installing packages wiki.](https://github.com/IEEERobotics/bot2014/wiki/Installing-Packages)
 
-## Get familiar with PEP8 standards.
+## Step 3 - Get familiar with PEP8 standards.
 
 Our team tries to keep all code consistent with [PEP8 standards](http://legacy.python.org/dev/peps/pep-0008/#introduction).
 
