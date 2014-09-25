@@ -293,6 +293,27 @@ PING www.google.com (74.125.196.103) 56(84) bytes of data.
 rtt min/avg/max/mdev = 23.670/24.066/24.462/0.396 ms
 ```
 
+### Setting up a WNIC
+
+    (execute the following commands while sshd into your beaglebone)
+    After plugging in your WNIC, type `ifconfig -a`. 
+    wlan0 should show up on that list.
+
+    open the file that configures your wireless adapters.
+    ```
+    vim /etc/network/interfaces
+    ```
+
+    You will see a section of code that looks like this:
+    ```
+    # WiFi Example
+    #auto wlan0
+    #iface wlan0 inet dhcp
+    #   wpa-ssid "essid"
+    #   wpa-psk  "password"
+    ```
+    Uncomment the lines after WIFI example and enter the information for the network you are trying to connect to.
+
 ## Getting necessary packages and code
 
 Jeff scripted this _amazingly_ well, so it's now remarkably easy.
