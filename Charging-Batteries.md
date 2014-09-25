@@ -1,3 +1,16 @@
+Using the new charger it is important to check settings before plugging battery in. The battery has correct settings on itself. As of right now it is a 5.0 Amp 14.8V LiPo battery. 
+
+Add: picture of device
+Add: picture of settings
+Add: picture of correctly connected wires
+
+
+
+
+Past the following line is old method for charging batteries
+_________________________________________________________________________________________________________
+
+
 This wiki describes how to charge our batteries, their specs and any caveats/dangers to watch out for.
 
 ## Charging
