@@ -307,10 +307,10 @@ rtt min/avg/max/mdev = 23.670/24.066/24.462/0.396 ms
     You will see a section of code that looks like this:
     ```
     # WiFi Example
-    #auto wlan0
-    #iface wlan0 inet dhcp
-    #   wpa-ssid "essid"
-    #   wpa-psk  "password"
+    #auto wlan1
+    #iface wlan1 inet dhcp
+    #wireless-essid ncsu
+    #wireless-mode managed
     ```
     Uncomment the lines after WIFI example and enter the information for the network you are trying to connect to.
 
