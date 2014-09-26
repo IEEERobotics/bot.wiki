@@ -1,12 +1,27 @@
+
 Using the new charger it is important to check settings before plugging battery in. The battery has correct settings on itself. As of right now it is a 5.0 Amp 14.8V LiPo battery. 
 
 Photo 1 on drive is the charger itself.
+
+
 Photo 2 is the correct connection setup to the charger.
+
+
 Photo 3 is the pieces that are plugged into the cables on the battery.
+
+
 Photo 4 is how the pieces fit into the battery cable and are connected to the cable coming from the charger
+
+
 **Be sure to match cable colors correctly as seen in picture red/red and black/black**
+
+
 Photo 5 is the settings the charger should be set at for the batteries used at time this was posted
+
+
 **Always check that settings match what is listed on the battery to make sure they match up**
+
+
 
 https://drive.google.com/folderview?id=0B41u5a8eUjhmY3J6V1VRRTdDU1U&usp=sharing
 
