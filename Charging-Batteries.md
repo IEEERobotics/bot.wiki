@@ -1,16 +1,21 @@
 Using the new charger it is important to check settings before plugging battery in. The battery has correct settings on itself. As of right now it is a 5.0 Amp 14.8V LiPo battery. 
 
+The Charger itself
 ![The Charger itself](https://lh4.googleusercontent.com/qT38fC0trJLuK06TFxaXmGmXJuQoIiVfcEgP9WAqXWqKhHmXm4S8xTDm0DVD6YUCRLbTEQ=w1877-h735)
 
+Correct Connection setup to the charger
 ![Correct connection setup to the charger](https://lh3.googleusercontent.com/rrrpdpX79y5BmlO-CvqPlvd1WUAuWNh2xyb3dNKOMcjJ5Buz1n4vny4kpwGc1svX9WKqSQ=w1877-h735)
 
+Pieces that are plugged into the battery cable
 ![Pieces that are plugged into the battery cable](https://lh5.googleusercontent.com/1y0RpzrHUH992BsGCA6KC-uZG3f-wWqOnZ_LSyWLcRpnRdkFtGO6BFV2uS-8XjMXIM--0w=w1877-h735)
 
+how cables connect together
 ![How the cables connect together](https://lh4.googleusercontent.com/ZwiFc9gk8jB1bm_OpjikhdzX_bT1BucY6CqK2vhlhQqZ_hsMFGMYkQdPXk8WtrJo4lSJSw=w1877-h735)
 
 **Be sure to match cable colors correctly as seen in picture red/red and black/black**
 
 
+Settings the charger should be set at for batteries used at present time 9/30/2014
 ![Settings the charger should be set at for batteries used at present time 9/30/2014](https://lh3.googleusercontent.com/qnPEWGFcCqMGKkriJMpG2utfVn1IpsgAfsvFCXlX4jfEEKuviej_bx8SDFOj2QePy5Z-6g=w1877-h735)
 
 **Always check that settings match what is listed on the battery to make sure they match up**
