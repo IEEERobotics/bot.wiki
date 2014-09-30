@@ -153,7 +153,7 @@ sudo yum install sphinx
 ```
 Ubuntu:
 ```
-sudo apt-get install sphinx
+sudo apt-get install python-sphinx
 ```
 
 This is what was used to create the official Python documentation website. Once installed, you can run the following command from the root directory to generate the documentation. Read through it to get familiar with the codebase.
