@@ -1,6 +1,6 @@
 ## Pin Assignments
 
-![Pinout](https://lh4.googleusercontent.com/hNVCAQCWzSN9wNL-aVBbJcCnK7Ami9bfr1BwYDvsulpJGD6EKBuo_kIo9zjKiCBUSuXuSnbRdwo.png)
+![Pinout](https://docs.google.com/a/ncsu.edu/file/d/0B-T8lr4gzD9lT25MamhFQU13cUU/preview)
 
 Connected Device | Physical Location | Mux Mode | Kernel# | µController#  | Notes
 -----------------|-------------------|------------|----------|----------------|------
