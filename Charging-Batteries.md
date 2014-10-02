@@ -1,22 +1,22 @@
 Using the new charger it is important to check settings before plugging battery in. The battery has correct settings on itself. As of right now it is a 5.0 Amp 14.8V LiPo battery. 
 
 The Charger itself
-![The Charger itself](https://lh4.googleusercontent.com/qT38fC0trJLuK06TFxaXmGmXJuQoIiVfcEgP9WAqXWqKhHmXm4S8xTDm0DVD6YUCRLbTEQ=w1877-h735)
+![The Charger itself](https://lh4.googleusercontent.com/eVOBz5mrZ1LAfnU1MsaFCgLDQU_kpHXyoktn7x04muC1mOi_SdZsx-2sfHAI4oGuj8FwASAau6o=w1256-h803)
 
 Correct Connection setup to the charger
-![Correct connection setup to the charger](https://lh3.googleusercontent.com/rrrpdpX79y5BmlO-CvqPlvd1WUAuWNh2xyb3dNKOMcjJ5Buz1n4vny4kpwGc1svX9WKqSQ=w1877-h735)
+![Correct connection setup to the charger](https://lh4.googleusercontent.com/YvBhlGocnN0JHe3jD_l1QReMh9GTelTUPIDMyeNJf2ki9GN7PEXWHjRHKfsrspIiL2OYjjojzJg=w1256-h803)
 
 Pieces that are plugged into the battery cable
-![Pieces that are plugged into the battery cable](https://lh5.googleusercontent.com/1y0RpzrHUH992BsGCA6KC-uZG3f-wWqOnZ_LSyWLcRpnRdkFtGO6BFV2uS-8XjMXIM--0w=w1877-h735)
+![Pieces that are plugged into the battery cable](https://lh3.googleusercontent.com/lml8c_mEEzSZnbz1njVoafhCQLy_eRUqZpwa1rhlkX2h6pEWAIWfng2IEwl1vxRaRLRy9MxXECE=w1256-h803)
 
 how cables connect together
-![How the cables connect together](https://lh4.googleusercontent.com/ZwiFc9gk8jB1bm_OpjikhdzX_bT1BucY6CqK2vhlhQqZ_hsMFGMYkQdPXk8WtrJo4lSJSw=w1877-h735)
+![How the cables connect together](https://lh5.googleusercontent.com/MZxgS2qs4MmU0T8FeGTiBDNms662uTMK-dbofwxznnXilVhrKBu-vmq1PiVTuOJQD_jnpqUJXNk=w1256-h803)
 
 **Be sure to match cable colors correctly as seen in picture red/red and black/black**
 
 
 Settings the charger should be set at for batteries used at present time 9/30/2014
-![Settings the charger should be set at for batteries used at present time 9/30/2014](https://lh3.googleusercontent.com/qnPEWGFcCqMGKkriJMpG2utfVn1IpsgAfsvFCXlX4jfEEKuviej_bx8SDFOj2QePy5Z-6g=w1877-h735)
+![Settings the charger should be set at for batteries used at present time 9/30/2014](https://lh4.googleusercontent.com/GlpMWolJZMnqNlwHh0rLWdD8mu-PRF_lpdY0N8kgzCHAMJOeoSqHTSqhhT26V0TKBJoZJD9SV30=w1256-h803)
 
 **Always check that settings match what is listed on the battery to make sure they match up**
 
