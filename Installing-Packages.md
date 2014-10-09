@@ -103,6 +103,20 @@ Install it with:
 sudo apt-get install python-smbus
 ```
 
+If this doesn't work (and it won't for most fedora users_, you may need to install some other dependencies:
+The development files for libffi:
+```
+sudo yum install libffi-devel
+```
+cffi:
+```
+pip install smbus-cffi
+```
+PyPy
+
+```
+sudo 
+
 ### virtualenv
 
 Virtual Environment is used to install required libs to, like jschornick/i2c_device and IEEERobotics/DMCC_Library. See [this](https://github.com/IEEERobotics/bot2014/wiki/Getting-the-Code#wiki-installing-libraries-to-a-virtual-environment) wiki section for more details.
@@ -162,4 +176,3 @@ This is what was used to create the official Python documentation website. Once 
 ./scripts/build_docs.sh
 ```
  
-
