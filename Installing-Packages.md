@@ -114,9 +114,7 @@ cffi:
 pip install smbus-cffi
 ```
 PyPy
-
-```
-sudo 
+ 
 
 ### virtualenv
 
