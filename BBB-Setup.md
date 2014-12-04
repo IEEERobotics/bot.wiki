@@ -256,6 +256,8 @@ wlan0     Link encap:Ethernet  HWaddr 00:24:d7:a6:89:b4
 
 __In the following commands, replace wlan0 with the interface on your system that's connected to the Internet and eth5 with the interface that's connected to the bone.__ Note that in one install, these didn't work with a fairly standard Fedora 20 install, but did after booting back into Ubuntu 12.04. There's likely a little more work that needs to be done to these rules for them work in Fedora, but no one has looked into it.
 
+[EDIT : After looking into the Fedora 20 install]: So to get this working in Fedora, go to the Firewall Settings page (search for firewall and it should show up). After getting to this page, click on the Interfaces tab. Once there you should see a couple of menu options including public and trusted. Under the public settings you should see your internet connection interface (wlan0 in this case) and the interface connected to the bone (eth5 in this case). Now move eth5 from the public list, to the trusted list (Make sure its in the trusted list before you quit.) After these steps it should work.
+
 ```
 daniel@daniel-u ~$ sudo -i # You need to be root for all of these commands
 [sudo] password for daniel: 
