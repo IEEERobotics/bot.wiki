@@ -30,7 +30,10 @@ Ultrasonic Right Echo (PRU) | P9_31 | 7 | gpio110 | GPIO3_14 |
 I2C-2_SCL(3) | P9_19 | 
 I2C-2_SDA | P9_20 |
 color_sensor LED | P8_19 |    |  |
-
+Simon Sensor- red| P9_11 | | GPIO_30
+Simon Sensor- green | P9_12 | | GPIO_60
+Simon Sensor- blue | P9_13 | | GPIO_31
+Simon Sensor- Yellow | P9_15 | | GPIO_48
 
 ## Pin Assignments Explanation
 
