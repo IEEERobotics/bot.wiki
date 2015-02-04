@@ -34,7 +34,6 @@ Stepper-motor-Test1 | P8_37 | 7 | gpio78 | gpio2[14]
 Stepper-motor-Test2 | P8_39 | 7 | gpio76 | gpio2[15]
 Stepper-motor-Test3 | P8_41 | 7 | gpio74 | gpio2[12]
 Stepper-motor-Test4 | P8_43 | 7 | gpio72 | gpio2[13]
-
 Simon Sensor- red| P9_11 | 7 | |gpio0[30]
 Simon Sensor- green | P9_12 | 7 | |gpio1[28] | 
 Simon Sensor- blue | P9_13 | 7 | | gpio0[31]
