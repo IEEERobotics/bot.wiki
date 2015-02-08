@@ -12,21 +12,6 @@ IR Read Front | P8_04 | 7 | gpio39 | |
 IR Read Back | P8_06 | 7 | gpio35 | |
 IR Read Left | P8_08 | 7 | gpio67 | |
 IR Read Right | P8_10 | 7 | gpio68 | |
-Gun Motor Left | P8_37 | 7 | gpio78 | |
-Gun Motor Right | P8_39 | 7 | gpio76 | |
-Gun Laser | P8_35 | 7 | gpio8 | |
-Gun Trigger Advance | P8_43 | 7 | gpio72 | | Connects to I1 (motor board on gun)
-Gun Trigger Retract | P8_41 | 7 | gpio74 | | Connects to I2 (motor board on gun)
-Turret [Pitch] Servo | P9_16 | ? | pwm4 | EHR1B |
-Turret [Yaw] Servo | P9_42 | ? | pwm2 | ECAP0 |
-Ultrasonic Front Trigger (PRU) | P9_25 | 7 | gpio117 | gpio3[21] | 
-Ultrasonic Front Echo (PRU) | P9_23 | 7 | gpio49 | gpio1[17] | 
-Ultrasonic Back Trigger (PRU) | P8_11 | 7 | gpio45 | gpio1[13] | 
-Ultrasonic Back Echo (PRU) | P8_15 | 7 | gpio47 | gpio1[15] | 
-Ultrasonic Left Trigger (PRU) | P9_30 | 7 | gpio112 | gpio3[16] | 
-Ultrasonic Left Echo (PRU) | P9_28 | 7 | gpio113 | gpio3[17] | 
-Ultrasonic Right Trigger (PRU) | P9_29 | 7 | gpio111 | gpio3[15] | 
-Ultrasonic Right Echo (PRU) | P9_31 | 7 | gpio110 | gpio3[14] |
 I2C-2_SCL(3) | P9_19 | 
 I2C-2_SDA | P9_20 |
 color_sensor LED | P8_19 |   |  |
