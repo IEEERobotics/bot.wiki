@@ -15,6 +15,8 @@ IR Read Right | P8_10 | 7 | gpio68 | |
 I2C-2_SCL(3) | P9_19 | 
 I2C-2_SDA | P9_20 |
 color_sensor LED | P8_19 |   |  |
+
+### Simon Says
 Simon-arm: Stepper-motor (1) | P8_37 | 7 | gpio78 | gpio2[14]
 Simon-arm: Stepper-motor (2) | P8_39 | 7 | gpio76 | gpio2[12]
 Simon-arm: Stepper-motor (3) | P8_41 | 7 | gpio74 | gpio2[10]
@@ -23,6 +25,7 @@ Simon Sensor- red| P9_11 | 7 | gpio30 |gpio0[30]
 Simon Sensor- green | P9_12 | 7 | gpio60 |gpio1[28] | 
 Simon Sensor- blue | P9_13 | 7 | gpio31 | gpio0[31]
 Simon Sensor- Yellow | P9_15 | 7 | gpio48  | gpio1[16]
+
 
 ## Pin Assignments Explanation
 
