@@ -24,7 +24,7 @@ Each input is tied to a pot, pnp bjt and a logic level indicator led. The logic 
 
 The led indicators are tied to the following gpio pins: 
 
-GPIO0_30
-GPIO1_28
-GPIO0_31
-GPIO1_16
+GPIO0_30 
+GPIO1_28 
+GPIO0_31 
+GPIO1_16 
