@@ -34,9 +34,9 @@ GPIO1_16
 ##External i2c sensor
 
 There is a 5 pin connector on the side of the board. The connector is laid out as followes.
-Pin 1: GND
-Pin 2: VCC 3.3V
-Pin 3: GPIO1_7
-Pin 4: SDA Bus 2
-Pin 5: SCL Bus 2
+Pin 1: GND   
+Pin 2: VCC 3.3V    
+Pin 3: GPIO1_7    
+Pin 4: SDA Bus 2   
+Pin 5: SCL Bus 2  
   
