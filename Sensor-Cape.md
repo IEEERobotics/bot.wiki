@@ -1,6 +1,6 @@
 #Sensor Cape
 
-The sensor cape can interface with 4 resistive inputs and 32 analog inputs and .
+The sensor cape can interface with 4 resistive inputs and 32 analog inputs and external i2c sensor.
 The sensor cape use the following basic conponents:
  
 1) Four ADC ics. ADS7830
@@ -28,3 +28,7 @@ GPIO0_30
 GPIO1_28   
 GPIO0_31   
 GPIO1_16   
+
+
+##External i2c sensor
+
