@@ -3,7 +3,7 @@
 ![Pinout](https://lh4.googleusercontent.com/hNVCAQCWzSN9wNL-aVBbJcCnK7Ami9bfr1BwYDvsulpJGD6EKBuo_kIo9zjKiCBUSuXuSnbRdwo=w1261-h471)
 
 Connected Device | Physical Location | Mux Mode | Kernel# | µController#  | Notes
------------------|-------------------|------------|----------|----------------|------
+---------------------|-------------------|------------|----------|----------------|------
 IR Read Front | P8_04 | 7 | gpio39 | |
 IR Read Back | P8_06 | 7 | gpio35 | |
 IR Read Left | P8_08 | 7 | gpio67 | |
@@ -21,7 +21,7 @@ Simon Sensor- red | P9_11 | 7 | gpio30 |gpio0[30]
 Simon Sensor- green | P9_12 | 7 | gpio60 |gpio1[28] | 
 Simon Sensor- blue | P9_13 | 7 | gpio31 | gpio0[31]
 Simon Sensor- Yellow | P9_15 | 7 | gpio48  | gpio1[16]
-Rubix cube | | | |
+Rubix cube | | | |   
 Rubix gripper FWD | P9_27 | 7 | gpio115 | gpio3[19]
 Rubix gripper REV | P9_29 | 7 | gpio111 | gpio3[15]
 Rubix cube PWR    | P9_31 | 7 | gpio110 | gpio3[14]
