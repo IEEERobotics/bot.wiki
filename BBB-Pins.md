@@ -26,9 +26,6 @@ Rubix gripper FWD | P9_27 | 7 | gpio115 | gpio3[19]
 Rubix gripper REV | P9_29 | 7 | gpio111 | gpio3[15]
 Rubix cube PWR    | P9_31 | 7 | gpio110 | gpio3[14]
 
-Etch-a-sketch     | | | |  
-etch-left stepper-motor | P9_14 | 6 | ehrPWM1A_mux1 | | (all pwm's can be muxed to different outputs)  
-etch-right stepper-motor | P9_16 | 6 | ehrpwm1B_mux1 | | (check pwm muxing)  
 
 
 ## Pin Assignments Explanation
