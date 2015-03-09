@@ -21,12 +21,12 @@ Simon Sensor- red | P9_11 | 7 | gpio30 |gpio0[30]
 Simon Sensor- green | P9_12 | 7 | gpio60 |gpio1[28] | 
 Simon Sensor- blue | P9_13 | 7 | gpio31 | gpio0[31]
 Simon Sensor- Yellow | P9_15 | 7 | gpio48  | gpio1[16]
-Rubix cube | | | |   
+Rubix cube        | | | |
 Rubix gripper FWD | P9_27 | 7 | gpio115 | gpio3[19]
 Rubix gripper REV | P9_29 | 7 | gpio111 | gpio3[15]
 Rubix cube PWR    | P9_31 | 7 | gpio110 | gpio3[14]
 
-Etch-a-sketch | | | |  
+Etch-a-sketch     | | | |  
 etch-left stepper-motor | P9_14 | 6 | ehrPWM1A_mux1 | | (all pwm's can be muxed to different outputs)  
 etch-right stepper-motor | P9_16 | 6 | ehrpwm1B_mux1 | | (check pwm muxing)  
 
