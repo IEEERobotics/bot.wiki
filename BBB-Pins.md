@@ -22,9 +22,10 @@ Simon Sensor- green | P9_12 | 7 | gpio60 |gpio1[28] |
 Simon Sensor- blue | P9_13 | 7 | gpio31 | gpio0[31]
 Simon Sensor- Yellow | P9_15 | 7 | gpio48  | gpio1[16]
 Rubix cube        | | | |
-Rubix gripper FWD | P9_27 | 7 | gpio115 | gpio3[19]
-Rubix gripper REV | P9_29 | 7 | gpio111 | gpio3[15]
-Rubix cube PWR    | P9_31 | 7 | gpio110 | gpio3[14]
+Rubix turn-servo  | P8_13 | 4 | 
+Rubix gripper FWD | P8_15 | 7 | 47 | gpio1[15]
+Rubix gripper REV | P8_17 | 7 | 27 | gpio0[27]
+Rubix cube PWR    | P8_19 | 7 | 22 | gpio0[22]
 
 
 
