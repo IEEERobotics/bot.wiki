@@ -11,4 +11,9 @@ The sensor cape use the following basic conponents:
 
 ##ADCs
 
-The ADS7830 is i2c Addressable. The i2c address rang form 
+The ADS7830 is a i2c Addressable devices. The i2c addresses range form 0x48 to 0x4b.
+Each adc can read up to 8 analog inputs. 
+Each adcs is connected to a 16 pin connector. This 16 pin connector is used to interface with the 8 channel ir array.
+
+##Resistive Inputs
+
