@@ -31,7 +31,7 @@ GPIO0_31
 GPIO1_16   
 
 
-##External i2c sensor
+##Port for generic i2c sensor
 
 There is a 5 pin connector on the side of the board. The connector is laid out as followes.    
 
@@ -40,4 +40,6 @@ Pin 2: VCC 3.3V
 Pin 3: GPIO1_7    
 Pin 4: SDA Bus 2   
 Pin 5: SCL Bus 2  
+
+As of the 2015 competition this is being used for a color sensor, but it can be used for any i2c device.
   
