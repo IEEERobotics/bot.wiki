@@ -17,3 +17,5 @@ Each adcs is connected to a 16 pin connector. This 16 pin connector is used to i
 
 ##Resistive Inputs
 
+This cape can interface with 4 resistive inputs. 
+Each input is tied to a pot, pnp bjt and a logic level indicator led. The logic level can be changed by changing the resistance of the pot. The pot's is i2c addressable. So, the pots resistances can be changed by its register. The registers range form 0 to 3.     
