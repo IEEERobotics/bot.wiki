@@ -61,6 +61,16 @@ ie:
 gpio0[6] = 32*0 + 6 = 6   
 gpio1[5] = 32*1 + 5 = 37   
 
+
+### PWM number
+
+0A = 1
+0B = 2
+1A = 3
+1B = 4
+2A = 5
+2B = 6
+
 ### Microcontroller Number
 
 TODO
