@@ -51,6 +51,16 @@ The mux modes determine what each physical pin is actually configured to do. So,
 
 These are the pin numbers as they are presented by the kernel to user space programs (like our code, [more info](https://www.kernel.org/pub/linux/kernel/people/mochel/doc/papers/ols-2005/mochel.pdf)). __If you're writing code to interface with the hardware, this is likely the number you're looking for__. You can interact with GPIO pins by writing values to the files in `/sys/class/gpio`. Same for PWM pins, using the files in `/sys/class/pwm`.
 
+To find the kernel number:
+Look at the pinout of the beaglebone, located on page 71 and 73 of the BeagleBone Black manual. (note, these numbers may change as they revise it, but it'll be in there).
+
+You'll find the micro-controller number, which will be in the format gpio0[6], which denote the number of the GPIO controller, and the number of the GPIO on that controller.
+
+To get the kernel number: multiply 32 by the first number and add the second number.
+ie:
+gpio0[6] = 32*0 + 6 = 6   
+gpio1[5] = 32*1 + 5 = 37   
+
 ### Microcontroller Number
 
 TODO
