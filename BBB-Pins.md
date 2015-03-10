@@ -18,10 +18,10 @@ Simon Sensor- green | P9_12 | 7 | gpio60 |gpio1[28] |
 Simon Sensor- blue | P9_13 | 7 | gpio31 | gpio0[31]
 Simon Sensor- Yellow | P9_15 | 7 | gpio48  | gpio1[16]
 Rubix cube        | | | |
-Rubix turn-servo  | P8_04 | 7 | gpio39 | |
-Rubix gripper FWD | P8_06 | 7 | gpio35 | |
-Rubix gripper REV | P8_08 | 7 | gpio67 | |
-Rubix cube PWR    | P8_10 | 7 | gpio68 | |
+Rubix turn-servo  | P8_34 | 7 | EHRPWM-1B | |
+Rubix gripper FWD | P8_32 | 7 | gpio_11 | |
+Rubix gripper REV | P8_30 | 7 | gpio_89 | |
+Rubix cube PWR    | P8_28 | 7 | gpio_88 | |
 
 ## Pin Assignments Explanation
 
