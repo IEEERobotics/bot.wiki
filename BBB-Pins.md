@@ -22,14 +22,14 @@ Rubix turn-servo  | P8_13 | 7 | pwm 5 | |
 Rubix gripper FWD | P8_32 | 7 | gpio_11 | |
 Rubix gripper REV | P8_30 | 7 | gpio_89 | |
 Rubix cube PWR    | P8_28 | 7 | gpio_88 | |
-Etch_Left Step Motor(1) | P8_12 | 7 | gpio1[12] |
-Etch_Left Step Motor(2) | P8_14 | 7 | gpio0[26] |
-Etch_Left Step Motor(3) | P8_16 | 7 | gpio1[14] |
-Etch_Left Step Motor(4) | P8_18 | 7 | gpio2[1] |
-Etch_Right Step Motor(1) | P9_23 | 7 | gpio1[17] |
-Etch_Right Step Motor(2) | P9_24 | 7 | gpio0[15] |
-Etch_Right Step Motor(3) | P9_25 | 7 | gpio3[21] |
-Etch_Right Step Motor(4) | P9_26 | 7 | gpio0[14] |
+Etch_Left Step Motor(1) | P8_12 | 7 | gpio44 | gpio1[12] |
+Etch_Left Step Motor(2) | P8_14 | 7 | gpio26 | gpio0[26] |
+Etch_Left Step Motor(3) | P8_16 | 7 | gpio46 | gpio1[14] |
+Etch_Left Step Motor(4) | P8_18 | 7 | gpio65 | gpio2[1] |
+Etch_Right Step Motor(1) | P9_23 | 7 | gpio49 | gpio1[17] |
+Etch_Right Step Motor(2) | P9_24 | 7 | gpio15 | gpio0[15] |
+Etch_Right Step Motor(3) | P9_25 | 7 | gpio117 | gpio3[21] |
+Etch_Right Step Motor(4) | P9_26 | 7 | gpio14 | gpio0[14] |
 
 
 ## Pin Assignments Explanation
