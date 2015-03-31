@@ -81,7 +81,6 @@ ie:
 gpio0[6] = 32*0 + 6 = 6   
 gpio1[5] = 32*1 + 5 = 37   
 
-
 ### PWM number
 
 0A = 1   
@@ -94,6 +93,15 @@ gpio1[5] = 32*1 + 5 = 37
 ### Microcontroller Number
 
 TODO
+
+### Assigning pins  
+
+From the root directory of the project there is a script `setup_all.sh`   
+`bot2014/bot/setup/fs-common/root/startup/setup_all.sh`
+which handles exporting gpios and pwm's to the codebase.
+Simply find the kernel/pwm number, and type in `load_gpio ##` or `load_pwm ##`.
+Be sure to add relevant comments to make what you're exporting explicit.
+
 
 [Pitch]: http://www-rohan.sdsu.edu/~stewart/cs583/LearningXNA3_figs/Fig11-5_YawPitchRoll_usingCameraUpDir.png
 [Yaw]: http://www-rohan.sdsu.edu/~stewart/cs583/LearningXNA3_figs/Fig11-5_YawPitchRoll_usingCameraUpDir.png
