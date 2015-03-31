@@ -28,7 +28,6 @@ Simon Sensor- red | P9_11 | 7 | gpio30 |gpio0[30]
 Simon Sensor- green | P9_12 | 7 | gpio60 |gpio1[28] | 
 Simon Sensor- blue | P9_13 | 7 | gpio31 | gpio0[31]
 Simon Sensor- Yellow | P9_15 | 7 | gpio48  | gpio1[16]
-S
 ---------------------|-------------------|------------|----------|----------------|------
 Rubix cube        | | | |
 Rubix turn-servo  | P8_13 | 7 | pwm 5 | |
@@ -36,7 +35,6 @@ Rubix gripper FWD (I1 or I3) | P8_32 | 7 | gpio_11 | |
 Rubix gripper REV (I2 or I4) | P8_30 | 7 | gpio_89 | |
 Rubix cube PWR  E  | P8_28 | 7 | gpio_88 | |
 ---------------------|-------------------|------------|----------|----------------|------
-
 Etch a sketch | | | |
 Etch_Left Step Motor(1) | P8_12 | 7 | gpio44 | gpio1[12] |
 Etch_Left Step Motor(2) | P8_14 | 7 | gpio26 | gpio0[26] |
