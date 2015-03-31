@@ -7,21 +7,36 @@ Connected Device | Physical Location | Mux Mode | Kernel# | µController#  | Not
 I2C-2_SCL(3) | P9_19 | 
 I2C-2_SDA | P9_20 |
 color_sensor LED | P8_19 |   |  |
+---------------------|-------------------|------------|----------|----------------|------
 Simon Says | | | | 
 Simon-arm: Stepper-motor (1) | P8_37 | 7 | gpio78 | gpio2[14]
 Simon-arm: Stepper-motor (2) | P8_39 | 7 | gpio76 | gpio2[12]
 Simon-arm: Stepper-motor (3) | P8_41 | 7 | gpio74 | gpio2[10]
-Simon-arm: Stepper-motor (4) | P8_43 | 7 | gpio72 | gpio2[8]
+Simon-arm: Stepper-motor (4) | P8_43 | 7 | gpio72 | gpio2[8]  
 Simon-arm: Servo pwr | P9_21 | 7 | ehrpwm0B |
+Simon-arm- red(1) | P8_21 | | | 
+Simon-arm- red(2) | P8_23 | | | 
+Simon-arm- green(1) | P8_25 | | |
+Simon-arm- green(2) | P8_27 | | | 
+Simon-arm- blue(1)  | P8_29 | | |
+Simon-arm- blue(2)  | P8_31 | | |
+Simon-arm- yellow(1) | P8_33 | | |
+Simon-arm- yellow(2) | P8_35 | | |
+Simon-arm- center(1) | P8_3 | | |
+Simon-arm- center(2) | P8_5 | | |
 Simon Sensor- red | P9_11 | 7 | gpio30 |gpio0[30]
 Simon Sensor- green | P9_12 | 7 | gpio60 |gpio1[28] | 
 Simon Sensor- blue | P9_13 | 7 | gpio31 | gpio0[31]
 Simon Sensor- Yellow | P9_15 | 7 | gpio48  | gpio1[16]
+S
+---------------------|-------------------|------------|----------|----------------|------
 Rubix cube        | | | |
 Rubix turn-servo  | P8_13 | 7 | pwm 5 | |
 Rubix gripper FWD (I1 or I3) | P8_32 | 7 | gpio_11 | |
 Rubix gripper REV (I2 or I4) | P8_30 | 7 | gpio_89 | |
 Rubix cube PWR  E  | P8_28 | 7 | gpio_88 | |
+---------------------|-------------------|------------|----------|----------------|------
+
 Etch a sketch | | | |
 Etch_Left Step Motor(1) | P8_12 | 7 | gpio44 | gpio1[12] |
 Etch_Left Step Motor(2) | P8_14 | 7 | gpio26 | gpio0[26] |
@@ -31,6 +46,7 @@ Etch_Right Step Motor(1) | P9_23 | 7 | gpio49 | gpio1[17] |
 Etch_Right Step Motor(2) | P9_24 | 7 | gpio15 | gpio0[15] |
 Etch_Right Step Motor(3) | P9_25 | 7 | gpio117 | gpio3[21] |
 Etch_Right Step Motor(4) | P9_26 | 7 | gpio14 | gpio0[14] |
+
 
 
 ## Pin Assignments Explanation
