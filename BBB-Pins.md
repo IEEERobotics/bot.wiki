@@ -14,6 +14,7 @@ Simon-arm: Stepper-motor (2) | P8_39 | 7 | gpio76 | gpio2[12]
 Simon-arm: Stepper-motor (3) | P8_41 | 7 | gpio74 | gpio2[10]
 Simon-arm: Stepper-motor (4) | P8_43 | 7 | gpio72 | gpio2[8]  
 Simon-arm: Servo pwr | P9_21 | 7 | ehrpwm0B |
+---------------------|-------------------|------------|----------|----------------|------
 Simon-arm- red(1) | P8_21 | | | 
 Simon-arm- red(2) | P8_23 | | | 
 Simon-arm- green(1) | P8_25 | | |
@@ -24,6 +25,7 @@ Simon-arm- yellow(1) | P8_33 | | |
 Simon-arm- yellow(2) | P8_35 | | |
 Simon-arm- center(1) | P8_3 | | |
 Simon-arm- center(2) | P8_5 | | |
+---------------------|-------------------|------------|----------|----------------|------
 Simon Sensor- red | P9_11 | 7 | gpio30 |gpio0[30]
 Simon Sensor- green | P9_12 | 7 | gpio60 |gpio1[28] | 
 Simon Sensor- blue | P9_13 | 7 | gpio31 | gpio0[31]
