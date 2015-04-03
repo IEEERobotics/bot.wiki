@@ -15,16 +15,16 @@ Simon-arm: Stepper-motor (3) | P8_41 | 7 | gpio74 | gpio2[10]
 Simon-arm: Stepper-motor (4) | P8_43 | 7 | gpio72 | gpio2[8]  
 Simon-arm: Servo pwr | P9_21 | 7 | ehrpwm0B |
 ---------------------|-------------------|------------|----------|----------------|------
-Simon-arm- red(1) | P8_21 | | | 
-Simon-arm- red(2) | P8_23 | | | 
-Simon-arm- green(1) | P8_25 | | |
-Simon-arm- green(2) | P8_27 | | | 
-Simon-arm- blue(1)  | P8_29 | | |
-Simon-arm- blue(2)  | P8_31 | | |
-Simon-arm- yellow(1) | P8_33 | | |
-Simon-arm- yellow(2) | P8_35 | | |
-Simon-arm- center(1) | P8_3 | | |
-Simon-arm- center(2) | P8_5 | | |
+Simon-arm- red(1) | P8_21 | |gpio62 | 
+Simon-arm- red(2) | P8_23 | |gpio36 | 
+Simon-arm- green(1) | P8_25 | |gpio32 |
+Simon-arm- green(2) | P8_27 | |gpio86 | 
+Simon-arm- blue(1)  | P8_29 | |gpio87 |
+Simon-arm- blue(2)  | P8_31 | |gpio10 |
+Simon-arm- yellow(1) | P8_33 | |gpio9 |
+Simon-arm- yellow(2) | P8_35 | |gpio8 |
+Simon-arm- center(1) | P8_3 | |gpio38 |
+Simon-arm- center(2) | P8_5 | |gpio34 |
 ---------------------|-------------------|------------|----------|----------------|------
 Simon Sensor- red | P9_11 | 7 | gpio30 |gpio0[30]
 Simon Sensor- green | P9_12 | 7 | gpio60 |gpio1[28] | 
