@@ -25,10 +25,9 @@ Simon-arm- yellow(1) | P8_33 | |gpio9 | 0x0D4
 Simon-arm- yellow(2) | P8_35 | |gpio8 | 0x0D0  
 Simon-arm- center(1) | P8_3 | |gpio38 | 0x018  
 Simon-arm- center(2) | P8_5 | |gpio34 | 0x008    
-backup  |  P8_36
-backup  |  P8_38
-backup  |  P8_40  
-
+backup  |  P8_36 | | |  
+backup  |  P8_38 | | |  
+backup  |  P8_40 | | |  
 ---------------------|-------------------|------------|----------|----------------|------
 Simon Sensor- red | P9_11 | 7 | gpio30 |gpio0[30]
 Simon Sensor- green | P9_12 | 7 | gpio60 |gpio1[28] | 
