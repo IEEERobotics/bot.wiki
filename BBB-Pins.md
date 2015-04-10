@@ -7,13 +7,6 @@ Connected Device | Physical Location | Mux Mode | Kernel# | µController#  | Not
 I2C-2_SCL(3) | P9_19 | 
 I2C-2_SDA | P9_20 |
 color_sensor LED | P8_19 |   |  |
----------------------|-------------------|------------|----------|----------------|------
-Simon Says | | | | 
-Simon-arm: Stepper-motor (1) | P8_37 | 7 | gpio78 | gpio2[14]
-Simon-arm: Stepper-motor (2) | P8_39 | 7 | gpio76 | gpio2[12]
-Simon-arm: Stepper-motor (3) | P8_41 | 7 | gpio74 | gpio2[10]
-Simon-arm: Stepper-motor (4) | P8_43 | 7 | gpio72 | gpio2[8]  
-Simon-arm: Servo pwr | P9_21 | 7 | ehrpwm0B |
 ---------------------|-------------------|address|----------|----------------|------
 Simon-arm- red(1) | P8_21 | |gpio62 |  0x080  
 Simon-arm- red(2) | P8_23 | |gpio36 |  0x010  
