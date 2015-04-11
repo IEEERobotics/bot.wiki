@@ -10,21 +10,21 @@ color_sensor LED | P8_19 |   |  |
 ---------------------|-------------------|address|----------|----------------|------
 ---------------------|-------------------|------------|----------|----------------|------
 ready-signal | P8_4 | |gpio39 |
-Simon-arm- red(1) | P8_21 | |gpio62 |  0x080  
-Simon-arm- red(2) | P8_23 | |gpio36 |  0x010  
-Simon-arm- green(1) | P8_25 | |gpio32 | 0x000  
-Simon-arm- green(2) | P8_27 | |gpio86 | 0x0E0  
-Simon-arm- blue(1)  | P8_29 | |gpio87 | 0x0E4
-Simon-arm- blue(2)  | P8_31 | |gpio10 | 0x0D8  
-Simon-arm- yellow(1) | P8_33 | |gpio9 | 0x0D4  
-Simon-arm- yellow(2) | P8_35 | |gpio8 | 0x0D0  
-Simon-arm- center(1) | P8_3 | |gpio38 | 0x018  
-Simon-arm- center(2) | P8_5 | |gpio34 | 0x008    
+Simon-arm- red(1) | P8_21 | |gpio62 |  0x080| not ok  
+Simon-arm- red(2) | P8_23 | |gpio36 |  0x010| not ok  
+Simon-arm- green(1) | P8_25 | |gpio32 | 0x000| not ok
+Simon-arm- green(2) | P8_27 | |gpio86 | 0x0E0| not ok  
+Simon-arm- blue(1)  | P8_29 | |gpio87 | 0x0E4| ok
+Simon-arm- blue(2)  | P8_31 | |gpio10 | 0x0D8| ok  
+Simon-arm- yellow(1) | P8_33 | |gpio9 | 0x0D4| ok  
+Simon-arm- yellow(2) | P8_35 | |gpio8 | 0x0D0| ok  
+Simon-arm- center(1) | P8_3 | |gpio38 | 0x018| not ok  
+Simon-arm- center(2) | P8_5 | |gpio34 | 0x008| not ok    
 backup  |  P8_36 | | |  
 backup  |  P8_38 | | |  
 backup  |  P8_40 | | |  
 ---------------------|-------------------|------------|----------|----------------|------
-Simon Sensor- red | P9_11 | 7 | gpio30 |gpio0[30]
+Simon Sensor- red | P9_11 | 7 | gpio30 |gpio0[30]|
 Simon Sensor- green | P9_12 | 7 | gpio60 |gpio1[28] | 
 Simon Sensor- blue | P9_13 | 7 | gpio31 | gpio0[31]
 Simon Sensor- Yellow | P9_15 | 7 | gpio48  | gpio1[16]
