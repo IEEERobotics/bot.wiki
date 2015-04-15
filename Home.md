@@ -1,4 +1,3 @@
-## _The One Wiki To Rule Them All_.
 
 Please contribute to the documentation effort! Everyone is encouraged to edit this wiki!
 
