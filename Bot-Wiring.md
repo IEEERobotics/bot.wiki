@@ -1,5 +1,8 @@
-This page is a work in progress (2/10/2015)
 
+
+<b>Batteries should never be left plugged in!!!!!</b>
+### 
+****
 #Power System#
 
 The following is a block level diagram for the power system of the bot.  
