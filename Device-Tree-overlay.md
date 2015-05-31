@@ -4,4 +4,4 @@ When creating an device tree overlay, one must consider which pins on the P9 and
 
 ![](https://github.com/jasteve4/beaglebone-pictures-p9-p8-test/blob/master/p8_header.png)
 
-
+![](https://github.com/jasteve4/beaglebone-pictures-p9-p8-test/blob/master/p9_header.png)
