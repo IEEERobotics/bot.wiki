@@ -1,3 +1,5 @@
+
+# Pin Info
 When creating an device tree overlay, one must consider which pins on the P9 and P8 header are not being used by the beaglebone board. Below is a Figure that details the initial state of the pins at boot up.
 
 ![](https://insigntech.files.wordpress.com/2013/09/bbb_pinouts.jpg)
@@ -8,3 +10,7 @@ Above is a spreed sheet of the available pinmux assignments for the p8 header. T
 
 ![](https://github.com/jasteve4/beaglebone-pictures-p9-p8-test/blob/master/p9_header.png)
 Above is a spreed sheet of the available pinmux assignments for the p9 header. As before the pins marked in red are being used by the bone. Pins 19 and 20 are being used for i2c cape communication. Pins 28 through 31 are being used for spi communication. All other pins are fine to use for any application. 
+
+# Device Tree Overly Info
+For most of the communication protocols, there is a overlay already created and all it needs to be done is loaded the overlay into SLOTS. All available overlays are located in the following directory: /lib/firmare.
+  
