@@ -2,6 +2,6 @@ When creating an device tree overlay, one must consider which pins on the P9 and
 
 ![](https://insigntech.files.wordpress.com/2013/09/bbb_pinouts.jpg)
 
-https://github.com/jasteve4/beaglebone-pictures-p9-p8-test/blob/master/p8_header.png
+![](https://github.com/jasteve4/beaglebone-pictures-p9-p8-test/blob/master/p8_header.png)
 
 
