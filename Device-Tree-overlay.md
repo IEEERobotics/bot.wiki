@@ -17,8 +17,10 @@ For most of the communication protocols, there is a overlay already created and 
 Due to the number of GPIO pins, it is not practical to have an overlay for each GPIO pin. So this leads us to create a custom overly for the GPIO pins that is need to be used. 
 
 Here is a link to Derek Molloy Device Tree tutorial. 
+
 http://derekmolloy.ie/gpios-on-the-beaglebone-black-using-device-tree-overlays/
 
 Here is a link to Derek Molloy Device Tree github page.
+
 https://github.com/derekmolloy/boneDeviceTree   
   
