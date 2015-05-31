@@ -4,7 +4,7 @@ When creating an device tree overlay, one must consider which pins on the P9 and
 
 
 ![](https://github.com/jasteve4/beaglebone-pictures-p9-p8-test/blob/master/p8_header.png)
-Above is a spreed sheet of the available pinmux assignments for the p8 header. The pins that are marked in red are used by the beaglebone board. Pins 34 through 46 are tied to the boot configuration pins and the HDMI. These pins can be used after the ROM has been initialized. Any devices that is hooked up to these pins will need to be in the high impedance state on boot up.   
+Above is a spreed sheet of the available pinmux assignments for the p8 header. The pins that are marked in red are used by the beaglebone board. Pins 34 through 46 are tied to the boot configuration pins and the HDMI. These pins can be used after the ROM has been initialized. Any devices that is hooked up to these pins will need to be in the high impedance state on boot up. Pins 3 through 6 and 20 through 25 are tied to the emmc loader. These pin can not be used unless booting form a sd card. The bone will not boot if emmc overlay is disabled. The rest of the pins should be ok to use. 
 
-Below is a spreed sheet of the available pinmux assignments for the p9 header. 
 ![](https://github.com/jasteve4/beaglebone-pictures-p9-p8-test/blob/master/p9_header.png)
+Above is a spreed sheet of the available pinmux assignments for the p9 header. 
