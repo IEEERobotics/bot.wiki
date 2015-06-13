@@ -2,7 +2,7 @@
 
 The BBB comes with an image installed, but you'll want to flash a Debian image customized by Robert C. Nelson.
 
-1) Download the [latest flasher image](http://rcn-ee.net/deb/flasher/wheezy/). From that link, choose the most recent image.
+1) Download the [latest flasher image](http://elinux.org/Beagleboard:BeagleBoneBlack_Debian). From that link, choose the most recent image.
 
 ```
 daniel@daniel-u ~$ wget http://rcn-ee.net/deb/flasher/wheezy/BBB-eMMC-flasher-debian-7.3-2014-01-24-2gb.img.xz # Image may change
