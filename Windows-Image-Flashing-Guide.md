@@ -1,4 +1,4 @@
-<h2>How to flash the latest Debian image onto a BeagleBone Black<h2>
+<h2>How to Create a microSD card to flash a BBB on Windows<h2>
 
 1) Download the [latest flasher image](http://elinux.org/Beagleboard:BeagleBoneBlack_Debian). From that link, choose the most recent image. (The 4 GB version for a revision C, 2 GB version for revision B)   
 
