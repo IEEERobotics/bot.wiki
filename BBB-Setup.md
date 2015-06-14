@@ -2,7 +2,7 @@
 
 The BBB comes with an image installed, but you'll want to flash a Debian image customized by Robert C. Nelson.
 
-For a guide for creating a flash image on windows look [here|Windows Image Flashing Guide]
+For a guide for creating a flash image on windows look [[here|Windows Image Flashing Guide]]
 
 1) Download the [latest flasher image](http://elinux.org/Beagleboard:BeagleBoneBlack_Debian). From that link, choose the most recent image.
 
