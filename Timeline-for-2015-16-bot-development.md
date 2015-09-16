@@ -2,12 +2,12 @@
 This page is meant to communicate the current and upcoming issues of bot development.  For the current tasks at hand please refer to the issues on this repository.  This page is a map of what we want to accomplish.  The issues contain the current threads of information and collaboration related to the projects listed here. 
 
 
-That being said, a tentative timeline for Fall semester, bot development, is as follows:
++That being said, a tentative timeline for Fall semester, bot development, is as follows:
 
 
 
 
-
+<pre>
 Tentative time line and task list:
 
 Jan 1st milestone 
@@ -118,3 +118,4 @@ Task 3 deadline: Dec 31st
 
 Task 4 deadline: December 31st 
 
+</pre>
