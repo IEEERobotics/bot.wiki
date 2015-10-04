@@ -43,6 +43,8 @@ Click print.
 
 The printer will start heating up, once it reaches its temperature (which should be around 200 degrees celcius), it will automatically move to home. Then start printing.
 
+It should start by making an outline of the model. Make sure that the printing line is a dark and is sticking to the tape.
+
 First
 
 Trouble Shooting Section:
