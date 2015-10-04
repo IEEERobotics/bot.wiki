@@ -45,6 +45,8 @@ The printer will start heating up, once it reaches its temperature (which should
 
 It should start by making an outline of the model. Make sure that the printing line is a dark and is sticking to the tape.
 
+After the printer is done printing, use the paint scraper to remove the 3D printed part making sure not to harm the bed or the part.
+
 First
 
 Trouble Shooting Section:
