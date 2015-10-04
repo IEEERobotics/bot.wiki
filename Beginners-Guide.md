@@ -28,6 +28,7 @@ alternatives to pt 2: dual-boot, suffering, etc.
 # Mechanical/CAD    
 
 * Sign up for a free student copy AutoDesk Inventor. 
+* [Guide to 3D Printing](https://github.com/IEEERobotics/bot/wiki/3D-Printing)
 
 # Electrical
 * [Install EagleCAD](http://www.cadsoftusa.com/)    
