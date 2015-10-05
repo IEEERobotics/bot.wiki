@@ -47,6 +47,8 @@ It should start by making an outline of the model. Make sure that the printing l
 
 After the printer is done printing, use the paint scraper to remove the 3D printed part making sure not to harm the bed or the part.
 
+Don't forget to turn off the printer afterwards.
+
 First
 
 Trouble Shooting Section:
