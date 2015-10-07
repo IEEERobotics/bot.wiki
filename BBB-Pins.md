@@ -76,39 +76,15 @@ I2C-2_SDA | P9_20 |
 color_sensor LED | P8_19 |   |  |
 ---------------------|-------------------|address|----------|----------------|------
 ---------------------|-------------------|------------|----------|----------------|------
-ready-signal | P8_4 | |gpio39 |
-Simon-arm- red(1) | P8_21 | |gpio62 |  0x080| not ok  
-Simon-arm- red(2) | P8_23 | |gpio36 |  0x010| not ok  
-Simon-arm- green(1) | P8_25 | |gpio32 | 0x000| not ok
-Simon-arm- green(2) | P8_27 | |gpio86 | 0x0E0| not ok  
-Simon-arm- blue(1)  | P8_29 | |gpio87 | 0x0E4| ok
-Simon-arm- blue(2)  | P8_31 | |gpio10 | 0x0D8| ok  
-Simon-arm- yellow(1) | P8_33 | |gpio9 | 0x0D4| ok  
-Simon-arm- yellow(2) | P8_35 | |gpio8 | 0x0D0| ok  
-Simon-arm- center(1) | P8_3 | |gpio38 | 0x018| not ok  
-Simon-arm- center(2) | P8_5 | |gpio34 | 0x008| not ok    
-backup  |  P8_36 | | |  
-backup  |  P8_38 | | |  
-backup  |  P8_40 | | |  
----------------------|-------------------|------------|----------|----------------|------
-Simon Sensor- red | P9_11 | 7 | gpio30 |gpio0[30]|
-Simon Sensor- green | P9_12 | 7 | gpio60 |gpio1[28] | 
-Simon Sensor- blue | P9_13 | 7 | gpio31 | gpio0[31]
-Simon Sensor- Yellow | P9_15 | 7 | gpio48  | gpio1[16]
----------------------|-------------------|------------|----------|----------------|------
-Rubix cube        | | | |
-Rubix turn-servo  | P9_42 | 7 | pwm 2 | |
-Rubix gripper FWD (I1 or I3) | P8_32 | 7 | gpio_11 | |
-Rubix gripper REV (I2 or I4) | P8_30 | 7 | gpio_89 | |
-Rubix cube PWR  E  | P8_28 | 7 | gpio_88 | |
----------------------|-------------------|------------|----------|----------------|------
-Etch a sketch | | | |
-Etch_Left Step Motor(1) | P8_12 | 7 | gpio44 | gpio1[12] |
-Etch_Left Step Motor(2) | P8_14 | 7 | gpio26 | gpio0[26] |
-Etch_Left Step Motor(3) | P8_16 | 7 | gpio46 | gpio1[14] |
-Etch_Left Step Motor(4) | P8_18 | 7 | gpio65 | gpio2[1] |
-Etch_Right Step Motor(1) | P9_23 | 7 | gpio49 | gpio1[17] |
-Etch_Right Step Motor(2) | P9_24 | 7 | gpio15 | gpio0[15] |
-Etch_Right Step Motor(3) | P9_25 | 7 | gpio117 | gpio3[21] |
-Etch_Right Step Motor(4) | P9_26 | 7 | gpio14 | gpio0[14] |
+ready-signal | P8_4 | |gpio39 |       
+---------------------|-------------------|------------|----------|----------------|------     
+arm[1] | P8_13 | 4 | ehrPWM2B       
+arm[2] | P8_19 | 4 | ehrPWM2A                  
+arm[3] | P9_16 | 6 | ehrPWM1B_mux1                               
+arm[4] | P9_21 | 3 | ehrPWM0B                                   
+arm[5] | P9_22 | 3 | ehrPWM0A                                 
+arm[6] | P9_14 | 6 | ehrPWM1A_mux1                                           
+---------------------|-------------------|------------|----------|----------------|------      
+
+---------------------|-------------------|------------|----------|----------------|------     
 
