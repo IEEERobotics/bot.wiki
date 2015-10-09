@@ -6,7 +6,7 @@
 
 These are instructions for using the ultimaker 3d printer at nc state university. This is what the 3d printer looks like:
 
-![Ultimaker image](https://googledrive.com/host/0B8cZC9JtfQr6Yi05enpEbFBueE/UIMG_0399.jpg)
+![Ultimaker image](https://googledrive.com/host/0B8cZC9JtfQr6Yi05enpEbFBueEU/IMG_0399.jpg)
 ![Ultimaker image, alt 1](https://googledrive.com/host/0B8cZC9JtfQr6Yi05enpEbFBueEU/IMG_0400.jpg)
 
 Start by logging into the computer connected to the 3d printer.
@@ -64,7 +64,7 @@ When Cura is running it should display a window like this one:
 
 1 Next turn on the printer by flicking the switch on the right side of the printer. (Next to the power cord)
 
-![Ultimaker image](https://googledrive.com/host/0B8cZC9JtfQr6Yi05enpEbFBueEUIMG_0403.jpg)
+![Ultimaker image](https://googledrive.com/host/0B8cZC9JtfQr6Yi05enpEbFBueEU/IMG_0403.jpg)
 
 You might hear a fan cooling the bottom of the printer.
 
