@@ -21,13 +21,13 @@ Finish.
 
 Next turn on the printer by flicking the switch on the right side of the printer.
 
-You should hear a fan colling the bottom of the printer.
+You might hear a fan cooling the bottom of the printer.
 
 Make sure that tape covers the bed.
 
 Delete any model that appears.
 
-Load your model into Cara. Make sure the model was exported in milimeters, in an stl format. Click the model, and using the buttons in the bottom left corner, rotate the model correctly. Make certain the model is not near the back of the printer, as this will cause errors. 
+Load your model into Cura. Make sure the model was exported in milimeters, in an stl format. Click the model, and using the buttons in the bottom left corner, rotate the model correctly. Make certain the model is not near the back of the printer, as this will cause errors. 
 
 Click Expert and switch to full settings.
 
@@ -49,7 +49,6 @@ After the printer is done printing, use the paint scraper to remove the 3D print
 
 Don't forget to turn off the printer afterwards.
 
-First
 
 Trouble Shooting Section:
 
