@@ -18,29 +18,29 @@ The first time your account uses cura, you will need to use the setup wizard.
 
 Now, you will be taken to a screen to select the model. Our model is the ultimaker original.
 
-![Printer Selection Screen](https://drive.google.com/open?id=0B8cZC9JtfQr6LWxzenRiYmpULVU)
+![Printer Selection Screen](https://googledrive.com/host/0B8cZC9JtfQr6Yi05enpEbFBueEU/wizard 2.png)
 
 3 Select Ultimaker original.
 4 Click Next.
 
 The next screen will ask what extensions we have. We have the extruder upgrade.
 
-![Upgrade Selection Screen](https://drive.google.com/open?id=0B8cZC9JtfQr6TUtjcnJESjJkNDg)
+![Upgrade Selection Screen](https://googledrive.com/host/0B8cZC9JtfQr6Yi05enpEbFBueEU/wizard 3.png)
 
 5 Make sure only the extruder upgrade box is checked (as in the picture).
 6 Click Next
 
 The Ultimaker will now ask if we want to upgrade the firmware (which we don't)
 
-![Cura upgrade page](https://drive.google.com/open?id=0B8cZC9JtfQr6YzhGOXRCa0lHVlU)
+![Cura upgrade page](https://googledrive.com/host/0B8cZC9JtfQr6Yi05enpEbFBueEU/wizard 4.png)
 
 7 Click Skip Upgrade
 
-![Cura Wizard Ceckup page](https://drive.google.com/open?id=0B8cZC9JtfQr6TElId19rZXIwd1k)
+![Cura Wizard Ceckup page](https://googledrive.com/host/0B8cZC9JtfQr6Yi05enpEbFBueEU/wizard 5.png)
 
 8 Click Skip Checks.
 
-![Bed Level Wizard](https://drive.google.com/open?id=0B8cZC9JtfQr6TmZDVU42SndQWlE)
+![Bed Level Wizard](https://googledrive.com/host/0B8cZC9JtfQr6Yi05enpEbFBueEU/wizard 6.png)
 
 9 DO NOT RUN BED LEVELING
 
