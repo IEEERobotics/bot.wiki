@@ -13,38 +13,40 @@ The first time your account uses cura, you will need to use the setup wizard.
 
 ![Cura Wizard start image](https://googledrive.com/host/Eng331Img/wizard1.png)
 
-1. Select your most fluent language (instructions assume english).
-2. Click Next.
+1 Select your most fluent language (instructions assume english).
+2 Click Next.
 
 Now, you will be taken to a screen to select the model. Our model is the ultimaker original.
 
 ![Printer Selection Screen](https://drive.google.com/open?id=0B8cZC9JtfQr6LWxzenRiYmpULVU)
 
-3. Select Ultimaker original.
-4. Click Next.
+3 Select Ultimaker original.
+4 Click Next.
 
 The next screen will ask what extensions we have. We have the extruder upgrade.
 
 ![Upgrade Selection Screen](https://drive.google.com/open?id=0B8cZC9JtfQr6TUtjcnJESjJkNDg)
 
-5. Make sure only the extruder upgrade box is checked (as in the picture).
-6. Click Next
+5 Make sure only the extruder upgrade box is checked (as in the picture).
+6 Click Next
 
 The Ultimaker will now ask if we want to upgrade the firmware (which we don't)
 
 ![Cura upgrade page](https://drive.google.com/open?id=0B8cZC9JtfQr6YzhGOXRCa0lHVlU)
 
-7. Click Skip Upgrade
+7 Click Skip Upgrade
 
 ![Cura Wizard Ceckup page](https://drive.google.com/open?id=0B8cZC9JtfQr6TElId19rZXIwd1k)
 
-8. Click Skip Checks.
+8 Click Skip Checks.
 
 ![Bed Level Wizard](https://drive.google.com/open?id=0B8cZC9JtfQr6TmZDVU42SndQWlE)
 
-9. DO NOT RUN BED LEVELING
+9 DO NOT RUN BED LEVELING
 
-10. Click Finish.
+Bed leveling will fail when the print head reaches the back of the ultimaker.
+
+10 Click Finish.
 
 # Using Cura
 
