@@ -11,7 +11,7 @@ The first time your account uses cura, you will need to use the setup wizard.
 
 # Cura Wizard
 
-![Cura Wizard start image](https://googledrive.com/host/Eng331Img/wizard1.png)
+![Cura Wizard start image](https://googledrive.com/host/0ByJuPSkwd3gGYlcxWjhkY3Z4R00/wizard1.png)
 
 1 Select your most fluent language (instructions assume english).
 2 Click Next.
