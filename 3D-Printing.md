@@ -9,7 +9,7 @@ Start Cura.
 
 The first time your account uses cura, you will need to use the setup wizard.
 
-# Wizard:
+# Cura Wizard
 
 ![Cura Wizard start image](https://drive.google.com/open?id=0B8cZC9JtfQr6NWx6Q0l5dFhPaDQ)
 
@@ -30,17 +30,21 @@ The next screen will ask what extensions we have. We have the extruder upgrade.
 5. Make sure only the extruder upgrade box is checked (as in the picture).
 6. Click Next
 
-The ultimaker will now ask if we want to upgrade the firmware (which we don't)
+The Ultimaker will now ask if we want to upgrade the firmware (which we don't)
 
 ![Cura upgrade page](https://drive.google.com/open?id=0B8cZC9JtfQr6YzhGOXRCa0lHVlU)
 
-Skip Upgrade.
+7. Click Skip Upgrade
 
-Skip Checks.
+![Cura Wizard Ceckup page](https://drive.google.com/open?id=0B8cZC9JtfQr6TElId19rZXIwd1k)
 
 Note (do not run bed level). 
 
+8. Click Skip Checks.
+
 Finish.
+
+# Using Cura
 
 Next turn on the printer by flicking the switch on the right side of the printer.
 
