@@ -80,11 +80,11 @@ Warning: Do not apply tape like this because it is difficult to remove.
 
 Hopefully, you came to the printer with the intention of making something specific. While you could print the default model, you likely do not want it.
 
-2 Load your model into Cura.
-i. Click on file in the top right corner
-ii. Select load
-iii. Navigate to the stl model you want to print
-iv. Click open
+2 Load your model into Cura.  
+i. Click on file in the top right corner  
+ii. Select load  
+iii. Navigate to the stl model you want to print  
+iv. Click open  
 
 It should load up quickly.
 Make sure the model was exported in milimeters, in an stl format. 
