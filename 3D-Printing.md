@@ -2,6 +2,12 @@
          ONLY PRINT IF TAPE IS ON THE BED.
          PRINTER ONLY PRINTS STL FORMATTED FILES. MAKE SURE FILE IS IN MILLIMETERS.
 
+(Maintenance Note: Images hosted in a google drive folder for an English Technical writing class. Service may become unavailable)
+
+These are instructions for using the ultimaker 3d printer at nc state university. This is what the 3d printer looks like:
+
+![Ultimaker image](https://googledrive.com/host/0B8cZC9JtfQr6Yi05enpEbFBueE/UIMG_0399.jpg)
+![Ultimaker image, alt 1](https://googledrive.com/host/0B8cZC9JtfQr6Yi05enpEbFBueEU/IMG_0400.jpg)
 
 Start by logging into the computer connected to the 3d printer.
 
@@ -48,39 +54,76 @@ Bed leveling will fail when the print head reaches the back of the ultimaker.
 
 10 Click Finish.
 
+When Cura is running it should display a window like this one:
+
+![Ultimaker image](https://googledrive.com/host/0B8cZC9JtfQr6Yi05enpEbFBueEU/Preview.png)
+
 # Using Cura
 
-Next turn on the printer by flicking the switch on the right side of the printer.
+## Readying the printer
+
+1 Next turn on the printer by flicking the switch on the right side of the printer. (Next to the power cord)
+
+![Ultimaker image](https://googledrive.com/host/0B8cZC9JtfQr6Yi05enpEbFBueEUIMG_0403.jpg)
 
 You might hear a fan cooling the bottom of the printer.
 
-Make sure that tape covers the bed.
+2 Make sure that tape covers the bed. The tape only needs to cover the top of the bed, where the printing happens.
 
-Delete any model that appears.
+Applying tape to an uncovered bed is discussed later.
+Note, the picture depicts tape wrapped under the bed, this is fine to use.  
+Warning: Do not apply tape like this because it is difficult to remove.
 
-Load your model into Cura. Make sure the model was exported in milimeters, in an stl format. Click the model, and using the buttons in the bottom left corner, rotate the model correctly. Make certain the model is not near the back of the printer, as this will cause errors. 
+## Loading and position
 
-Click Expert and switch to full settings.
+1 Delete any model that appears.
 
-For casings, set fill density to 50%. For mechanical, do fill density between 70-90%.
+Hopefully, you came to the printer with the intention of making something specific. While you could print the default model, you likely do not want it.
+
+2 Load your model into Cura.
+i. Click on file in the top right corner
+ii. Select load
+iii. Navigate to the stl model you want to print
+iv. Click open
+
+It should load up quickly.
+Make sure the model was exported in milimeters, in an stl format. 
+
+3 Click the model  
+4 Using the buttons in the bottom left corner, rotate the model correctly.
+
+The side on the bottom is flattened. Orientation of the model best practices is outside the scope of this introduction, but be mindful of it.  
+Warning: Make certain the model is not near the back of the printer, as this will cause errors. 
+
+## Setting print settings
+
+Before we print, we need to set the print settings for the particular part.
+
+1 Click Expert and switch to full settings.
+
+This should open up a pane next to the model view window of additional settings.
+
+2 For casings, set fill density to 50%. For mechanical, do fill density between 70-90%.
 
 Leave all other settings at default. 
 
-Click print with usb (The middle button). You should see a connection dialogue window. It does not always work. Try starting restarting and various other things until it works.
+4 Click print with usb (The middle button). 
 
-You should be able to move the printer head by clicking on the picture (in Pronterface UI).
+You should see a connection dialogue window. It does not always work. Try starting restarting and various other things until it works.
 
-Click print.
+Depending on the UI choice, you should be able to move the printer head by clicking on the picture (in Pronterface UI). Instructions on how to change UI given in troubleshoot.
+
+5 Click print.
 
 The printer will start heating up, once it reaches its temperature (which should be around 200 degrees celcius), it will automatically move to home. Then start printing.
 
 It should start by making an outline of the model. Make sure that the printing line is a dark and is sticking to the tape.
 
-After the printer is done printing, use the paint scraper to remove the 3D printed part making sure not to harm the bed or the part.
+6 After the printer is done printing, use the paint scraper to remove the 3D printed part making sure not to harm the bed or the part.
 
-Don't forget to turn off the printer afterwards.
+7 Don't forget to turn off the printer afterwards.
 
 
-Trouble Shooting Section:
+# Trouble Shooting Section
 
-You may need to open file->preferences-> under printing window type, change from basic to Pronterface UI.
+To change UI for USB printing, open file->preferences-> under printing window type, change from basic to Pronterface UI. Pronterface UI allows you to manually move the printer head before printing.
