@@ -107,7 +107,7 @@ This should open up a pane next to the model view window of additional settings.
 
 Leave all other settings at default. 
 
-4 Click print with usb (The middle button). 
+4 Click print with usb (The middle button in the top left corner of the center model view window). 
 
 You should see a connection dialogue window. It does not always work. Try starting restarting and various other things until it works.
 
