@@ -38,11 +38,13 @@ The Ultimaker will now ask if we want to upgrade the firmware (which we don't)
 
 ![Cura Wizard Ceckup page](https://drive.google.com/open?id=0B8cZC9JtfQr6TElId19rZXIwd1k)
 
-Note (do not run bed level). 
-
 8. Click Skip Checks.
 
-Finish.
+![Bed Level Wizard](https://drive.google.com/open?id=0B8cZC9JtfQr6TmZDVU42SndQWlE)
+
+9. DO NOT RUN BED LEVELING
+
+10. Click Finish.
 
 # Using Cura
 
