@@ -1,15 +1,38 @@
-WARNING: SAFETY GLASSES ARE REQUIRED FOR ANY TYPE OF 3D PRINTING. ONLY PRINT IF TAPE IS ON THE BED.
+**CAUTION**: SAFETY GLASSES ARE REQUIRED FOR ANY TYPE OF 3D PRINTING. 
+         ONLY PRINT IF TAPE IS ON THE BED.
+         PRINTER ONLY PRINTS STL FORMATTED FILES. MAKE SURE FILE IS IN MILLIMETERS.
 
-Printer only prints stl files.
 
 Start by logging into the computer connected to the 3d printer.
 
 Start Cura.
 
-Wizard.
-Select Ultimaker original. Continue.
+The first time your account uses cura, you will need to use the setup wizard.
 
-Select the extensions you have.
+# Wizard:
+
+![Cura Wizard start image](https://drive.google.com/open?id=0B8cZC9JtfQr6NWx6Q0l5dFhPaDQ)
+
+1. Select your most fluent language (instructions assume english).
+2. Click Next.
+
+Now, you will be taken to a screen to select the model. Our model is the ultimaker original.
+
+![Printer Selection Screen](https://drive.google.com/open?id=0B8cZC9JtfQr6LWxzenRiYmpULVU)
+
+3. Select Ultimaker original.
+4. Click Next.
+
+The next screen will ask what extensions we have. We have the extruder upgrade.
+
+![Upgrade Selection Screen](https://drive.google.com/open?id=0B8cZC9JtfQr6TUtjcnJESjJkNDg)
+
+5. Make sure only the extruder upgrade box is checked (as in the picture).
+6. Click Next
+
+The ultimaker will now ask if we want to upgrade the firmware (which we don't)
+
+![Cura upgrade page](https://drive.google.com/open?id=0B8cZC9JtfQr6YzhGOXRCa0lHVlU)
 
 Skip Upgrade.
 
