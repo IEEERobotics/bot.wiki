@@ -13,21 +13,21 @@ The first time your account uses cura, you will need to use the setup wizard.
 
 ![Cura Wizard start image](https://googledrive.com/host/0B8cZC9JtfQr6Yi05enpEbFBueEU/wizard 1.png)
 
-1 Select your most fluent language (instructions assume english).
+1 Select your most fluent language (instructions assume english).  
 2 Click Next.
 
 Now, you will be taken to a screen to select the model. Our model is the ultimaker original.
 
 ![Printer Selection Screen](https://googledrive.com/host/0B8cZC9JtfQr6Yi05enpEbFBueEU/wizard 2.png)
 
-3 Select Ultimaker original.
+3 Select Ultimaker original.  
 4 Click Next.
 
 The next screen will ask what extensions we have. We have the extruder upgrade.
 
 ![Upgrade Selection Screen](https://googledrive.com/host/0B8cZC9JtfQr6Yi05enpEbFBueEU/wizard 3.png)
 
-5 Make sure only the extruder upgrade box is checked (as in the picture).
+5 Make sure only the extruder upgrade box is checked (as in the picture).  
 6 Click Next
 
 The Ultimaker will now ask if we want to upgrade the firmware (which we don't)
