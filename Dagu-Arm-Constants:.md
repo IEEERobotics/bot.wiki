@@ -1,0 +1,6 @@
+Arm diagram:
+
+
+
+Home positions:
+
