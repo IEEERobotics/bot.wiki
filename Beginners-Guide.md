@@ -1,7 +1,7 @@
 How to start getting involved
 
 # Everyone
-* [Review the rules for this years competition.](https://docs.google.com/document/d/1ITIsL9fpTk5HKEJW1NENVrkgfCgXqONWpm0sevzeYmo/edit#heading=h.obp73v47rneu) (Note that the team does a lot more than just the competition, but this gives us an excuse for the direction we'll be taking a lot of our projects).     
+* [Review the rules for this years competition.](http://sites.ieee.org/southeastcon2017/files/2016/04/MMXVII.pdf) (Note that the team does a lot more than just the competition, but this gives us an excuse for the direction we'll be taking a lot of our projects).     
 
 * Make a github.com account and have a look at our [main repository](https://github.com/IEEERobotics/bot) . 
 
